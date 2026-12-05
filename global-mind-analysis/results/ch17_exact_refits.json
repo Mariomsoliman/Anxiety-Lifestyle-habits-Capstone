@@ -1,0 +1,298 @@
+{
+  "families": [
+    {
+      "family": "full size: five conditions",
+      "fits": 75,
+      "largest change in a fit's held-out mean item RPS": 7.540964161206754e-05,
+      "largest remaining Newton step, exact refits": 8.413526183872878e-07,
+      "largest |gradient|, exact refits": 1.5431430784628105e-08
+    },
+    {
+      "family": "full size: shared-coefficient models",
+      "fits": 60,
+      "largest change in a fit's held-out mean item RPS": 2.5790220534172015e-06,
+      "largest remaining Newton step, exact refits": 2.523098477779933e-08,
+      "largest |gradient|, exact refits": 1.07569455252976e-09
+    },
+    {
+      "family": "full size: subset models (Shapley)",
+      "fits": 210,
+      "largest change in a fit's held-out mean item RPS": 4.74510672981987e-06,
+      "largest remaining Newton step, exact refits": 2.3022990201958615e-08,
+      "largest |gradient|, exact refits": 2.4452837327171708e-09
+    },
+    {
+      "family": "label budgets",
+      "fits": 540,
+      "largest change in a fit's held-out mean item RPS": 0.0005018649624489169,
+      "largest remaining Newton step, exact refits": 5.4248645861667245e-06,
+      "largest |gradient|, exact refits": 1.9309422843268142e-07
+    },
+    {
+      "family": "shuffles, full size",
+      "fits": 1000,
+      "largest change in a fit's held-out mean item RPS": 0.0002573290418671492,
+      "largest remaining Newton step, exact refits": 5.09608972511327e-06,
+      "largest |gradient|, exact refits": 2.0535143703852038e-07
+    },
+    {
+      "family": "shuffles, n = 200",
+      "fits": 4000,
+      "largest change in a fit's held-out mean item RPS": 0.0005106671698142939,
+      "largest remaining Newton step, exact refits": 1.988263661153941e-05,
+      "largest |gradient|, exact refits": 2.784658309561287e-07
+    }
+  ],
+  "largest change in a label-curve gain": 2.395281311933211e-05,
+  "largest change in a mean Shapley value": 2.7774516048878484e-07,
+  "largest change in a predicted probability, five conditions": 0.006296155922272839,
+  "largest change in a predicted probability, independent models": 0.00021153438802073987,
+  "numbers": [
+    {
+      "as run": 0.13068183275716155,
+      "change": -2.400636847921245e-07,
+      "exact refits": 0.13068159269347676,
+      "index": "skill, all seven symptoms"
+    },
+    {
+      "as run": 9.36875021526746e-05,
+      "change": 2.431165645785504e-08,
+      "exact refits": 9.371181380913245e-05,
+      "index": "full size: equal, gain over independent"
+    },
+    {
+      "as run": 0.0001248395067981624,
+      "change": 4.6387292353653766e-06,
+      "exact refits": 0.00012947823603352777,
+      "index": "full size: semantic, gain over independent"
+    },
+    {
+      "as run": 7.950879707770394e-05,
+      "change": 3.344629341199936e-07,
+      "exact refits": 7.984326001182394e-05,
+      "index": "full size: shuffled, gain over independent"
+    },
+    {
+      "as run": 0.00014093171012064752,
+      "change": 2.2125599548512842e-07,
+      "exact refits": 0.00014115296611613264,
+      "index": "full size: data-driven, gain over independent"
+    },
+    {
+      "as run": -0.0002526601493266317,
+      "change": 5.646382017835652e-06,
+      "exact refits": -0.00024701376730879607,
+      "index": "X5: semantic gain over independent, low"
+    },
+    {
+      "as run": 0.0005169226486516224,
+      "change": 2.189403866899222e-06,
+      "exact refits": 0.0005191120525185216,
+      "index": "X5: semantic gain over independent, high"
+    },
+    {
+      "as run": 3.115200464548783e-05,
+      "change": 4.614417578907501e-06,
+      "exact refits": 3.576642222439533e-05,
+      "index": "P7 full size: semantic minus equal"
+    },
+    {
+      "as run": -0.000183618003535187,
+      "change": 8.405939096055325e-06,
+      "exact refits": -0.00017521206443913169,
+      "index": "P7 full size: low"
+    },
+    {
+      "as run": 0.00024772510368528347,
+      "change": 3.212735883045359e-06,
+      "exact refits": 0.0002509378395683288,
+      "index": "P7 full size: high"
+    },
+    {
+      "as run": 0.0007977429001958541,
+      "change": -9.648963988727723e-07,
+      "exact refits": 0.0007967780037969813,
+      "index": "P9 Sleep adequacy: shared minus free, estimate"
+    },
+    {
+      "as run": -0.001107678641077618,
+      "change": -6.553106238233342e-07,
+      "exact refits": -0.0011083339517014414,
+      "index": "P9 Sleep adequacy: shared minus free, low"
+    },
+    {
+      "as run": 0.0026076761197097176,
+      "change": -1.5697427839479403e-06,
+      "exact refits": 0.0026061063769257696,
+      "index": "P9 Sleep adequacy: shared minus free, high"
+    },
+    {
+      "as run": -0.0004254285318262461,
+      "change": -1.3023486263453034e-06,
+      "exact refits": -0.0004267308804525914,
+      "index": "P9 Sleep quality: shared minus free, estimate"
+    },
+    {
+      "as run": -0.0028669272800431254,
+      "change": -2.3357675769681424e-08,
+      "exact refits": -0.002866950637718895,
+      "index": "P9 Sleep quality: shared minus free, low"
+    },
+    {
+      "as run": 0.0019343599100884684,
+      "change": -3.134644127728275e-06,
+      "exact refits": 0.0019312252659607401,
+      "index": "P9 Sleep quality: shared minus free, high"
+    },
+    {
+      "as run": -0.0016076555078245655,
+      "change": 1.5024924181728742e-06,
+      "exact refits": -0.0016061530154063927,
+      "index": "P9 Exercise frequency: shared minus free, estimate"
+    },
+    {
+      "as run": -0.002625693754499663,
+      "change": 4.531443757380127e-07,
+      "exact refits": -0.002625240610123925,
+      "index": "P9 Exercise frequency: shared minus free, low"
+    },
+    {
+      "as run": -0.0005957236563149126,
+      "change": 2.1015468521116748e-06,
+      "exact refits": -0.0005936221094628009,
+      "index": "P9 Exercise frequency: shared minus free, high"
+    },
+    {
+      "as run": -0.00024277979923855087,
+      "change": -9.963527081670775e-07,
+      "exact refits": -0.00024377615194671795,
+      "index": "P9 In-person socializing: shared minus free, estimate"
+    },
+    {
+      "as run": -0.0014303277343065929,
+      "change": -4.977540704784959e-07,
+      "exact refits": -0.0014308254883770714,
+      "index": "P9 In-person socializing: shared minus free, low"
+    },
+    {
+      "as run": 0.0009502073617501793,
+      "change": 6.44979121994585e-08,
+      "exact refits": 0.0009502718596623788,
+      "index": "P9 In-person socializing: shared minus free, high"
+    },
+    {
+      "as run": 0.05744313615960556,
+      "change": -4.492206678516353e-07,
+      "exact refits": 0.057442686938937705,
+      "index": "X1: sleep quality, trouble relaxing/restless/irritable"
+    },
+    {
+      "as run": 0.06074876147019283,
+      "change": -9.796392942684751e-08,
+      "exact refits": 0.0607486635062634,
+      "index": "X1: sleep quality, the other four"
+    },
+    {
+      "as run": 0.4642857142857143,
+      "change": 0.0,
+      "exact refits": 0.4642857142857143,
+      "index": "X2a: rank correlation, adequacy vs quality"
+    },
+    {
+      "as run": 0.26226965700170307,
+      "change": -3.077426790620841e-07,
+      "exact refits": 0.262269349259024,
+      "index": "X2b: sleep adequacy, sum"
+    },
+    {
+      "as run": 0.415324454359588,
+      "change": -1.7395177211998458e-06,
+      "exact refits": 0.4153227148418668,
+      "index": "X2b: sleep quality, sum"
+    },
+    {
+      "as run": 0.022393395030555183,
+      "change": 2.2197938003704065e-07,
+      "exact refits": 0.02239361700993522,
+      "index": "X4: socializing, worry and fear"
+    },
+    {
+      "as run": 0.01690116978991097,
+      "change": 2.1684975316099697e-07,
+      "exact refits": 0.01690138663966413,
+      "index": "X4: socializing, trouble relaxing and restless"
+    },
+    {
+      "as run": 0.009094054059713442,
+      "change": -6.505191365985957e-06,
+      "exact refits": 0.009087548868347456,
+      "index": "n = 200: equal, gain over independent"
+    },
+    {
+      "as run": 0.007402417693494962,
+      "change": -2.395281311933211e-05,
+      "exact refits": 0.0073784648803756295,
+      "index": "n = 200: semantic, gain over independent"
+    },
+    {
+      "as run": 0.006382812121858187,
+      "change": 1.4788387988707088e-06,
+      "exact refits": 0.006384290960657057,
+      "index": "n = 200: shuffled, gain over independent"
+    },
+    {
+      "as run": 0.008670541975137402,
+      "change": -2.11883136395051e-06,
+      "exact refits": 0.008668423143773451,
+      "index": "n = 200: data-driven, gain over independent"
+    },
+    {
+      "as run": -0.0016901150242640474,
+      "change": -1.7301391686473135e-05,
+      "exact refits": -0.0017074164159505206,
+      "index": "P7 n = 200: semantic minus equal"
+    },
+    {
+      "as run": -0.002091896138080443,
+      "change": -1.3975970507835826e-05,
+      "exact refits": -0.002105872108588279,
+      "index": "P7 n = 200: low"
+    },
+    {
+      "as run": -0.0013083154224369415,
+      "change": -9.605223801175278e-06,
+      "exact refits": -0.0013179206462381168,
+      "index": "P7 n = 200: high"
+    },
+    {
+      "as run": 2.0,
+      "change": 0.0,
+      "exact refits": 2.0,
+      "index": "P7 n = 200: resamples where semantic beat equal"
+    },
+    {
+      "as run": 0.105,
+      "change": 0.03500000000000002,
+      "exact refits": 0.14,
+      "index": "shuffles at least as good as semantic, n = 200"
+    },
+    {
+      "as run": 0.0,
+      "change": 0.0,
+      "exact refits": 0.0,
+      "index": "shuffles at least as good as equal, n = 200"
+    },
+    {
+      "as run": 0.415,
+      "change": -0.0050000000000000044,
+      "exact refits": 0.41,
+      "index": "shuffles at least as good as semantic, full size"
+    },
+    {
+      "as run": 0.39,
+      "change": 0.0050000000000000044,
+      "exact refits": 0.395,
+      "index": "shuffles at least as good as equal, full size"
+    }
+  ]
+}

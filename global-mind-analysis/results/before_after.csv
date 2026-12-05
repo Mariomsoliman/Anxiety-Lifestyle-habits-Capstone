@@ -1,0 +1,10 @@
+problem,the normal way,with the rule
+'N/A' vs empty field,"one NaN for both (no column here contains both, so nothing is lost in this file)",kept apart as text (SurveyArchive)
+real answers read as missing,"children_num: 167,129 × 'None'; siblings_num: 28,491 × 'None'",kept as written (neither field is used here)
+GAD-7 module never shown,"463,398 totals of 0","753 totals of 0; 462,645 with no total"
+codes chosen by pandas,"4,421 of 4,421 totals wrong","0 wrong: scores follow the dictionary order, checked by the impact routing"
+impact summed with the symptoms,"3,478 of 4,421 totals changed; 32 above 21","impact scored separately, 0–3"
+strict exercise lookup,"2,095 of 4,421 GAD-7 respondents' answers rejected","0 rejected: two aliases, raw and canonical kept side by side"
+df.dropna(),"0 of 467,066 records left","4,421 GAD-7 respondents complete on the eleven fields they need"
+header name with no data,"silently filled with NaN, no warning",found by the second parser and marked in the field specification (4.3)
+no record ID,none,"record key unique for all 4,421"

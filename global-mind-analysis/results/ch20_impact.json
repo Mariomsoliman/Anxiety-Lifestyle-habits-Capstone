@@ -1,0 +1,268 @@
+{
+  "calibration": [
+    {
+      "largest |bin gap|": 0.033859514477182495,
+      "mean predicted": 0.5907163825433708,
+      "observed": 0.5885673959068455,
+      "smallest bin": 283,
+      "threshold": ">= somewhat (1+)"
+    },
+    {
+      "largest |bin gap|": 0.021626269762843264,
+      "mean predicted": 0.16246225882936066,
+      "observed": 0.16019760056457305,
+      "smallest bin": 283,
+      "threshold": ">= very (2+)"
+    },
+    {
+      "largest |bin gap|": 0.021122926256739394,
+      "mean predicted": 0.0515326350390015,
+      "observed": 0.051164431898376855,
+      "smallest bin": 283,
+      "threshold": "extremely (3)"
+    }
+  ],
+  "chosen": [
+    {
+      "alpha": 0.0,
+      "lambda": 0.1,
+      "model": "A"
+    },
+    {
+      "alpha": 0.1,
+      "lambda": 0.1,
+      "model": "B"
+    },
+    {
+      "alpha": 0.0,
+      "lambda": 0.1,
+      "model": "A"
+    },
+    {
+      "alpha": 0.03,
+      "lambda": 0.1,
+      "model": "B"
+    },
+    {
+      "alpha": 0.0,
+      "lambda": 0.03,
+      "model": "A"
+    },
+    {
+      "alpha": 0.1,
+      "lambda": 0.03,
+      "model": "B"
+    },
+    {
+      "alpha": 0.0,
+      "lambda": 0.1,
+      "model": "A"
+    },
+    {
+      "alpha": 0.01,
+      "lambda": 0.1,
+      "model": "B"
+    },
+    {
+      "alpha": 0.0,
+      "lambda": 0.03,
+      "model": "A"
+    },
+    {
+      "alpha": 0.03,
+      "lambda": 0.03,
+      "model": "B"
+    },
+    {
+      "alpha": 0.0,
+      "lambda": 0.1,
+      "model": "A"
+    },
+    {
+      "alpha": 0.1,
+      "lambda": 0.1,
+      "model": "B"
+    },
+    {
+      "alpha": 0.0,
+      "lambda": 0.1,
+      "model": "A"
+    },
+    {
+      "alpha": 0.03,
+      "lambda": 0.1,
+      "model": "B"
+    },
+    {
+      "alpha": 0.0,
+      "lambda": 0.1,
+      "model": "A"
+    },
+    {
+      "alpha": 0.03,
+      "lambda": 0.1,
+      "model": "B"
+    },
+    {
+      "alpha": 0.0,
+      "lambda": 0.03,
+      "model": "A"
+    },
+    {
+      "alpha": 0.03,
+      "lambda": 0.03,
+      "model": "B"
+    },
+    {
+      "alpha": 0.0,
+      "lambda": 0.1,
+      "model": "A"
+    },
+    {
+      "alpha": 0.03,
+      "lambda": 0.1,
+      "model": "B"
+    },
+    {
+      "alpha": 0.0,
+      "lambda": 0.03,
+      "model": "A"
+    },
+    {
+      "alpha": 0.03,
+      "lambda": 0.1,
+      "model": "B"
+    },
+    {
+      "alpha": 0.0,
+      "lambda": 0.03,
+      "model": "A"
+    },
+    {
+      "alpha": 0.1,
+      "lambda": 0.03,
+      "model": "B"
+    },
+    {
+      "alpha": 0.0,
+      "lambda": 0.1,
+      "model": "A"
+    },
+    {
+      "alpha": 0.01,
+      "lambda": 0.1,
+      "model": "B"
+    },
+    {
+      "alpha": 0.0,
+      "lambda": 0.1,
+      "model": "A"
+    },
+    {
+      "alpha": 0.03,
+      "lambda": 0.1,
+      "model": "B"
+    },
+    {
+      "alpha": 0.0,
+      "lambda": 0.1,
+      "model": "A"
+    },
+    {
+      "alpha": 0.01,
+      "lambda": 0.1,
+      "model": "B"
+    }
+  ],
+  "fit quality": {
+    "largest remaining Newton step of a final fit": 9.869909471088879e-08,
+    "largest |gradient| of a final fit": 1.0709258341234928e-09
+  },
+  "paired": [
+    {
+      "estimate": 0.0005268213864777916,
+      "high": 0.0015362508809784253,
+      "index": "P8: Model A minus Model B (composition)",
+      "low": -0.0005562238675038017
+    },
+    {
+      "estimate": 0.12780385886854856,
+      "high": 0.14082334563734802,
+      "index": "Model A over the answer frequencies",
+      "low": 0.1156166869004511
+    },
+    {
+      "estimate": 0.0014983033538367534,
+      "high": 0.0034258852584715324,
+      "index": "exploratory: Model B minus Model C (lifestyle)",
+      "low": -0.000417596271613376
+    }
+  ],
+  "records": 2834,
+  "scores": [
+    {
+      "index": "baseline",
+      "mean RPS": 0.4255758627566625,
+      "skill vs baseline": 0.0
+    },
+    {
+      "index": "A",
+      "mean RPS": 0.297772003888114,
+      "skill vs baseline": 0.30030805328267574
+    },
+    {
+      "index": "B",
+      "mean RPS": 0.29724518250163623,
+      "skill vs baseline": 0.3015459556934593
+    },
+    {
+      "index": "C",
+      "mean RPS": 0.29574687914779946,
+      "skill vs baseline": 0.30506660497119686
+    }
+  ],
+  "weights": [
+    {
+      "index": "nervous, on edge",
+      "largest": 0.04728366980382125,
+      "mean over the 15 fits": 0.012954360547770891,
+      "smallest": -0.021034501726559712
+    },
+    {
+      "index": "can't stop worrying",
+      "largest": 0.0014645386439732788,
+      "mean over the 15 fits": -0.018440139590686862,
+      "smallest": -0.041488214126110645
+    },
+    {
+      "index": "worrying too much",
+      "largest": -0.04619642313087634,
+      "mean over the 15 fits": -0.1074047080742652,
+      "smallest": -0.1849138721413888
+    },
+    {
+      "index": "trouble relaxing",
+      "largest": 0.03135258907181213,
+      "mean over the 15 fits": 0.007941188468413586,
+      "smallest": -0.01360971073775935
+    },
+    {
+      "index": "restless",
+      "largest": -0.01321104865432842,
+      "mean over the 15 fits": -0.058033395061395356,
+      "smallest": -0.10793884960236427
+    },
+    {
+      "index": "irritable",
+      "largest": 0.18993795124795504,
+      "mean over the 15 fits": 0.0806652455717871,
+      "smallest": 0.0333727428091873
+    },
+    {
+      "index": "afraid",
+      "largest": 0.12982752186753946,
+      "mean over the 15 fits": 0.08231744813837584,
+      "smallest": 0.020017251638191392
+    }
+  ]
+}

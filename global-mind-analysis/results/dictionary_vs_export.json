@@ -1,0 +1,68 @@
+{
+  "crosstab": {
+    "documented as not running in the export's dates | has answers": 5,
+    "documented as not running in the export's dates | no answers": 63,
+    "documented as running in the export's dates | has answers": 120,
+    "documented as running in the export's dates | no answers": 0,
+    "no dates documented | has answers": 15,
+    "no dates documented | no answers": 2
+  },
+  "disagreements": [
+    {
+      "answered records": 65276,
+      "column": "mental_health_disorder",
+      "documented window": "documented as not running in the export's dates",
+      "end_as_written": "2024-02-01 00:00:00",
+      "role": "not used",
+      "routing_rule": "Answered if mental health treatment status =yes",
+      "start_date": "2023-01-01"
+    },
+    {
+      "answered records": 398,
+      "column": "mood_current",
+      "documented window": "documented as not running in the export's dates",
+      "end_as_written": "2021-09-01 00:00:00",
+      "role": "not used",
+      "routing_rule": "",
+      "start_date": "2020-04-01"
+    },
+    {
+      "answered records": 398,
+      "column": "alertness_current",
+      "documented window": "documented as not running in the export's dates",
+      "end_as_written": "2021-09-01 00:00:00",
+      "role": "not used",
+      "routing_rule": "",
+      "start_date": "2020-04-01"
+    },
+    {
+      "answered records": 410,
+      "column": "physical_complaints",
+      "documented window": "documented as not running in the export's dates",
+      "end_as_written": "2021-09-01 00:00:00",
+      "role": "not used",
+      "routing_rule": "",
+      "start_date": "2020-04-01"
+    },
+    {
+      "answered records": 201,
+      "column": "pregnancy",
+      "documented window": "documented as not running in the export's dates",
+      "end_as_written": "2021-09-01 00:00:00",
+      "role": "not used",
+      "routing_rule": "Answered by female respondents",
+      "start_date": "2020-04-01"
+    }
+  ],
+  "export_dates": [
+    "2022-01-01",
+    "2022-12-31"
+  ],
+  "undocumented_columns": [
+    "Repeat identifier",
+    "Repeat identifier 2",
+    "day",
+    "month",
+    "year"
+  ]
+}

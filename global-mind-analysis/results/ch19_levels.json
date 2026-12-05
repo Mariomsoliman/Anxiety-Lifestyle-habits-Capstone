@@ -1,0 +1,116 @@
+{
+  "countries": [
+    {
+      "country": "United States",
+      "level against the pooled one (ordinary)": -0.5000229267408569,
+      "level high": -0.12044778905912368,
+      "level low": -0.8827083448285684,
+      "records": 604,
+      "shift from leaving the country out": -0.23154616088949137,
+      "shift high": -0.1823122377144241,
+      "shift low": -0.27831403322769027
+    },
+    {
+      "country": "India",
+      "level against the pooled one (ordinary)": 0.3801269353382462,
+      "level high": 0.8435078503100789,
+      "level low": -0.060194084681133,
+      "records": 398,
+      "shift from leaving the country out": 0.05422371118603001,
+      "shift high": 0.08164819947340386,
+      "shift low": 0.02483232351397914
+    },
+    {
+      "country": "United Kingdom",
+      "level against the pooled one (ordinary)": -0.2627270829444878,
+      "level high": 0.23561283095839688,
+      "level low": -0.7573469616347458,
+      "records": 362,
+      "shift from leaving the country out": 0.08190975647067748,
+      "shift high": 0.12046427913517634,
+      "shift low": 0.04477253331203748
+    },
+    {
+      "country": "Philippines",
+      "level against the pooled one (ordinary)": 0.7389278329755766,
+      "level high": 1.2502658921849905,
+      "level low": 0.2271304859986134,
+      "records": 330,
+      "shift from leaving the country out": 0.2309677241840307,
+      "shift high": 0.26174694117333064,
+      "shift low": 0.19823967090679617
+    },
+    {
+      "country": "Kenya",
+      "level against the pooled one (ordinary)": 0.5054673571338943,
+      "level high": 1.1437383539444421,
+      "level low": -0.10112396039172755,
+      "records": 245,
+      "shift from leaving the country out": 0.08799882174826022,
+      "shift high": 0.12032306697859622,
+      "shift low": 0.055139560000109306
+    },
+    {
+      "country": "South Africa",
+      "level against the pooled one (ordinary)": 0.44011411811000056,
+      "level high": 1.089692943168556,
+      "level low": -0.18598923693904704,
+      "records": 226,
+      "shift from leaving the country out": 0.12557524303752932,
+      "shift high": 0.16913504949467342,
+      "shift low": 0.08104143859034385
+    },
+    {
+      "country": "Nigeria",
+      "level against the pooled one (ordinary)": -0.2603085675279826,
+      "level high": 0.3624117222545719,
+      "level low": -0.8839836079865053,
+      "records": 206,
+      "shift from leaving the country out": -0.09343962610015594,
+      "shift high": -0.048246450497759004,
+      "shift low": -0.13583029057926962
+    },
+    {
+      "country": "Pakistan",
+      "level against the pooled one (ordinary)": 0.8618976586537785,
+      "level high": 1.5656262812051676,
+      "level low": 0.13085183263387035,
+      "records": 189,
+      "shift from leaving the country out": 0.035901065103742386,
+      "shift high": 0.07582517883500581,
+      "shift low": -0.004048392744663407
+    },
+    {
+      "country": "Australia",
+      "level against the pooled one (ordinary)": 0.12282024015563774,
+      "level high": 0.9693134200532096,
+      "level low": -0.6937139647281088,
+      "records": 120,
+      "shift from leaving the country out": 0.025488116617452598,
+      "shift high": 0.0876597531508353,
+      "shift low": -0.03478126402671397
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "level against the pooled one (ordinary)": -0.105551352891453,
+      "level high": 0.714161291043598,
+      "level low": -0.9460870274879609,
+      "records": 111,
+      "shift from leaving the country out": -0.04354111565504163,
+      "shift high": 0.001847661257078518,
+      "shift low": -0.0882469415366181
+    }
+  ],
+  "summary": {
+    "countries where leaving out shifts the level (interval excludes 0)": 7,
+    "countries whose left-out slope interval excludes the pooled slope": 2,
+    "countries whose level differs from the pooled one (interval excludes 0)": 3,
+    "mean minus median of all development totals": 1.0389230318993272,
+    "pooled CITL high": 0.9886041744979622,
+    "pooled CITL low": 0.6784246552064732,
+    "pooled CITL of the ordinary model (all development)": 0.8391834196569745,
+    "pooled slope high": 0.889526946656783,
+    "pooled slope low": 0.794817273719737,
+    "pooled slope of the ordinary model": 0.8423510363711827
+  }
+}

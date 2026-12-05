@@ -1,0 +1,12 @@
+{
+  "applies_to": "the sensitivity cohort (all seven GAD-7 items and all four lifestyle answers valid), before the quality exclusion",
+  "commitment": "Run once and never redrawn; no records moved between sets; reserved outcomes used once, in section 21.",
+  "config_sha256": "0400f5aaf41cb47ec6c55b8809ff6332a646b474998531eb47fa475b43feaed4",
+  "conformal_calibration_range": [
+    20,
+    40
+  ],
+  "reserved_percent": 20,
+  "rule": "group key = repeat identifier if present, else record key; h = SHA-256(salt + group key) read as an integer; reserved if h mod 100 < reserved_percent, development otherwise",
+  "salt": "cs156-a2|"
+}

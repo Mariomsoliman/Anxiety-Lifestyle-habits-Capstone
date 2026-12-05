@@ -1,0 +1,38 @@
+{
+  "Exercise frequency": {
+    "KKT violation": 1.4781562640564516e-09,
+    "converged": true,
+    "direction": -1,
+    "iterations": 206,
+    "max |coefficients - lsq_linear (full problem)|": 6.972422639250908e-12,
+    "max |delta - nnls|": 6.968869925572108e-12,
+    "steps fixed at zero": 2
+  },
+  "In-person socializing": {
+    "KKT violation": 1.1534666555235162e-09,
+    "converged": true,
+    "direction": -1,
+    "iterations": 148,
+    "max |coefficients - lsq_linear (full problem)|": 5.1499221553896746e-12,
+    "max |delta - nnls|": 5.1568055381423505e-12,
+    "steps fixed at zero": 0
+  },
+  "Sleep adequacy": {
+    "KKT violation": 2.9743318918917794e-10,
+    "converged": true,
+    "direction": -1,
+    "iterations": 53,
+    "max |coefficients - lsq_linear (full problem)|": 1.3026246747926962e-12,
+    "max |delta - nnls|": 1.3035128532123963e-12,
+    "steps fixed at zero": 0
+  },
+  "Sleep quality": {
+    "KKT violation": 1.573653207742609e-09,
+    "converged": true,
+    "direction": -1,
+    "iterations": 484,
+    "max |coefficients - lsq_linear (full problem)|": 2.010813737740591e-11,
+    "max |delta - nnls|": 2.010414057451726e-11,
+    "steps fixed at zero": 2
+  }
+}

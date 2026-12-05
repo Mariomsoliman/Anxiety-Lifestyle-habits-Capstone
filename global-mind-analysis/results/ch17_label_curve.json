@@ -1,0 +1,385 @@
+{
+  "curve": [
+    {
+      "budget": 100,
+      "condition": "baseline",
+      "gain over independent": -0.02908055232121152,
+      "gain se": 0.0019785214196811774,
+      "mean item RPS": 0.5132279917369386,
+      "rps se": 0.0012122500769926748,
+      "training records (mean)": 100.0
+    },
+    {
+      "budget": 100,
+      "condition": "independent",
+      "gain over independent": 0.0,
+      "gain se": 0.0,
+      "mean item RPS": 0.4841474394157269,
+      "rps se": 0.0021124614629016636,
+      "training records (mean)": 100.0
+    },
+    {
+      "budget": 100,
+      "condition": "equal",
+      "gain over independent": 0.006791444161800891,
+      "gain se": 0.0009660316212334928,
+      "mean item RPS": 0.477355995253926,
+      "rps se": 0.0018942013741288367,
+      "training records (mean)": 100.0
+    },
+    {
+      "budget": 100,
+      "condition": "semantic",
+      "gain over independent": 0.00635404820962319,
+      "gain se": 0.0008371847053779678,
+      "mean item RPS": 0.4777933912061038,
+      "rps se": 0.0021031678860759344,
+      "training records (mean)": 100.0
+    },
+    {
+      "budget": 100,
+      "condition": "shuffled",
+      "gain over independent": 0.0062596396421427,
+      "gain se": 0.0008934380396574995,
+      "mean item RPS": 0.4778877997735842,
+      "rps se": 0.0019565493489754494,
+      "training records (mean)": 100.0
+    },
+    {
+      "budget": 100,
+      "condition": "data-driven",
+      "gain over independent": 0.006761289214588651,
+      "gain se": 0.0010454063203199483,
+      "mean item RPS": 0.4773861502011383,
+      "rps se": 0.0019397295093546566,
+      "training records (mean)": 100.0
+    },
+    {
+      "budget": 200,
+      "condition": "baseline",
+      "gain over independent": -0.040902444417628664,
+      "gain se": 0.0022005894103587866,
+      "mean item RPS": 0.5117245231653514,
+      "rps se": 0.0010923224511439858,
+      "training records (mean)": 200.0
+    },
+    {
+      "budget": 200,
+      "condition": "independent",
+      "gain over independent": 0.0,
+      "gain se": 0.0,
+      "mean item RPS": 0.4708220787477228,
+      "rps se": 0.001969659019362505,
+      "training records (mean)": 200.0
+    },
+    {
+      "budget": 200,
+      "condition": "equal",
+      "gain over independent": 0.009094054059713442,
+      "gain se": 0.0013411094149362182,
+      "mean item RPS": 0.46172802468800944,
+      "rps se": 0.0018801930444659347,
+      "training records (mean)": 200.0
+    },
+    {
+      "budget": 200,
+      "condition": "semantic",
+      "gain over independent": 0.007402417693494962,
+      "gain se": 0.0011929780513113138,
+      "mean item RPS": 0.46341966105422794,
+      "rps se": 0.001743549086277734,
+      "training records (mean)": 200.0
+    },
+    {
+      "budget": 200,
+      "condition": "shuffled",
+      "gain over independent": 0.006382812121858187,
+      "gain se": 0.0012367906290784675,
+      "mean item RPS": 0.4644392666258647,
+      "rps se": 0.0018069857300801984,
+      "training records (mean)": 200.0
+    },
+    {
+      "budget": 200,
+      "condition": "data-driven",
+      "gain over independent": 0.008670541975137402,
+      "gain se": 0.0014029207320249847,
+      "mean item RPS": 0.4621515367725856,
+      "rps se": 0.0018729948050407595,
+      "training records (mean)": 200.0
+    },
+    {
+      "budget": 400,
+      "condition": "baseline",
+      "gain over independent": -0.05408689539650846,
+      "gain se": 0.00158959561435579,
+      "mean item RPS": 0.5097304827417276,
+      "rps se": 0.001107926135200885,
+      "training records (mean)": 400.0
+    },
+    {
+      "budget": 400,
+      "condition": "independent",
+      "gain over independent": 0.0,
+      "gain se": 0.0,
+      "mean item RPS": 0.45564358734521926,
+      "rps se": 0.0013840119674897978,
+      "training records (mean)": 400.0
+    },
+    {
+      "budget": 400,
+      "condition": "equal",
+      "gain over independent": 0.006228734883417483,
+      "gain se": 0.0006600113827234019,
+      "mean item RPS": 0.44941485246180174,
+      "rps se": 0.0013933748490489487,
+      "training records (mean)": 400.0
+    },
+    {
+      "budget": 400,
+      "condition": "semantic",
+      "gain over independent": 0.005041151008615552,
+      "gain se": 0.0005921386828280513,
+      "mean item RPS": 0.4506024363366037,
+      "rps se": 0.0014502289105047719,
+      "training records (mean)": 400.0
+    },
+    {
+      "budget": 400,
+      "condition": "shuffled",
+      "gain over independent": 0.004706906172230835,
+      "gain se": 0.0005782589896202293,
+      "mean item RPS": 0.4509366811729884,
+      "rps se": 0.00140369524526777,
+      "training records (mean)": 400.0
+    },
+    {
+      "budget": 400,
+      "condition": "data-driven",
+      "gain over independent": 0.006256369335445744,
+      "gain se": 0.000653472666853698,
+      "mean item RPS": 0.44938721800977355,
+      "rps se": 0.0013976165523070106,
+      "training records (mean)": 400.0
+    },
+    {
+      "budget": 800,
+      "condition": "baseline",
+      "gain over independent": -0.06103665194526993,
+      "gain se": 0.0014690845503965442,
+      "mean item RPS": 0.5091200540745193,
+      "rps se": 0.0011243680674456963,
+      "training records (mean)": 799.85
+    },
+    {
+      "budget": 800,
+      "condition": "independent",
+      "gain over independent": 0.0,
+      "gain se": 0.0,
+      "mean item RPS": 0.4480834021292496,
+      "rps se": 0.0010702509780591086,
+      "training records (mean)": 799.85
+    },
+    {
+      "budget": 800,
+      "condition": "equal",
+      "gain over independent": 0.002439009765566083,
+      "gain se": 0.00015335559239662715,
+      "mean item RPS": 0.4456443923636835,
+      "rps se": 0.0010338336126088001,
+      "training records (mean)": 799.85
+    },
+    {
+      "budget": 800,
+      "condition": "semantic",
+      "gain over independent": 0.0021848074771493586,
+      "gain se": 0.00016294216898964117,
+      "mean item RPS": 0.44589859465210024,
+      "rps se": 0.0010922667112516758,
+      "training records (mean)": 799.85
+    },
+    {
+      "budget": 800,
+      "condition": "shuffled",
+      "gain over independent": 0.001887939314357759,
+      "gain se": 0.00016520495370703423,
+      "mean item RPS": 0.4461954628148918,
+      "rps se": 0.001061476342605239,
+      "training records (mean)": 799.85
+    },
+    {
+      "budget": 800,
+      "condition": "data-driven",
+      "gain over independent": 0.0023302869161095892,
+      "gain se": 0.00015796294332975376,
+      "mean item RPS": 0.4457531152131399,
+      "rps se": 0.0010401436978080673,
+      "training records (mean)": 799.85
+    },
+    {
+      "budget": 1600,
+      "condition": "baseline",
+      "gain over independent": -0.06471484529550639,
+      "gain se": 0.0016055439741105514,
+      "mean item RPS": 0.508828079608151,
+      "rps se": 0.0011248408464676481,
+      "training records (mean)": 1600.0
+    },
+    {
+      "budget": 1600,
+      "condition": "independent",
+      "gain over independent": 0.0,
+      "gain se": 0.0,
+      "mean item RPS": 0.4441132343126447,
+      "rps se": 0.001119654129395554,
+      "training records (mean)": 1600.0
+    },
+    {
+      "budget": 1600,
+      "condition": "equal",
+      "gain over independent": 0.0008646898551108867,
+      "gain se": 0.00010605936055373748,
+      "mean item RPS": 0.4432485444575338,
+      "rps se": 0.001056518446789438,
+      "training records (mean)": 1600.0
+    },
+    {
+      "budget": 1600,
+      "condition": "semantic",
+      "gain over independent": 0.0007504759443877712,
+      "gain se": 0.00011139339197928862,
+      "mean item RPS": 0.44336275836825695,
+      "rps se": 0.0010526549262152446,
+      "training records (mean)": 1600.0
+    },
+    {
+      "budget": 1600,
+      "condition": "shuffled",
+      "gain over independent": 0.0005617088842844009,
+      "gain se": 9.117088438191611e-05,
+      "mean item RPS": 0.4435515254283603,
+      "rps se": 0.0010684138853850396,
+      "training records (mean)": 1600.0
+    },
+    {
+      "budget": 1600,
+      "condition": "data-driven",
+      "gain over independent": 0.0007687034136055343,
+      "gain se": 0.00010864262843239246,
+      "mean item RPS": 0.443344530899039,
+      "rps se": 0.001055529084578324,
+      "training records (mean)": 1600.0
+    },
+    {
+      "budget": "full",
+      "condition": "baseline",
+      "gain over independent": -0.06616252923677438,
+      "gain se": 0.0016575226715957896,
+      "mean item RPS": 0.5086626645734219,
+      "rps se": 0.0011125878894849652,
+      "training records (mean)": 2733.6
+    },
+    {
+      "budget": "full",
+      "condition": "independent",
+      "gain over independent": 0.0,
+      "gain se": 0.0,
+      "mean item RPS": 0.44250013533664767,
+      "rps se": 0.0011286837581447444,
+      "training records (mean)": 2733.6
+    },
+    {
+      "budget": "full",
+      "condition": "equal",
+      "gain over independent": 0.00011211057546269831,
+      "gain se": 0.00012456537460787853,
+      "mean item RPS": 0.4423880247611849,
+      "rps se": 0.001006501223324275,
+      "training records (mean)": 2733.6
+    },
+    {
+      "budget": "full",
+      "condition": "semantic",
+      "gain over independent": 0.0001067987602618392,
+      "gain se": 0.0001019820308227621,
+      "mean item RPS": 0.44239333657638574,
+      "rps se": 0.0010318143871195585,
+      "training records (mean)": 2733.6
+    },
+    {
+      "budget": "full",
+      "condition": "shuffled",
+      "gain over independent": 7.910641393488182e-06,
+      "gain se": 0.00010009848883855732,
+      "mean item RPS": 0.44249222469525407,
+      "rps se": 0.0010408976545071814,
+      "training records (mean)": 2733.6
+    },
+    {
+      "budget": "full",
+      "condition": "data-driven",
+      "gain over independent": 0.00018135337505782446,
+      "gain se": 8.348995676834025e-05,
+      "mean item RPS": 0.44231878196158964,
+      "rps se": 0.0010471693175719409,
+      "training records (mean)": 2733.6
+    }
+  ],
+  "item_gains_200": [
+    {
+      "data-driven": 0.011408674000117299,
+      "equal": 0.011641799304370596,
+      "index": "nervous, on edge",
+      "semantic": 0.010138937406142624,
+      "shuffled": 0.003783437550529434
+    },
+    {
+      "data-driven": 0.009939402909118576,
+      "equal": 0.010481996480984693,
+      "index": "can't stop worrying",
+      "semantic": 0.008642491225186169,
+      "shuffled": 0.008782549438688381
+    },
+    {
+      "data-driven": 0.007055689150912531,
+      "equal": 0.007704675051569093,
+      "index": "worrying too much",
+      "semantic": 0.005819519757701956,
+      "shuffled": 0.005109755542445785
+    },
+    {
+      "data-driven": 0.008074163361904581,
+      "equal": 0.009009822783112669,
+      "index": "trouble relaxing",
+      "semantic": 0.0037509750242891034,
+      "shuffled": 0.007655719294982715
+    },
+    {
+      "data-driven": 0.009555423967737212,
+      "equal": 0.010155321909325795,
+      "index": "restless",
+      "semantic": 0.00939720662493302,
+      "shuffled": 0.008471885436961368
+    },
+    {
+      "data-driven": 0.007646525071756599,
+      "equal": 0.00760187002414049,
+      "index": "irritable",
+      "semantic": 0.007192644697742762,
+      "shuffled": 0.004191729523369188
+    },
+    {
+      "data-driven": 0.007013915364414809,
+      "equal": 0.007062892864490458,
+      "index": "afraid",
+      "semantic": 0.0068751491184689565,
+      "shuffled": 0.006684608066030301
+    }
+  ],
+  "p7_200": {
+    "high": -0.0013083154224369415,
+    "low": -0.002091896138080443,
+    "resamples where semantic beat equal (of 20)": 2,
+    "semantic minus equal gain": -0.0016901150242640474
+  }
+}

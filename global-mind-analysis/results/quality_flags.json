@@ -1,0 +1,48 @@
+{
+  "GAD-7 respondents checked": 4421,
+  "combinations": [
+    {
+      "did not understand": "no",
+      "fast (under 7 minutes)": "no",
+      "low spread (SD < 0.2)": "no",
+      "records": 4233
+    },
+    {
+      "did not understand": "yes",
+      "fast (under 7 minutes)": "no",
+      "low spread (SD < 0.2)": "no",
+      "records": 157
+    },
+    {
+      "did not understand": "no",
+      "fast (under 7 minutes)": "yes",
+      "low spread (SD < 0.2)": "no",
+      "records": 24
+    },
+    {
+      "did not understand": "no",
+      "fast (under 7 minutes)": "no",
+      "low spread (SD < 0.2)": "yes",
+      "records": 4
+    },
+    {
+      "did not understand": "yes",
+      "fast (under 7 minutes)": "yes",
+      "low spread (SD < 0.2)": "no",
+      "records": 2
+    },
+    {
+      "did not understand": "yes",
+      "fast (under 7 minutes)": "no",
+      "low spread (SD < 0.2)": "yes",
+      "records": 1
+    }
+  ],
+  "flagged by at least one rule": 188,
+  "flagged by more than one rule": 3,
+  "flagged: did not understand": 160,
+  "flagged: fast (under 7 minutes)": 26,
+  "flagged: low spread (SD < 0.2)": 5,
+  "the two SD conventions flag the same records": true,
+  "time_to_complete equals submit minus start, to the second, for every record": true
+}

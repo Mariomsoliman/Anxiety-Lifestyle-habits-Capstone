@@ -1,0 +1,114 @@
+{
+  "order_agreement": [
+    {
+      "encoder": "SBERT",
+      "factor": "Sleep adequacy",
+      "largest": 0.9833685199832702,
+      "levels": 4,
+      "rank correlation of cosine with closeness on the scale": 0.27774602993176545,
+      "smallest cosine between two answers": 0.9541774619883183
+    },
+    {
+      "encoder": "SBERT",
+      "factor": "Sleep quality",
+      "largest": 0.9955498741781457,
+      "levels": 9,
+      "rank correlation of cosine with closeness on the scale": 0.8209511334327841,
+      "smallest cosine between two answers": 0.9689611498153
+    },
+    {
+      "encoder": "SBERT",
+      "factor": "Exercise frequency",
+      "largest": 0.9692160755194658,
+      "levels": 5,
+      "rank correlation of cosine with closeness on the scale": 0.7818393231813857,
+      "smallest cosine between two answers": 0.8563880091784252
+    },
+    {
+      "encoder": "SBERT",
+      "factor": "In-person socializing",
+      "largest": 0.9681202253638487,
+      "levels": 4,
+      "rank correlation of cosine with closeness on the scale": 0.6172133998483676,
+      "smallest cosine between two answers": 0.8744824333111415
+    },
+    {
+      "encoder": "BERT, mean-pooled",
+      "factor": "Sleep adequacy",
+      "largest": 0.9853416314890469,
+      "levels": 4,
+      "rank correlation of cosine with closeness on the scale": 0.5246313898711126,
+      "smallest cosine between two answers": 0.8905367201531517
+    },
+    {
+      "encoder": "BERT, mean-pooled",
+      "factor": "Sleep quality",
+      "largest": 0.9942717374486377,
+      "levels": 9,
+      "rank correlation of cosine with closeness on the scale": 0.9047163317264661,
+      "smallest cosine between two answers": 0.974398691534579
+    },
+    {
+      "encoder": "BERT, mean-pooled",
+      "factor": "Exercise frequency",
+      "largest": 0.9732973130912062,
+      "levels": 5,
+      "rank correlation of cosine with closeness on the scale": 0.5975032225939045,
+      "smallest cosine between two answers": 0.8479124447706937
+    },
+    {
+      "encoder": "BERT, mean-pooled",
+      "factor": "In-person socializing",
+      "largest": 0.9631351382689315,
+      "levels": 4,
+      "rank correlation of cosine with closeness on the scale": 0.6172133998483676,
+      "smallest cosine between two answers": 0.8246779864952302
+    }
+  ],
+  "profile_pairs": 258840,
+  "similarity_table": [
+    {
+      "average cosine between different profiles": 0.9845993570508341,
+      "corr. with ordinal closeness (Spearman)": 0.4764602612783646,
+      "corr. with shared answers (Pearson)": 0.38905399851643707,
+      "corr. with shared answers (Spearman)": 0.43933622481915147,
+      "representation": "SBERT, template A"
+    },
+    {
+      "average cosine between different profiles": 0.9687515292563925,
+      "corr. with ordinal closeness (Spearman)": 0.49597132798652965,
+      "corr. with shared answers (Pearson)": 0.44389473285341463,
+      "corr. with shared answers (Spearman)": 0.46402524710164056,
+      "representation": "SBERT, template B"
+    },
+    {
+      "average cosine between different profiles": 0.979472501143332,
+      "corr. with ordinal closeness (Spearman)": 0.4887235206135624,
+      "corr. with shared answers (Pearson)": 0.45895818653457776,
+      "corr. with shared answers (Spearman)": 0.4891298713737034,
+      "representation": "BERT, mean-pooled"
+    },
+    {
+      "average cosine between different profiles": 0.9598087332703641,
+      "corr. with ordinal closeness (Spearman)": 0.6512561231322098,
+      "corr. with shared answers (Pearson)": 0.6409599160810847,
+      "corr. with shared answers (Spearman)": 0.6269177571523369,
+      "representation": "SBERT, per field"
+    },
+    {
+      "average cosine between different profiles": 2.6615749893776742e-05,
+      "corr. with ordinal closeness (Spearman)": -0.002740244133091315,
+      "corr. with shared answers (Pearson)": -0.0016894439495225926,
+      "corr. with shared answers (Spearman)": -0.0005943057053332166,
+      "representation": "random vectors"
+    },
+    {
+      "average cosine between different profiles": 0.9845993570508341,
+      "corr. with ordinal closeness (Spearman)": 0.010143050754557903,
+      "corr. with shared answers (Pearson)": 0.0015436013837701944,
+      "corr. with shared answers (Spearman)": 0.0019835317982933257,
+      "representation": "permuted SBERT"
+    }
+  ],
+  "template_A_vs_B_spearman": 0.6522623981169069
+}

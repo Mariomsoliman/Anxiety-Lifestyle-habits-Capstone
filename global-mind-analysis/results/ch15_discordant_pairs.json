@@ -1,0 +1,56 @@
+[
+  {
+    "SBERT rank": 5.0,
+    "SBERT similarity": 0.48490844327091787,
+    "pair": "can't stop worrying & restless",
+    "rank gap": -15.0,
+    "reading": "answered alike more than they sound alike",
+    "residual association": 0.043459844682397185,
+    "residual-association rank": 20.0
+  },
+  {
+    "SBERT rank": 6.0,
+    "SBERT similarity": 0.46684078249406696,
+    "pair": "nervous, on edge & restless",
+    "rank gap": -12.0,
+    "reading": "answered alike more than they sound alike",
+    "residual association": 0.0657078759255913,
+    "residual-association rank": 18.0
+  },
+  {
+    "SBERT rank": 7.0,
+    "SBERT similarity": 0.45402736485580514,
+    "pair": "can't stop worrying & irritable",
+    "rank gap": -8.0,
+    "reading": "answered alike more than they sound alike",
+    "residual association": 0.11446250704080477,
+    "residual-association rank": 15.0
+  },
+  {
+    "SBERT rank": 11.0,
+    "SBERT similarity": 0.42638897312396573,
+    "pair": "nervous, on edge & worrying too much",
+    "rank gap": 7.0,
+    "reading": "sound alike more than they are answered alike",
+    "residual association": 0.2324504031620148,
+    "residual-association rank": 4.0
+  },
+  {
+    "SBERT rank": 10.0,
+    "SBERT similarity": 0.4388660856391374,
+    "pair": "trouble relaxing & restless",
+    "rank gap": 7.0,
+    "reading": "sound alike more than they are answered alike",
+    "residual association": 0.29580064773004494,
+    "residual-association rank": 3.0
+  },
+  {
+    "SBERT rank": 15.0,
+    "SBERT similarity": 0.39812665328242475,
+    "pair": "can't stop worrying & trouble relaxing",
+    "rank gap": 6.0,
+    "reading": "sound alike more than they are answered alike",
+    "residual association": 0.1752530951111229,
+    "residual-association rank": 9.0
+  }
+]

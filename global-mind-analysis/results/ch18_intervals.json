@@ -1,0 +1,363 @@
+{
+  "adaptivity": {
+    "CQR widths, smallest / median / largest": [
+      4.0,
+      11.0,
+      18.0
+    ],
+    "plain conformal widths, smallest / largest": [
+      5.0,
+      12.0
+    ],
+    "share of records where CQR is narrower than plain conformal": 0.0810652619256658,
+    "share where it is wider": 0.7635352648522096,
+    "share where the widths are equal": 0.15539947322212466
+  },
+  "by band": [
+    {
+      "band": "0\u20134",
+      "coverage": 0.9125452352231604,
+      "coverage high": 0.9258153519458507,
+      "coverage low": 0.8992154496077248,
+      "mean width": 8.559107358262967,
+      "method": "plain conformal",
+      "records": 1658,
+      "width high": 8.6475611380749,
+      "width low": 8.47438138490769
+    },
+    {
+      "band": "0\u20134",
+      "coverage": 0.8962605548854041,
+      "coverage high": 0.910844715405874,
+      "coverage low": 0.8811007518304964,
+      "mean width": 9.987334137515079,
+      "method": "CQR",
+      "records": 1658,
+      "width high": 10.122377938517179,
+      "width low": 9.858166634108935
+    },
+    {
+      "band": "0\u20134",
+      "coverage": 0.9493365500603136,
+      "coverage high": 0.96016898008449,
+      "coverage low": 0.9384800965018094,
+      "mean width": 10.870325693606755,
+      "method": "mixture (16.4)",
+      "records": 1658,
+      "width high": 11.003013954716742,
+      "width low": 10.735970464135022
+    },
+    {
+      "band": "0\u20134",
+      "coverage": 0.9763513513513513,
+      "coverage high": 0.9932203389830508,
+      "coverage low": 0.9563758389261745,
+      "mean width": 7.35472972972973,
+      "method": "profile (20+ training records)",
+      "records": 296,
+      "width high": 7.597315436241611,
+      "width low": 7.115254237288136
+    },
+    {
+      "band": "5\u20139",
+      "coverage": 0.9297872340425531,
+      "coverage high": 0.9456869009584664,
+      "coverage low": 0.9127659574468086,
+      "mean width": 9.671276595744681,
+      "method": "plain conformal",
+      "records": 940,
+      "width high": 9.770471362009236,
+      "width low": 9.569595354647612
+    },
+    {
+      "band": "5\u20139",
+      "coverage": 0.9638297872340426,
+      "coverage high": 0.975531914893617,
+      "coverage low": 0.9511158342189161,
+      "mean width": 11.886170212765958,
+      "method": "CQR",
+      "records": 940,
+      "width high": 12.070310372691685,
+      "width low": 11.694318802986423
+    },
+    {
+      "band": "5\u20139",
+      "coverage": 0.9861702127659574,
+      "coverage high": 0.9925531914893617,
+      "coverage low": 0.9787234042553191,
+      "mean width": 12.711702127659574,
+      "method": "mixture (16.4)",
+      "records": 940,
+      "width high": 12.883951798270482,
+      "width low": 12.544668728615775
+    },
+    {
+      "band": "5\u20139",
+      "coverage": 0.7528089887640449,
+      "coverage high": 0.8426966292134831,
+      "coverage low": 0.651685393258427,
+      "mean width": 8.640449438202246,
+      "method": "profile (20+ training records)",
+      "records": 89,
+      "width high": 9.202247191011235,
+      "width low": 8.07865168539326
+    },
+    {
+      "band": "10\u201314",
+      "coverage": 0.628755364806867,
+      "coverage high": 0.6695278969957081,
+      "coverage low": 0.5858369098712446,
+      "mean width": 10.221030042918455,
+      "method": "plain conformal",
+      "records": 466,
+      "width high": 10.336909871244636,
+      "width low": 10.105150214592275
+    },
+    {
+      "band": "10\u201314",
+      "coverage": 0.7854077253218884,
+      "coverage high": 0.8218884120171673,
+      "coverage low": 0.7467811158798283,
+      "mean width": 13.229613733905579,
+      "method": "CQR",
+      "records": 466,
+      "width high": 13.472103004291846,
+      "width low": 12.965665236051501
+    },
+    {
+      "band": "10\u201314",
+      "coverage": 0.8454935622317596,
+      "coverage high": 0.8776824034334764,
+      "coverage low": 0.8133047210300429,
+      "mean width": 13.744635193133048,
+      "method": "mixture (16.4)",
+      "records": 466,
+      "width high": 13.944206008583691,
+      "width low": 13.547156652360515
+    },
+    {
+      "band": "10\u201314",
+      "coverage": 0.47058823529411764,
+      "coverage high": 0.6470588235294118,
+      "coverage low": 0.3227941176470601,
+      "mean width": 9.911764705882353,
+      "method": "profile (20+ training records)",
+      "records": 34,
+      "width high": 11.08897058823529,
+      "width low": 8.734558823529412
+    },
+    {
+      "band": "15\u201321",
+      "coverage": 0.2747875354107649,
+      "coverage high": 0.32294617563739375,
+      "coverage low": 0.22946175637393768,
+      "mean width": 10.504249291784703,
+      "method": "plain conformal",
+      "records": 353,
+      "width high": 10.620396600566572,
+      "width low": 10.385269121813032
+    },
+    {
+      "band": "15\u201321",
+      "coverage": 0.43059490084985835,
+      "coverage high": 0.48158640226628896,
+      "coverage low": 0.37960339943342775,
+      "mean width": 14.121813031161473,
+      "method": "CQR",
+      "records": 353,
+      "width high": 14.388101983002834,
+      "width low": 13.858356940509916
+    },
+    {
+      "band": "15\u201321",
+      "coverage": 0.45609065155807366,
+      "coverage high": 0.5070821529745042,
+      "coverage low": 0.40226628895184136,
+      "mean width": 14.648725212464589,
+      "method": "mixture (16.4)",
+      "records": 353,
+      "width high": 14.86685552407932,
+      "width low": 14.433356940509915
+    },
+    {
+      "band": "15\u201321",
+      "coverage": 0.5666666666666667,
+      "coverage high": 0.7333333333333333,
+      "coverage low": 0.4,
+      "mean width": 12.033333333333333,
+      "method": "profile (20+ training records)",
+      "records": 30,
+      "width high": 13.0,
+      "width low": 10.966666666666667
+    }
+  ],
+  "calibration": [
+    {
+      "CQR cut E": 0.0,
+      "alpha chosen, q10 / q50 / q90": "0.1 / 0.001 / 0.01",
+      "calibration records": 674,
+      "calibration scores tied with E": 75,
+      "held-out records with crossed quantiles (q10 > q90)": 0,
+      "k = ceil((n+1)(1-alpha))": 540,
+      "outer fold": 1,
+      "plain conformal cut R": 6.0,
+      "proper training records": 2063
+    },
+    {
+      "CQR cut E": 0.0,
+      "alpha chosen, q10 / q50 / q90": "0.1 / 0.1 / 0.01",
+      "calibration records": 693,
+      "calibration scores tied with E": 110,
+      "held-out records with crossed quantiles (q10 > q90)": 0,
+      "k = ceil((n+1)(1-alpha))": 556,
+      "outer fold": 2,
+      "plain conformal cut R": 6.0,
+      "proper training records": 2036
+    },
+    {
+      "CQR cut E": 0.0,
+      "alpha chosen, q10 / q50 / q90": "0.1 / 0.001 / 0.1",
+      "calibration records": 660,
+      "calibration scores tied with E": 99,
+      "held-out records with crossed quantiles (q10 > q90)": 0,
+      "k = ceil((n+1)(1-alpha))": 529,
+      "outer fold": 3,
+      "plain conformal cut R": 5.611510862325893,
+      "proper training records": 2073
+    },
+    {
+      "CQR cut E": 0.0,
+      "alpha chosen, q10 / q50 / q90": "0.1 / 0.1 / 0.01",
+      "calibration records": 699,
+      "calibration scores tied with E": 106,
+      "held-out records with crossed quantiles (q10 > q90)": 0,
+      "k = ceil((n+1)(1-alpha))": 560,
+      "outer fold": 4,
+      "plain conformal cut R": 5.5714285710865745,
+      "proper training records": 2044
+    },
+    {
+      "CQR cut E": 0.0,
+      "alpha chosen, q10 / q50 / q90": "0.1 / 0.1 / 0.01",
+      "calibration records": 686,
+      "calibration scores tied with E": 111,
+      "held-out records with crossed quantiles (q10 > q90)": 0,
+      "k = ceil((n+1)(1-alpha))": 550,
+      "outer fold": 5,
+      "plain conformal cut R": 5.833333333141104,
+      "proper training records": 2040
+    }
+  ],
+  "coverage": {
+    "all held-out records": [
+      {
+        "coverage": 0.8127011998829382,
+        "coverage high": 0.825475841874085,
+        "coverage low": 0.7997661416913169,
+        "mean width": 9.29265437518291,
+        "method": "plain conformal",
+        "records": 3417,
+        "width high": 9.351282588000824,
+        "width low": 9.232227203301177
+      },
+      {
+        "coverage": 0.8516242317822651,
+        "coverage high": 0.8632798224121497,
+        "coverage low": 0.8391430161446861,
+        "mean width": 11.378987415861868,
+        "method": "CQR",
+        "records": 3417,
+        "width high": 11.489602180941157,
+        "width low": 11.274140318921498
+      },
+      {
+        "coverage": 0.8943517705589699,
+        "coverage high": 0.9041503201517974,
+        "coverage low": 0.8834864107349085,
+        "mean width": 12.159203980099502,
+        "method": "mixture (16.4)",
+        "records": 3417,
+        "width high": 12.258422646191402,
+        "width low": 12.063739099360358
+      },
+      {
+        "coverage": 0.8663697104677061,
+        "coverage high": 0.8970917225950783,
+        "coverage low": 0.8329621380846325,
+        "mean width": 8.115812917594655,
+        "method": "profile (20+ training records)",
+        "records": 449,
+        "width high": 8.371117449664428,
+        "width low": 7.872733583108964
+      }
+    ],
+    "records with a profile interval": [
+      {
+        "coverage": 0.8797327394209354,
+        "coverage high": 0.9086859688195991,
+        "coverage low": 0.8482057965803771,
+        "mean width": 7.66369710467706,
+        "method": "plain conformal",
+        "records": 449,
+        "width high": 7.810690423162583,
+        "width low": 7.518902128186093
+      },
+      {
+        "coverage": 0.9042316258351893,
+        "coverage high": 0.9288928307464892,
+        "coverage low": 0.8755486265775798,
+        "mean width": 8.962138084632517,
+        "method": "CQR",
+        "records": 449,
+        "width high": 9.286353467561522,
+        "width low": 8.66815144766147
+      },
+      {
+        "coverage": 0.9198218262806236,
+        "coverage high": 0.9441995356745148,
+        "coverage low": 0.893569844789357,
+        "mean width": 9.389755011135858,
+        "method": "mixture (16.4)",
+        "records": 449,
+        "width high": 9.605802479285313,
+        "width low": 9.170704486062718
+      },
+      {
+        "coverage": 0.8663697104677061,
+        "coverage high": 0.8973214285714286,
+        "coverage low": 0.8333240534521159,
+        "mean width": 8.115812917594655,
+        "method": "profile (20+ training records)",
+        "records": 449,
+        "width high": 8.383073496659243,
+        "width low": 7.866063938159156
+      }
+    ]
+  },
+  "paired": [
+    {
+      "estimate": 2.086333040678958,
+      "high": 2.155833977292839,
+      "index": "CQR minus plain conformal: width",
+      "low": 2.013158468118228
+    },
+    {
+      "estimate": 0.038923031899326895,
+      "high": 0.04966476326427404,
+      "index": "CQR minus plain conformal: coverage",
+      "low": 0.028721736440049973
+    },
+    {
+      "estimate": 0.7802165642376353,
+      "high": 0.8302120150727285,
+      "index": "mixture minus CQR: width",
+      "low": 0.7307306422437049
+    },
+    {
+      "estimate": 0.04272753877670471,
+      "high": 0.05172451592093459,
+      "index": "mixture minus CQR: coverage",
+      "low": 0.03483606557377049
+    }
+  ]
+}

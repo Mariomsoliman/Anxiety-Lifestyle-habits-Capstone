@@ -1,0 +1,81 @@
+{
+  "E7_every_day_minus_few_days_adjusted": {
+    "estimate": -0.021251772799375068,
+    "high": 0.4106750973907956,
+    "low": -0.4743748188077008
+  },
+  "table": [
+    {
+      "Spearman rho": -0.4060261495324239,
+      "adjusted / unadjusted spread": 0.35846349050762727,
+      "adjusted change, full range": -3.028744954218529,
+      "adjusted slope per level": -1.0095816514061764,
+      "adjusted spread": 2.577777411078455,
+      "factor": "Sleep adequacy",
+      "full range high": -2.2794262243183088,
+      "full range low": -3.7786748003599273,
+      "rho high": -0.37526469386187217,
+      "rho low": -0.43544257826780397,
+      "shape verdict": "linear is enough",
+      "slope high": -0.7598087414394362,
+      "slope low": -1.2595582667866425,
+      "spread high": 3.4217470577209794,
+      "spread low": 1.8617548252074188,
+      "unadjusted spread": 7.1911853768650555
+    },
+    {
+      "Spearman rho": -0.4481391846106218,
+      "adjusted / unadjusted spread": 0.6925564876374957,
+      "adjusted change, full range": -5.303139637852552,
+      "adjusted slope per level": -0.662892454731569,
+      "adjusted spread": 6.020065702929675,
+      "factor": "Sleep quality",
+      "full range high": -4.588291906163194,
+      "full range low": -6.0338194045253575,
+      "rho high": -0.41893511441854436,
+      "rho low": -0.4756345242687062,
+      "shape verdict": "monotone but curved",
+      "slope high": -0.5735364882703993,
+      "slope low": -0.7542274255656697,
+      "spread high": 6.924533198906456,
+      "spread low": 5.164740971862072,
+      "unadjusted spread": 8.692526617526617
+    },
+    {
+      "Spearman rho": -0.2360101660706278,
+      "adjusted / unadjusted spread": 0.529019230521519,
+      "adjusted change, full range": -1.5835319246582236,
+      "adjusted slope per level": -0.3958829811645559,
+      "adjusted spread": 1.777848023680976,
+      "factor": "Exercise frequency",
+      "full range high": -1.1365957562497595,
+      "full range low": -2.0271425276818906,
+      "rho high": -0.20381558137862998,
+      "rho low": -0.26761991673697993,
+      "shape verdict": "monotone but curved",
+      "slope high": -0.2841489390624399,
+      "slope low": -0.5067856319204727,
+      "spread high": 2.33388149877155,
+      "spread low": 1.4035283230291062,
+      "unadjusted spread": 3.360649142996812
+    },
+    {
+      "Spearman rho": -0.2882239969161785,
+      "adjusted / unadjusted spread": 0.5461582560498048,
+      "adjusted change, full range": -2.1542295478020823,
+      "adjusted slope per level": -0.7180765159340274,
+      "adjusted spread": 2.439358735047657,
+      "factor": "In-person socializing",
+      "full range high": -1.7165172376867768,
+      "full range low": -2.5828863686669337,
+      "rho high": -0.25715680595316026,
+      "rho low": -0.3184388424919948,
+      "shape verdict": "linear is enough",
+      "slope high": -0.5721724125622589,
+      "slope low": -0.8609621228889779,
+      "spread high": 2.9042331004840722,
+      "spread low": 1.9821687054065968,
+      "unadjusted spread": 4.466395422987452
+    }
+  ]
+}

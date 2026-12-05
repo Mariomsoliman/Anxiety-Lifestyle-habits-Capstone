@@ -1,0 +1,200 @@
+[
+  {
+    "development": 0.12958199433437864,
+    "development high": 0.18845577372867986,
+    "development low": 0.06652426442976886,
+    "quantity": "Sleep adequacy: unique fraction",
+    "reserved": 0.15926495915898156,
+    "reserved high": 0.261664664377704,
+    "reserved inside the development interval": true,
+    "reserved low": 0.053648226199512795,
+    "unit": "MAE reduction (GAD-7 points)"
+  },
+  {
+    "development": 0.30680651334098086,
+    "development high": 0.36362685130135874,
+    "development low": 0.24638459417304387,
+    "quantity": "Sleep quality: unique fraction",
+    "reserved": 0.2374850771518683,
+    "reserved high": 0.36540958369712057,
+    "reserved inside the development interval": false,
+    "reserved low": 0.0939349559951555,
+    "unit": "MAE reduction (GAD-7 points)"
+  },
+  {
+    "development": 0.29110825534696294,
+    "development high": 0.43801182397280214,
+    "development low": 0.14953300609518413,
+    "quantity": "Exercise frequency: unique fraction",
+    "reserved": 0.29024286458077686,
+    "reserved high": 0.6467293342939506,
+    "reserved inside the development interval": true,
+    "reserved low": -0.11429603923062379,
+    "unit": "MAE reduction (GAD-7 points)"
+  },
+  {
+    "development": 0.24650592853123535,
+    "development high": 0.34199570401423984,
+    "development low": 0.1401157980969671,
+    "quantity": "In-person socializing: unique fraction",
+    "reserved": 0.185193331179278,
+    "reserved high": 0.5853786151798479,
+    "reserved inside the development interval": true,
+    "reserved low": -0.4223525400808182,
+    "unit": "MAE reduction (GAD-7 points)"
+  },
+  {
+    "development": 0.20613654137611376,
+    "development high": 0.2498690264666216,
+    "development low": 0.16183342167339207,
+    "quantity": "sleep adequacy (Owen)",
+    "reserved": 0.2600806382624806,
+    "reserved high": 0.3584517234943715,
+    "reserved inside the development interval": false,
+    "reserved low": 0.16958537024553552,
+    "unit": "MAE reduction (GAD-7 points)"
+  },
+  {
+    "development": 0.36213582790010534,
+    "development high": 0.42545349085001466,
+    "development low": 0.2978337663035899,
+    "quantity": "sleep quality (Owen)",
+    "reserved": 0.34823830377931564,
+    "reserved high": 0.4863973036560698,
+    "reserved inside the development interval": true,
+    "reserved low": 0.21700791101626446,
+    "unit": "MAE reduction (GAD-7 points)"
+  },
+  {
+    "development": 0.3208403172810725,
+    "development high": 0.38103099827671616,
+    "development low": 0.263325396435022,
+    "quantity": "shared by the two sleep measures",
+    "reserved": 0.3775188441789334,
+    "reserved high": 0.5048696216976266,
+    "reserved inside the development interval": true,
+    "reserved low": 0.2596053854275567,
+    "unit": "MAE reduction (GAD-7 points)"
+  },
+  {
+    "development": 0.08690961728698184,
+    "development high": 0.11861932628441216,
+    "development low": 0.055250445547364926,
+    "quantity": "exercise frequency (Owen)",
+    "reserved": 0.09606396729140887,
+    "reserved high": 0.16227307718087342,
+    "reserved inside the development interval": true,
+    "reserved low": 0.03591364118592445,
+    "unit": "MAE reduction (GAD-7 points)"
+  },
+  {
+    "development": 0.13592647352061077,
+    "development high": 0.17686856191425745,
+    "development low": 0.09642213894414943,
+    "quantity": "in-person socializing (Owen)",
+    "reserved": 0.08442304416241292,
+    "reserved high": 0.16448787322634176,
+    "reserved inside the development interval": false,
+    "reserved low": 0.0021059613927652443,
+    "unit": "MAE reduction (GAD-7 points)"
+  },
+  {
+    "development": 0.09837854983849217,
+    "development high": 0.13791334541582798,
+    "development low": 0.05451276487849629,
+    "quantity": "Sleep adequacy: unique fraction",
+    "reserved": 0.07387509540745688,
+    "reserved high": 0.14297284918736256,
+    "reserved inside the development interval": true,
+    "reserved low": -0.01591862493533486,
+    "unit": "share of variance explained"
+  },
+  {
+    "development": 0.26661631699505806,
+    "development high": 0.319473081678002,
+    "development low": 0.2172476456220075,
+    "quantity": "Sleep quality: unique fraction",
+    "reserved": 0.20629097953172304,
+    "reserved high": 0.3080297143043978,
+    "reserved inside the development interval": false,
+    "reserved low": 0.08073566454564501,
+    "unit": "share of variance explained"
+  },
+  {
+    "development": 0.23556867489554728,
+    "development high": 0.32154593214961263,
+    "development low": 0.12608717250567933,
+    "quantity": "Exercise frequency: unique fraction",
+    "reserved": 0.17558963070299746,
+    "reserved high": 0.3241388437480651,
+    "reserved inside the development interval": true,
+    "reserved low": -0.1477826349228789,
+    "unit": "share of variance explained"
+  },
+  {
+    "development": 0.26266550679866985,
+    "development high": 0.32639189994362977,
+    "development low": 0.18745135076762787,
+    "quantity": "In-person socializing: unique fraction",
+    "reserved": 0.026701210403219645,
+    "reserved high": 0.20755680873014076,
+    "reserved inside the development interval": false,
+    "reserved low": -0.5207133412037575,
+    "unit": "share of variance explained"
+  },
+  {
+    "development": 0.07628626876749388,
+    "development high": 0.08998940529839929,
+    "development low": 0.06151072903062959,
+    "quantity": "sleep adequacy (Owen)",
+    "reserved": 0.08720083285227258,
+    "reserved high": 0.11735900030462511,
+    "reserved inside the development interval": true,
+    "reserved low": 0.05614912862508875,
+    "unit": "share of variance explained"
+  },
+  {
+    "development": 0.1269430480095712,
+    "development high": 0.14648788778292757,
+    "development low": 0.10739656422519113,
+    "quantity": "sleep quality (Owen)",
+    "reserved": 0.13075700830124548,
+    "reserved high": 0.17057312740565972,
+    "reserved inside the development interval": true,
+    "reserved low": 0.08782620148344548,
+    "unit": "share of variance explained"
+  },
+  {
+    "development": 0.1278699109162407,
+    "development high": 0.145329850895033,
+    "development low": 0.11113630630923511,
+    "quantity": "shared by the two sleep measures",
+    "reserved": 0.15299571854688235,
+    "reserved high": 0.18677083767050698,
+    "reserved inside the development interval": false,
+    "reserved low": 0.11878828453825042,
+    "unit": "share of variance explained"
+  },
+  {
+    "development": 0.03139030156970508,
+    "development high": 0.04196141188680198,
+    "development low": 0.020287510634148402,
+    "quantity": "exercise frequency (Owen)",
+    "reserved": 0.033563176513564864,
+    "reserved high": 0.05709691725783434,
+    "reserved inside the development interval": true,
+    "reserved low": 0.010691687214741515,
+    "unit": "share of variance explained"
+  },
+  {
+    "development": 0.053617311178964976,
+    "development high": 0.06719416230546899,
+    "development low": 0.039856760303469775,
+    "quantity": "in-person socializing (Owen)",
+    "reserved": 0.03236700664820312,
+    "reserved high": 0.06080764358257892,
+    "reserved inside the development interval": false,
+    "reserved low": 0.005226346584087319,
+    "unit": "share of variance explained"
+  }
+]

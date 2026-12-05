@@ -1,0 +1,16 @@
+{
+  "data_member": "gmp_data_2026-09-28_17-28-57.csv",
+  "members": [
+    {
+      "bytes": 579646239,
+      "member": "gmp_data_2026-09-28_17-28-57.csv",
+      "role": "survey data (used)"
+    },
+    {
+      "bytes": 755,
+      "member": "__MACOSX/._gmp_data_2026-09-28_17-28-57.csv",
+      "role": "macOS metadata (ignored)"
+    }
+  ],
+  "n_columns": 205
+}

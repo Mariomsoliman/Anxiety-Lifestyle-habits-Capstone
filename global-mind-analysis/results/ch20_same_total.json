@@ -1,0 +1,166 @@
+{
+  "summary": {
+    "high": 0.0831951268546458,
+    "low": -0.05478483293894194,
+    "records compared": 1507,
+    "tension-heavy minus worry-heavy, centred difficulty": 0.012530493483286246,
+    "totals compared (30+ records each)": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "totals where tension-heavy report more": 10
+  },
+  "table": [
+    {
+      "mean difficulty, tension-heavy": 0.3181818181818182,
+      "mean difficulty, worry-heavy": 0.23015873015873015,
+      "records": 278.0,
+      "tension-heavy": 44.0,
+      "total": 2,
+      "worry-heavy": 126.0
+    },
+    {
+      "mean difficulty, tension-heavy": 0.4307692307692308,
+      "mean difficulty, worry-heavy": 0.3333333333333333,
+      "records": 268.0,
+      "tension-heavy": 65.0,
+      "total": 3,
+      "worry-heavy": 93.0
+    },
+    {
+      "mean difficulty, tension-heavy": 0.47619047619047616,
+      "mean difficulty, worry-heavy": 0.3684210526315789,
+      "records": 233.0,
+      "tension-heavy": 84.0,
+      "total": 4,
+      "worry-heavy": 38.0
+    },
+    {
+      "mean difficulty, tension-heavy": 0.4489795918367347,
+      "mean difficulty, worry-heavy": 0.6428571428571429,
+      "records": 243.0,
+      "tension-heavy": 49.0,
+      "total": 5,
+      "worry-heavy": 98.0
+    },
+    {
+      "mean difficulty, tension-heavy": 0.7391304347826086,
+      "mean difficulty, worry-heavy": 0.7948717948717948,
+      "records": 223.0,
+      "tension-heavy": 92.0,
+      "total": 6,
+      "worry-heavy": 39.0
+    },
+    {
+      "mean difficulty, tension-heavy": 0.9444444444444444,
+      "mean difficulty, worry-heavy": 0.7777777777777778,
+      "records": 181.0,
+      "tension-heavy": 18.0,
+      "total": 7,
+      "worry-heavy": 63.0
+    },
+    {
+      "mean difficulty, tension-heavy": 0.8809523809523809,
+      "mean difficulty, worry-heavy": 0.8688524590163934,
+      "records": 146.0,
+      "tension-heavy": 42.0,
+      "total": 8,
+      "worry-heavy": 61.0
+    },
+    {
+      "mean difficulty, tension-heavy": 1.0769230769230769,
+      "mean difficulty, worry-heavy": 0.9142857142857143,
+      "records": 147.0,
+      "tension-heavy": 65.0,
+      "total": 9,
+      "worry-heavy": 35.0
+    },
+    {
+      "mean difficulty, tension-heavy": 1.0740740740740742,
+      "mean difficulty, worry-heavy": 1.0434782608695652,
+      "records": 110.0,
+      "tension-heavy": 27.0,
+      "total": 10,
+      "worry-heavy": 46.0
+    },
+    {
+      "mean difficulty, tension-heavy": 1.096774193548387,
+      "mean difficulty, worry-heavy": 1.2,
+      "records": 94.0,
+      "tension-heavy": 31.0,
+      "total": 11,
+      "worry-heavy": 35.0
+    },
+    {
+      "mean difficulty, tension-heavy": 1.096774193548387,
+      "mean difficulty, worry-heavy": 1.0,
+      "records": 96.0,
+      "tension-heavy": 31.0,
+      "total": 12,
+      "worry-heavy": 45.0
+    },
+    {
+      "mean difficulty, tension-heavy": 1.2564102564102564,
+      "mean difficulty, worry-heavy": 1.34375,
+      "records": 92.0,
+      "tension-heavy": 39.0,
+      "total": 13,
+      "worry-heavy": 32.0
+    },
+    {
+      "mean difficulty, tension-heavy": 1.1851851851851851,
+      "mean difficulty, worry-heavy": 1.3461538461538463,
+      "records": 74.0,
+      "tension-heavy": 27.0,
+      "total": 14,
+      "worry-heavy": 26.0
+    },
+    {
+      "mean difficulty, tension-heavy": 1.5,
+      "mean difficulty, worry-heavy": 1.3333333333333333,
+      "records": 78.0,
+      "tension-heavy": 30.0,
+      "total": 15,
+      "worry-heavy": 24.0
+    },
+    {
+      "mean difficulty, tension-heavy": 1.4736842105263157,
+      "mean difficulty, worry-heavy": 2.1578947368421053,
+      "records": 54.0,
+      "tension-heavy": 19.0,
+      "total": 16,
+      "worry-heavy": 19.0
+    },
+    {
+      "mean difficulty, tension-heavy": 2.25,
+      "mean difficulty, worry-heavy": 1.8333333333333333,
+      "records": 41.0,
+      "tension-heavy": 16.0,
+      "total": 17,
+      "worry-heavy": 12.0
+    },
+    {
+      "mean difficulty, tension-heavy": 1.9333333333333333,
+      "mean difficulty, worry-heavy": 1.9523809523809523,
+      "records": 56.0,
+      "tension-heavy": 15.0,
+      "total": 18,
+      "worry-heavy": 21.0
+    }
+  ]
+}

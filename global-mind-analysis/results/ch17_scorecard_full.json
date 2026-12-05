@@ -1,0 +1,120 @@
+{
+  "item_gains": [
+    {
+      "data-driven": 0.0004491147221359286,
+      "equal": 0.00044805160479186447,
+      "index": "nervous, on edge",
+      "semantic": 0.00024122422629916797,
+      "shuffled": 0.00041447363591234584
+    },
+    {
+      "data-driven": 0.0003715187782151917,
+      "equal": 0.00034306032401517587,
+      "index": "can't stop worrying",
+      "semantic": 0.00036305000456029714,
+      "shuffled": 3.462824240311726e-05
+    },
+    {
+      "data-driven": 0.0005343145971564591,
+      "equal": 0.00041140870643227784,
+      "index": "worrying too much",
+      "semantic": 0.00038826658074323953,
+      "shuffled": 0.0002272308017253712
+    },
+    {
+      "data-driven": -0.0004993011265688926,
+      "equal": -0.0006957285148553702,
+      "index": "trouble relaxing",
+      "semantic": 2.1936202500673596e-05,
+      "shuffled": -0.0004412027104889516
+    },
+    {
+      "data-driven": -0.00024899146811087705,
+      "equal": -0.00035519263692947715,
+      "index": "restless",
+      "semantic": -0.0006846614889149982,
+      "shuffled": 5.328461301610118e-05
+    },
+    {
+      "data-driven": 0.0005871140126628275,
+      "equal": 0.0009501433639347781,
+      "index": "irritable",
+      "semantic": 0.001025255647534329,
+      "shuffled": 0.00028828415824220475
+    },
+    {
+      "data-driven": -0.00020724754464609388,
+      "equal": -0.0004459303323205309,
+      "index": "afraid",
+      "semantic": -0.0004811946251355703,
+      "shuffled": -2.0137161266255497e-05
+    }
+  ],
+  "p7_full": {
+    "high": 0.00024772510368528347,
+    "low": -0.000183618003535187,
+    "semantic minus equal gain": 3.115200464548783e-05
+  },
+  "scorecard": [
+    {
+      "condition": "independent",
+      "gain over equal": -9.36875021526746e-05,
+      "gain over equal high": 0.0002662664695944732,
+      "gain over equal low": -0.0004345162409422084,
+      "gain over independent": NaN,
+      "gain over independent high": NaN,
+      "gain over independent low": NaN,
+      "lambda chosen (15 fits)": "0 x15",
+      "mean item RPS": 0.4421827969398958,
+      "skill vs baseline": 0.13068183275716158
+    },
+    {
+      "condition": "equal",
+      "gain over equal": NaN,
+      "gain over equal high": NaN,
+      "gain over equal low": NaN,
+      "gain over independent": 9.36875021526746e-05,
+      "gain over independent high": 0.0004550369640307305,
+      "gain over independent low": -0.00027454534793740226,
+      "lambda chosen (15 fits)": "0.01 x8, 0.001 x7",
+      "mean item RPS": 0.44208910943774316,
+      "skill vs baseline": 0.13086601958719782
+    },
+    {
+      "condition": "semantic",
+      "gain over equal": 3.115200464548783e-05,
+      "gain over equal high": 0.00024772510368528347,
+      "gain over equal low": -0.000183618003535187,
+      "gain over independent": 0.0001248395067981624,
+      "gain over independent high": 0.0005169226486516224,
+      "gain over independent low": -0.0002526601493266317,
+      "lambda chosen (15 fits)": "100 x3, 10 x3, 3 x1, 1 x4, 0.1 x1, 0.01 x1, 0.001 x2",
+      "mean item RPS": 0.44205795743309767,
+      "skill vs baseline": 0.13092726349757106
+    },
+    {
+      "condition": "shuffled",
+      "gain over equal": -1.4178705074970665e-05,
+      "gain over equal high": 0.00016637650518590646,
+      "gain over equal low": -0.00019869374008306545,
+      "gain over independent": 7.950879707770394e-05,
+      "gain over independent high": 0.0003038752488211237,
+      "gain over independent low": -0.0001490018944697806,
+      "lambda chosen (15 fits)": "0.01 x6, 0.001 x6, 0.0001 x3",
+      "mean item RPS": 0.44210328814281813,
+      "skill vs baseline": 0.1308381446766519
+    },
+    {
+      "condition": "data-driven",
+      "gain over equal": 4.724420796797294e-05,
+      "gain over equal high": 0.0001789387916642062,
+      "gain over equal low": -8.595984236411675e-05,
+      "gain over independent": 0.00014093171012064752,
+      "gain over independent high": 0.00042678324825584933,
+      "gain over independent low": -0.00014195247578501502,
+      "lambda chosen (15 fits)": "0.01 x9, 0.001 x6",
+      "mean item RPS": 0.4420418652297752,
+      "skill vs baseline": 0.13095890028850005
+    }
+  ]
+}

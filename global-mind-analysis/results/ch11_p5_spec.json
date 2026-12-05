@@ -1,0 +1,12 @@
+{
+  "chapter_21": "refit on all development (penalty re-tuned on unseen-profile inner folds); scored once on reserved primary-cohort records whose profile never appears in development; Holm across P1, P3-P9",
+  "comparators": [
+    "one-hot",
+    "random vectors"
+  ],
+  "development_preview": "11.9, unseen-profile folds",
+  "encoder": "SBERT, template A (all-mpnet-base-v2)",
+  "metric": "paired MAE gain, unseen profiles",
+  "reserved_primary_records": 816,
+  "reserved_records_with_unseen_profiles": 21
+}

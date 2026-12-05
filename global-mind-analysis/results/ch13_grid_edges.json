@@ -1,0 +1,12 @@
+{
+  "smooth quality": {
+    "lambda_s = 0 (free)": 0,
+    "lambda_s = largest (1e5, ~linear)": 0
+  },
+  "smooth quality + pooled interaction": {
+    "lambda_s = 0 (free)": 0,
+    "lambda_s = largest (1e5, ~linear)": 0,
+    "lambda_u = largest (1e6, ~no interaction)": 1,
+    "lambda_u = smallest (1)": 0
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "unseen-profile folds | BERT, mean-pooled": {
+    "at largest penalty": 0,
+    "at smallest penalty": 0,
+    "chosen penalties": {
+      "0.01": 1,
+      "0.0316228": 14
+    }
+  },
+  "unseen-profile folds | SBERT, per field": {
+    "at largest penalty": 0,
+    "at smallest penalty": 0,
+    "chosen penalties": {
+      "0.0316228": 3,
+      "0.1": 12
+    }
+  },
+  "unseen-profile folds | SBERT, template A": {
+    "at largest penalty": 0,
+    "at smallest penalty": 0,
+    "chosen penalties": {
+      "0.00316228": 1,
+      "0.01": 1,
+      "0.0316228": 11,
+      "0.1": 2
+    }
+  },
+  "unseen-profile folds | SBERT, template B": {
+    "at largest penalty": 0,
+    "at smallest penalty": 0,
+    "chosen penalties": {
+      "0.01": 2,
+      "0.0316228": 13
+    }
+  },
+  "unseen-profile folds | one-hot": {
+    "at largest penalty": 0,
+    "at smallest penalty": 3,
+    "chosen penalties": {
+      "0.1": 1,
+      "0.316228": 5,
+      "1": 4,
+      "1e-07": 3,
+      "3.16228e-06": 2
+    }
+  },
+  "unseen-profile folds | ordinal": {
+    "at largest penalty": 0,
+    "at smallest penalty": 0,
+    "chosen penalties": {
+      "1": 1,
+      "10": 6,
+      "3.16228": 8
+    }
+  },
+  "unseen-profile folds | permuted SBERT": {
+    "at largest penalty": 11,
+    "at smallest penalty": 0,
+    "chosen penalties": {
+      "1": 2,
+      "10": 1,
+      "100": 1,
+      "10000": 11
+    }
+  },
+  "unseen-profile folds | random vectors": {
+    "at largest penalty": 5,
+    "at smallest penalty": 0,
+    "chosen penalties": {
+      "100": 7,
+      "1000": 1,
+      "10000": 5,
+      "31.6228": 1,
+      "3162.28": 1
+    }
+  },
+  "usual folds | BERT, mean-pooled": {
+    "at largest penalty": 0,
+    "at smallest penalty": 0,
+    "chosen penalties": {
+      "0.01": 2,
+      "0.0316228": 13
+    }
+  },
+  "usual folds | SBERT, per field": {
+    "at largest penalty": 0,
+    "at smallest penalty": 0,
+    "chosen penalties": {
+      "0.0316228": 1,
+      "0.1": 14
+    }
+  },
+  "usual folds | SBERT, template A": {
+    "at largest penalty": 0,
+    "at smallest penalty": 0,
+    "chosen penalties": {
+      "0.01": 3,
+      "0.0316228": 12
+    }
+  },
+  "usual folds | SBERT, template B": {
+    "at largest penalty": 0,
+    "at smallest penalty": 0,
+    "chosen penalties": {
+      "0.01": 1,
+      "0.0316228": 14
+    }
+  },
+  "usual folds | one-hot": {
+    "at largest penalty": 0,
+    "at smallest penalty": 0,
+    "chosen penalties": {
+      "0.1": 3,
+      "0.316228": 10,
+      "1": 2
+    }
+  },
+  "usual folds | ordinal": {
+    "at largest penalty": 0,
+    "at smallest penalty": 0,
+    "chosen penalties": {
+      "1": 1,
+      "10": 2,
+      "3.16228": 12
+    }
+  },
+  "usual folds | permuted SBERT": {
+    "at largest penalty": 0,
+    "at smallest penalty": 0,
+    "chosen penalties": {
+      "1e-05": 7,
+      "1e-06": 1,
+      "3.16228e-05": 6,
+      "3.16228e-06": 1
+    }
+  },
+  "usual folds | random vectors": {
+    "at largest penalty": 0,
+    "at smallest penalty": 0,
+    "chosen penalties": {
+      "3.16228": 15
+    }
+  }
+}

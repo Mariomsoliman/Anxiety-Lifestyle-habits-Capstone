@@ -1,0 +1,53 @@
+{
+  "distinct_mixes_all_development": 1196,
+  "observed": [
+    {
+      "GAD-7 total": 5,
+      "development records": 243,
+      "different mixes observed": 91,
+      "possible mixes": 413,
+      "records sharing the most common mix": "41",
+      "share of records with a mix no other record at this total has": 0.251
+    },
+    {
+      "GAD-7 total": 10,
+      "development records": 110,
+      "different mixes observed": 87,
+      "possible mixes": 2128,
+      "records sharing the most common mix": "<10",
+      "share of records with a mix no other record at this total has": 0.655
+    },
+    {
+      "GAD-7 total": 15,
+      "development records": 78,
+      "different mixes observed": 57,
+      "possible mixes": 728,
+      "records sharing the most common mix": "<10",
+      "share of records with a mix no other record at this total has": 0.577
+    }
+  ],
+  "possible_mixes_per_total": [
+    1,
+    7,
+    28,
+    84,
+    203,
+    413,
+    728,
+    1128,
+    1554,
+    1918,
+    2128,
+    2128,
+    1918,
+    1554,
+    1128,
+    728,
+    413,
+    203,
+    84,
+    28,
+    7,
+    1
+  ]
+}

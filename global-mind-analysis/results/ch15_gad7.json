@@ -1,0 +1,290 @@
+{
+  "alignment": [
+    {
+      "alignment": 0.20838505409762367,
+      "behaviour": "raw",
+      "bootstrap high": 0.294669490559921,
+      "bootstrap low": 0.08302841999202193,
+      "exact permutation p": 0.2396825396825397,
+      "random-vector null: share at least as large": 0.18,
+      "representation": "TF-IDF"
+    },
+    {
+      "alignment": 0.10419252704881184,
+      "behaviour": "residual",
+      "bootstrap high": 0.18559293880569608,
+      "bootstrap low": -0.001628008235137685,
+      "exact permutation p": 0.326984126984127,
+      "random-vector null: share at least as large": 0.323,
+      "representation": "TF-IDF"
+    },
+    {
+      "alignment": -0.2077922077922078,
+      "behaviour": "raw",
+      "bootstrap high": -0.07142857142857142,
+      "bootstrap low": -0.32987012987012987,
+      "exact permutation p": 0.7619047619047619,
+      "random-vector null: share at least as large": 0.825,
+      "representation": "GloVe (SIF)"
+    },
+    {
+      "alignment": -0.14415584415584415,
+      "behaviour": "residual",
+      "bootstrap high": -0.06357142857142892,
+      "bootstrap low": -0.24805194805194805,
+      "exact permutation p": 0.7337301587301587,
+      "random-vector null: share at least as large": 0.728,
+      "representation": "GloVe (SIF)"
+    },
+    {
+      "alignment": 0.0,
+      "behaviour": "raw",
+      "bootstrap high": 0.12467532467532468,
+      "bootstrap low": -0.08055194805194806,
+      "exact permutation p": 0.4448412698412698,
+      "random-vector null: share at least as large": 0.535,
+      "representation": "BERT, mean-pooled"
+    },
+    {
+      "alignment": 0.01818181818181818,
+      "behaviour": "residual",
+      "bootstrap high": 0.10262987012986996,
+      "bootstrap low": -0.08961038961038961,
+      "exact permutation p": 0.44761904761904764,
+      "random-vector null: share at least as large": 0.481,
+      "representation": "BERT, mean-pooled"
+    },
+    {
+      "alignment": 0.39090909090909093,
+      "behaviour": "raw",
+      "bootstrap high": 0.5273051948051946,
+      "bootstrap low": 0.3064935064935065,
+      "exact permutation p": 0.10555555555555556,
+      "random-vector null: share at least as large": 0.038,
+      "representation": "SBERT"
+    },
+    {
+      "alignment": 0.4597402597402597,
+      "behaviour": "residual",
+      "bootstrap high": 0.5337987012987011,
+      "bootstrap low": 0.3259415584415584,
+      "exact permutation p": 0.015277777777777777,
+      "random-vector null: share at least as large": 0.019,
+      "representation": "SBERT"
+    },
+    {
+      "alignment": 0.34710971799654183,
+      "behaviour": "raw",
+      "bootstrap high": NaN,
+      "bootstrap low": NaN,
+      "exact permutation p": 0.05,
+      "random-vector null: share at least as large": NaN,
+      "representation": "SBERT given TF-IDF"
+    },
+    {
+      "alignment": 0.5318445909649653,
+      "behaviour": "residual",
+      "bootstrap high": NaN,
+      "bootstrap low": NaN,
+      "exact permutation p": 0.012301587301587301,
+      "random-vector null: share at least as large": NaN,
+      "representation": "SBERT given TF-IDF"
+    }
+  ],
+  "glove_coverage": {
+    "GAD-7 prompts": "45 of 45 tokens",
+    "MHQ items": "921 of 921 tokens"
+  },
+  "leave_one_out": [
+    {
+      "BERT, mean-pooled, raw": -0.0035714285714285713,
+      "BERT, mean-pooled, residual": -0.017857142857142856,
+      "GloVe (SIF), raw": -0.05357142857142857,
+      "GloVe (SIF), residual": 0.03214285714285714,
+      "SBERT, raw": 0.4607142857142857,
+      "SBERT, residual": 0.5071428571428571,
+      "TF-IDF, raw": 0.2246535973235387,
+      "TF-IDF, residual": -0.05871628111865216,
+      "left out": "nervous, on edge"
+    },
+    {
+      "BERT, mean-pooled, raw": -0.09642857142857143,
+      "BERT, mean-pooled, residual": -0.03571428571428571,
+      "GloVe (SIF), raw": 0.007142857142857143,
+      "GloVe (SIF), residual": 0.02857142857142857,
+      "SBERT, raw": 0.23214285714285715,
+      "SBERT, residual": 0.5428571428571428,
+      "TF-IDF, raw": 0.05433134494683321,
+      "TF-IDF, residual": 0.10866268989366643,
+      "left out": "can't stop worrying"
+    },
+    {
+      "BERT, mean-pooled, raw": -0.2357142857142857,
+      "BERT, mean-pooled, residual": -0.1392857142857143,
+      "GloVe (SIF), raw": -0.3821428571428571,
+      "GloVe (SIF), residual": -0.3107142857142857,
+      "SBERT, raw": 0.34285714285714286,
+      "SBERT, residual": 0.25357142857142856,
+      "TF-IDF, raw": 0.1318254092243943,
+      "TF-IDF, residual": -0.12119432783533024,
+      "left out": "worrying too much"
+    },
+    {
+      "BERT, mean-pooled, raw": 0.4607142857142857,
+      "BERT, mean-pooled, residual": 0.18571428571428572,
+      "GloVe (SIF), raw": -0.04642857142857143,
+      "GloVe (SIF), residual": -0.15714285714285714,
+      "SBERT, raw": 0.5928571428571429,
+      "SBERT, residual": 0.48214285714285715,
+      "TF-IDF, raw": 0.406940596832817,
+      "TF-IDF, residual": 0.15310636316482226,
+      "left out": "trouble relaxing"
+    },
+    {
+      "BERT, mean-pooled, raw": 0.16071428571428573,
+      "BERT, mean-pooled, residual": 0.38571428571428573,
+      "GloVe (SIF), raw": 0.02142857142857143,
+      "GloVe (SIF), residual": 0.21785714285714286,
+      "SBERT, raw": 0.49642857142857144,
+      "SBERT, residual": 0.6785714285714286,
+      "TF-IDF, raw": 0.17647595105846334,
+      "TF-IDF, residual": 0.36145676722817793,
+      "left out": "restless"
+    },
+    {
+      "BERT, mean-pooled, raw": -0.07857142857142857,
+      "BERT, mean-pooled, residual": 0.0,
+      "GloVe (SIF), raw": -0.4928571428571429,
+      "GloVe (SIF), residual": -0.31785714285714284,
+      "SBERT, raw": 0.32142857142857145,
+      "SBERT, residual": 0.48928571428571427,
+      "TF-IDF, raw": 0.19250668437592436,
+      "TF-IDF, residual": 0.22917462425705282,
+      "left out": "irritable"
+    },
+    {
+      "BERT, mean-pooled, raw": 0.014285714285714285,
+      "BERT, mean-pooled, residual": -0.10714285714285714,
+      "GloVe (SIF), raw": -0.23214285714285715,
+      "GloVe (SIF), residual": -0.4107142857142857,
+      "SBERT, raw": 0.34285714285714286,
+      "SBERT, residual": 0.36428571428571427,
+      "TF-IDF, raw": 0.25727216961535015,
+      "TF-IDF, residual": 0.004252432555625622,
+      "left out": "afraid"
+    }
+  ],
+  "model_revisions": {
+    "all-mpnet-base-v2": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+    "bert-base-uncased": "86b5e0934494bd15c9632b12f734a8a67f723594",
+    "glove": "0a7aebbe49097dc6e5ffff7a25e9aa20181a6e862050ca68bd2f36e056739e00"
+  },
+  "p6_preview": {
+    "exact permutation p": 0.012301587301587301,
+    "significant at 0.05 on development": true,
+    "statistic": 0.5318445909649653
+  },
+  "similarities": {
+    "BERT, mean-pooled": [
+      0.6287014912541675,
+      0.6475286365458204,
+      0.42443877340227837,
+      0.6199691284628086,
+      0.7285847168096629,
+      0.6819383378070718,
+      0.757085397275162,
+      0.538304631753173,
+      0.7303497368095928,
+      0.6280468288517834,
+      0.6711031935805283,
+      0.5735005347097301,
+      0.7179997657611836,
+      0.6314063609559925,
+      0.7197666687308109,
+      0.44526368250519766,
+      0.4731643619941993,
+      0.45109509399775155,
+      0.640795840857614,
+      0.6419884855872489,
+      0.5771462517736845
+    ],
+    "GloVe (SIF)": [
+      0.06394263757555839,
+      0.1533093844612389,
+      0.16093865094715942,
+      0.3219047242741346,
+      0.32742684630850166,
+      0.3412621185845196,
+      0.25184944835181955,
+      0.10513260287969263,
+      0.3398897314121738,
+      0.17570953635849026,
+      0.15568743184365966,
+      0.1864832095534572,
+      0.3252042627575144,
+      0.1271028308929188,
+      0.43165192800485036,
+      0.09043682149194182,
+      0.014620802044470997,
+      0.07667307892213462,
+      0.2777112117814551,
+      0.3228955166504773,
+      0.1723762293876221
+    ],
+    "SBERT": [
+      0.5805194366082775,
+      0.42638897312396573,
+      0.41689450475263296,
+      0.46684078249406696,
+      0.43918876845437865,
+      0.7062185794132562,
+      0.6601999833558551,
+      0.39812665328242475,
+      0.48490844327091787,
+      0.45402736485580514,
+      0.5535893045794167,
+      0.40575583242075297,
+      0.25227148145460093,
+      0.3805026946114108,
+      0.41840062078693985,
+      0.4388660856391374,
+      0.38444874234628956,
+      0.3248872302938618,
+      0.44054470266285534,
+      0.377585496285927,
+      0.3562673991199877
+    ],
+    "TF-IDF": [
+      0.03790844954864809,
+      0.0,
+      0.0,
+      0.0,
+      0.043168798056747684,
+      0.07093842398489086,
+      0.07641776894091444,
+      0.0,
+      0.11968729458615611,
+      0.039739343309576125,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "texts": {
+    "GAD7_afraid": "Feeling afraid, as if something awful might happen",
+    "GAD7_irritable": "Becoming easily annoyed or irritable",
+    "GAD7_nervous": "Feeling nervous, anxious, or on edge",
+    "GAD7_relax": "Trouble relaxing",
+    "GAD7_restless": "Being so restless that it is hard to sit still",
+    "GAD7_self_control": "Worrying too much about different things",
+    "GAD7_worry": "Not being able to stop or control worrying"
+  }
+}

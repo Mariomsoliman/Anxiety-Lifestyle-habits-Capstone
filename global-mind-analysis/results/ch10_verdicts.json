@@ -1,0 +1,42 @@
+[
+  {
+    "comparison": "SVR, one-hot  vs  floor: training median",
+    "estimate": 0.7948739805078269,
+    "high": 0.89104158640533,
+    "low": 0.7002875376570507,
+    "question": "overall accuracy (MAE)",
+    "verdict": "SVR, one-hot better"
+  },
+  {
+    "comparison": "forest, ordinal  vs  ridge, one-hot",
+    "estimate": -0.16193636318453064,
+    "high": 0.005825064835067707,
+    "low": -0.3412589070584895,
+    "question": "nonlinearity, mean models (squared error)",
+    "verdict": "no detectable difference"
+  },
+  {
+    "comparison": "SVR, one-hot  vs  median ridge, one-hot",
+    "estimate": 0.003765520424014048,
+    "high": 0.015068242733347037,
+    "low": -0.007623935965206733,
+    "question": "nonlinearity, median models (MAE)",
+    "verdict": "no detectable difference"
+  },
+  {
+    "comparison": "SVR, ordinal  vs  SVR, one-hot",
+    "estimate": -0.005209843815280871,
+    "high": 0.012599630601778511,
+    "low": -0.02354856409190098,
+    "question": "representation, SVR (MAE)",
+    "verdict": "no detectable difference"
+  },
+  {
+    "comparison": "ridge, ordinal  vs  ridge, one-hot",
+    "estimate": -0.6326771743830358,
+    "high": -0.3392848058599099,
+    "low": -0.9083591290955331,
+    "question": "representation, ridge (squared error)",
+    "verdict": "ridge, one-hot better"
+  }
+]

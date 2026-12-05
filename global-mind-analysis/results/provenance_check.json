@@ -1,0 +1,19 @@
+{
+  "all_match": true,
+  "files": [
+    {
+      "bytes": 78049189,
+      "file": "survey ZIP",
+      "matches PROVENANCE.md": true,
+      "path": "data/gmp_data_2026-09-28_17-28-57.csv.zip",
+      "sha256 (first 16)": "85ab91ecb920ad39"
+    },
+    {
+      "bytes": 148821,
+      "file": "data dictionary",
+      "matches PROVENANCE.md": true,
+      "path": "data/Global_Mind_Data_Dictionary.xlsx",
+      "sha256 (first 16)": "63f7e91867a83833"
+    }
+  ]
+}

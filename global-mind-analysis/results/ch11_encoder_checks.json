@@ -1,0 +1,10 @@
+{
+  "SBERT, development profiles: max |primal - dual| (alpha = 1)": 2.1582735598713043e-13,
+  "SBERT: max |profile-level - record-level ridge| (alpha = 1)": 7.638334409421077e-13,
+  "distinct field sentences (22 answer options)": 22,
+  "distinct sentences, template A / template B": "720 / 720",
+  "model files checked against models/MODELS.json": 22,
+  "profiles that keep their own vector after permuting": 0,
+  "re-encoded sample vs cache, max |difference| (BERT)": 0.0,
+  "re-encoded sample vs cache, max |difference| (SBERT)": 0.0
+}

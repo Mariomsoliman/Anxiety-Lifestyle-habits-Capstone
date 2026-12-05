@@ -1,0 +1,20 @@
+{
+  "80% interval: average width (points)": 12.159203980099502,
+  "80% interval: share of people inside": 0.8943517705589699,
+  "Brier for T >= 10, base rate": 0.18224068644005378,
+  "Brier for T >= 10, forecast": 0.14658897871370252,
+  "Brier gain": 0.035651707726351296,
+  "Brier gain high": 0.04084740029205656,
+  "Brier gain low": 0.030706147992433507,
+  "MAE gain": 0.7854843429909277,
+  "MAE gain high": 0.8747556848559692,
+  "MAE gain low": 0.6973646644062572,
+  "MAE of the forecast median": 3.590869183494293,
+  "MAE of the training median": 4.376353526485221,
+  "Monte Carlo check, max |difference|": 0.0012050331078814341,
+  "RPS gain": 0.531200101587448,
+  "RPS gain high": 0.5837807915082073,
+  "RPS gain low": 0.47684020135988,
+  "RPS, forecast": 2.503106646369913,
+  "RPS, training distribution": 3.0343067479573613
+}

@@ -1,0 +1,10 @@
+{
+  "ridge, one-hot": {
+    "max |prediction difference|": 6.296296817254188e-12,
+    "same penalty chosen in all 15 folds": true
+  },
+  "ridge, ordinal": {
+    "max |prediction difference|": 2.7977620220553945e-13,
+    "same penalty chosen in all 15 folds": true
+  }
+}

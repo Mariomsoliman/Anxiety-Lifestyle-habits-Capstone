@@ -1,0 +1,15 @@
+{
+  "MAE limit (exact)": 3.5905,
+  "average error of the true medians, same records": 3.5807,
+  "average optimistic in-sample MAE": 3.2216,
+  "average pessimistic lookup MAE": 4.0168,
+  "replications": 100.0,
+  "replications with lookup above the true medians": "100%",
+  "replications with optimistic <= true medians": "100%",
+  "settings": {
+    "grand_median": 6.0,
+    "noise_sd": 4.5,
+    "profile_median_sd": 2.5,
+    "replications": 100
+  }
+}

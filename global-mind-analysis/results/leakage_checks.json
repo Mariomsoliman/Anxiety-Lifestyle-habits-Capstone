@@ -1,0 +1,19 @@
+{
+  "PredictionStore refuses a reserved record": true,
+  "a GAD-7 item is refused as an input": true,
+  "a derived MHQ score is refused as an input": true,
+  "a missing lifestyle answer is refused": true,
+  "another MHQ item is refused as an input": true,
+  "every reserved outcome replaced: folds identical": true,
+  "every reserved outcome replaced: split identical": true,
+  "no group key in both sets": true,
+  "no repeat identifier in both sets": true,
+  "no reserved record in the folds": true,
+  "one reserved outcome changed: folds identical": true,
+  "one reserved outcome changed: split identical": true,
+  "power check, development outcomes replaced: folds change (the test can fail)": true,
+  "power check, development outcomes replaced: split still identical": true,
+  "protocol rebuilt from the cohort reproduces the saved split and folds": true,
+  "the four lifestyle answers pass the input check": true,
+  "the impact answer is refused as an input": true
+}

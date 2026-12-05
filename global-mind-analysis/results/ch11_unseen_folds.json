@@ -1,0 +1,12 @@
+{
+  "blocks (joined by shared profile or repeat identifier)": 538.0,
+  "development records (primary cohort)": 3417.0,
+  "distinct profiles": 544.0,
+  "fingerprint": "29e1513880da92f87ff86d29dc3de7d9be7b75374c1a3fa9ae491834b0b7af3b",
+  "held-out records whose profile appears in training: unseen-profile folds": 0.0,
+  "held-out records whose profile appears in training: usual folds": 0.9575,
+  "largest gap between a fold's severity-band share and the overall share": 0.001,
+  "outer fold sizes (smallest to largest)": "683 to 684",
+  "profiles joined to another profile through a repeat respondent": 6.0,
+  "records in the largest block": 87.0
+}

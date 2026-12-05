@@ -1,0 +1,80 @@
+[
+  {
+    "development": "detected",
+    "reserved (Holm)": "detected",
+    "status": "held: detected on both",
+    "test": "P1"
+  },
+  {
+    "development": "detected",
+    "reserved (Holm)": "not detected",
+    "status": "didn't survive",
+    "test": "P3"
+  },
+  {
+    "development": "not detected",
+    "reserved (Holm)": "not detected",
+    "status": "held: no detectable difference on both",
+    "test": "P4"
+  },
+  {
+    "development": "not detected",
+    "reserved (Holm)": "not detected",
+    "status": "held: no detectable difference on both",
+    "test": "P5a"
+  },
+  {
+    "development": "detected",
+    "reserved (Holm)": "not detected",
+    "status": "didn't survive",
+    "test": "P5b"
+  },
+  {
+    "development": "detected",
+    "reserved (Holm)": "not detected",
+    "status": "didn't survive",
+    "test": "P6"
+  },
+  {
+    "development": "not detected",
+    "reserved (Holm)": "not detected",
+    "status": "held: no detectable difference on both",
+    "test": "P7 full"
+  },
+  {
+    "development": "detected",
+    "reserved (Holm)": "not detected",
+    "status": "didn't survive",
+    "test": "P7 n = 200"
+  },
+  {
+    "development": "not detected",
+    "reserved (Holm)": "not detected",
+    "status": "held: no detectable difference on both",
+    "test": "P9 Sleep adequacy"
+  },
+  {
+    "development": "not detected",
+    "reserved (Holm)": "not detected",
+    "status": "held: no detectable difference on both",
+    "test": "P9 Sleep quality"
+  },
+  {
+    "development": "detected",
+    "reserved (Holm)": "not detected",
+    "status": "didn't survive",
+    "test": "P9 Exercise frequency"
+  },
+  {
+    "development": "not detected",
+    "reserved (Holm)": "not detected",
+    "status": "held: no detectable difference on both",
+    "test": "P9 In-person socializing"
+  },
+  {
+    "development": "not detected",
+    "reserved (Holm)": "not detected",
+    "status": "held: no detectable difference on both",
+    "test": "P8"
+  }
+]

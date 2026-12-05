@@ -1,0 +1,22 @@
+{
+  "Platt (a, b) on all out-of-fold predictions": [
+    -0.025470252591705312,
+    0.9712740343596279
+  ],
+  "fold thresholds": [
+    0.17291977206212214,
+    0.169366915351762,
+    0.1595009958910732,
+    0.16416038134985458,
+    0.16793602489671772
+  ],
+  "lambda": 3e-05,
+  "lambdas chosen by fold": [
+    3e-05,
+    0.0001,
+    3e-05,
+    0.0001,
+    3e-05
+  ],
+  "threshold (sensitivity >= 80%, all development out-of-fold predictions)": 0.1690028812248001
+}

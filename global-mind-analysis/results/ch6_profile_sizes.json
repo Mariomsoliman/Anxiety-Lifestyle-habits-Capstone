@@ -1,0 +1,46 @@
+{
+  "development_primary": [
+    {
+      "profiles": 103,
+      "records in them": 103,
+      "records per profile": "1"
+    },
+    {
+      "profiles": 182,
+      "records in them": 519,
+      "records per profile": "2\u20134"
+    },
+    {
+      "profiles": 237,
+      "records in them": 2162,
+      "records per profile": "5\u201319"
+    },
+    {
+      "profiles": 22,
+      "records in them": 633,
+      "records per profile": "20+"
+    }
+  ],
+  "whole_cohort_lifestyle_only": [
+    {
+      "profiles": 92,
+      "records in them": 92,
+      "records per profile": "1"
+    },
+    {
+      "profiles": 167,
+      "records in them": 474,
+      "records per profile": "2\u20134"
+    },
+    {
+      "profiles": 262,
+      "records in them": 2440,
+      "records per profile": "5\u201319"
+    },
+    {
+      "profiles": 49,
+      "records in them": 1415,
+      "records per profile": "20+"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "by section": [
+    {
+      "models": 1,
+      "scored settings": 1,
+      "section": "10.10"
+    },
+    {
+      "models": 6,
+      "scored settings": 4950,
+      "section": "10.8"
+    },
+    {
+      "models": 8,
+      "scored settings": 8,
+      "section": "10.9"
+    },
+    {
+      "models": 16,
+      "scored settings": 5520,
+      "section": "11.7"
+    },
+    {
+      "models": 20,
+      "scored settings": 20,
+      "section": "11.8"
+    },
+    {
+      "models": 30,
+      "scored settings": 4500,
+      "section": "12.4"
+    },
+    {
+      "models": 4,
+      "scored settings": 2010,
+      "section": "13.6"
+    },
+    {
+      "models": 1,
+      "scored settings": 75,
+      "section": "16.3"
+    },
+    {
+      "models": 23,
+      "scored settings": 8415,
+      "section": "17.5"
+    },
+    {
+      "models": 3,
+      "scored settings": 150,
+      "section": "18.3"
+    },
+    {
+      "models": 5,
+      "scored settings": 750,
+      "section": "19.1"
+    },
+    {
+      "models": 1,
+      "scored settings": 70,
+      "section": "19.2"
+    },
+    {
+      "models": 1,
+      "scored settings": 100,
+      "section": "19.3"
+    },
+    {
+      "models": 2,
+      "scored settings": 1650,
+      "section": "20.3"
+    },
+    {
+      "models": 1,
+      "scored settings": 135,
+      "section": "20.5"
+    },
+    {
+      "models": 3,
+      "scored settings": 3,
+      "section": "8.4"
+    },
+    {
+      "models": 9,
+      "scored settings": 12,
+      "section": "9.4"
+    }
+  ],
+  "rows": 28369
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "baseline RPS": 0.553671894636751,
+    "model RPS": 0.4723358514105444,
+    "skill": 0.14690296548205503,
+    "skill high": 0.1653031004176897,
+    "skill low": 0.1276652354960196,
+    "symptom": "nervous, on edge"
+  },
+  {
+    "baseline RPS": 0.5532404213778066,
+    "model RPS": 0.47350937007624305,
+    "skill": 0.14411646044046986,
+    "skill high": 0.16294743684288124,
+    "skill low": 0.12400142817277912,
+    "symptom": "can't stop worrying"
+  },
+  {
+    "baseline RPS": 0.5582419781512701,
+    "model RPS": 0.4834135930459728,
+    "skill": 0.13404292051469593,
+    "skill high": 0.15357363331640944,
+    "skill low": 0.11578714198154694,
+    "symptom": "worrying too much"
+  },
+  {
+    "baseline RPS": 0.5318358851709196,
+    "model RPS": 0.4383965318147279,
+    "skill": 0.1756920808872506,
+    "skill high": 0.19620535912927747,
+    "skill low": 0.1533259011396011,
+    "symptom": "trouble relaxing"
+  },
+  {
+    "baseline RPS": 0.4027694388562284,
+    "model RPS": 0.3602320759413102,
+    "skill": 0.10561219102351571,
+    "skill high": 0.12375396872741758,
+    "skill low": 0.08518466350376887,
+    "symptom": "restless"
+  },
+  {
+    "baseline RPS": 0.48304184612257856,
+    "model RPS": 0.43260760279522553,
+    "skill": 0.10440967740619851,
+    "skill high": 0.12170526240615072,
+    "skill low": 0.08658768779143738,
+    "symptom": "irritable"
+  },
+  {
+    "baseline RPS": 0.4777816400228419,
+    "model RPS": 0.43478455349524686,
+    "skill": 0.08999317455049004,
+    "skill high": 0.10573551607476867,
+    "skill low": 0.07236741680224905,
+    "symptom": "afraid"
+  },
+  {
+    "baseline RPS": 3.560583104338396,
+    "model RPS": 3.095279578579271,
+    "skill": 0.13068183275716158,
+    "skill high": 0.14447652757918822,
+    "skill low": 0.11657885008300575,
+    "symptom": "all seven (summed RPS)"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "MAE": 4.376353526485221,
+    "MAE high": 4.490506830830855,
+    "MAE low": 4.253497465431491,
+    "gain high": NaN,
+    "gain low": NaN,
+    "gain over one question fewer": NaN,
+    "questions": 0,
+    "subset chosen (folds out of 15)": "\u2205 x15"
+  },
+  {
+    "MAE": 3.755243499269053,
+    "MAE high": 3.8693831597442605,
+    "MAE low": 3.645242173024501,
+    "gain high": 0.716393309661534,
+    "gain low": 0.5285735241036172,
+    "gain over one question fewer": 0.6211100272161681,
+    "questions": 1,
+    "subset chosen (folds out of 15)": "Q x15"
+  },
+  {
+    "MAE": 3.6733004134029335,
+    "MAE high": 3.7868485718900873,
+    "MAE low": 3.567187873070567,
+    "gain high": 0.11896785642795679,
+    "gain low": 0.044522608912729064,
+    "gain over one question fewer": 0.08194308586611937,
+    "questions": 2,
+    "subset chosen (folds out of 15)": "QS x13, AQ x2"
+  },
+  {
+    "MAE": 3.6466727040307894,
+    "MAE high": 3.7541809327509643,
+    "MAE low": 3.5413095097600094,
+    "gain high": 0.054603594022602765,
+    "gain low": -0.0009074783201762232,
+    "gain over one question fewer": 0.026627709372144318,
+    "questions": 3,
+    "subset chosen (folds out of 15)": "AQS x9, QES x5, AQE x1"
+  },
+  {
+    "MAE": 3.5852450664014093,
+    "MAE high": 3.6948340746302506,
+    "MAE low": 3.4797680705047287,
+    "gain high": 0.084412334696293,
+    "gain low": 0.03859654419760846,
+    "gain over one question fewer": 0.06142763762937987,
+    "questions": 4,
+    "subset chosen (folds out of 15)": "AQES x15"
+  }
+]

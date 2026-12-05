@@ -1,0 +1,6 @@
+{
+  "alpha = 0.1: max |coef - scikit-learn|": 2.6645352591003757e-15,
+  "alpha = 1000: max |coef - scikit-learn|": 4.440892098500626e-16,
+  "alpha = 10: max |coef - scikit-learn|": 4.440892098500626e-15,
+  "ordinal, alpha = 10: max |closed form - gradient descent| (1,544 iterations)": 6.083578085736008e-12
+}

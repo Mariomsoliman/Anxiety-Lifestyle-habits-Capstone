@@ -1,0 +1,315 @@
+{
+  "P1": {
+    "MAE, model": 3.5909244089764902,
+    "MAE, training median": 4.461764705882353
+  },
+  "P3": {
+    "MAE, adaptive": 3.661764740636497,
+    "MAE, best fixed pair": 3.689705932668255,
+    "best fixed pair": "QS",
+    "first question": "Sleep quality",
+    "m": "300"
+  },
+  "flag": {
+    "ECE, Platt (frozen)": 0.025134403954289987,
+    "ECE, raw": 0.027360310739857903,
+    "average precision": 0.5273526413566526,
+    "false negatives": 45,
+    "false positives": 180,
+    "flagged": 299,
+    "net benefit at 0.2 (Platt)": 0.11433823529411766,
+    "net benefit at 0.2, flag everyone": 0.05147058823529413,
+    "precision": 0.3979933110367893,
+    "prevalence": 0.2411764705882353,
+    "sensitivity": 0.725609756097561,
+    "specificity": 0.6511627906976745,
+    "true negatives": 336,
+    "true positives": 119
+  },
+  "intervals": [
+    {
+      "band": "all",
+      "coverage": 0.836764705882353,
+      "mean width": 9.647058823529411,
+      "method": "plain conformal",
+      "records": 680
+    },
+    {
+      "band": "0\u20134",
+      "coverage": 0.9577039274924471,
+      "mean width": 8.879154078549849,
+      "method": "plain conformal",
+      "records": 331
+    },
+    {
+      "band": "5\u20139",
+      "coverage": 0.9405405405405406,
+      "mean width": 10.091891891891892,
+      "method": "plain conformal",
+      "records": 185
+    },
+    {
+      "band": "10\u201314",
+      "coverage": 0.574468085106383,
+      "mean width": 10.46808510638298,
+      "method": "plain conformal",
+      "records": 94
+    },
+    {
+      "band": "15\u201321",
+      "coverage": 0.34285714285714286,
+      "mean width": 11.0,
+      "method": "plain conformal",
+      "records": 70
+    },
+    {
+      "band": "all",
+      "coverage": 0.8426470588235294,
+      "mean width": 11.048529411764706,
+      "method": "CQR",
+      "records": 680
+    },
+    {
+      "band": "0\u20134",
+      "coverage": 0.8972809667673716,
+      "mean width": 9.607250755287009,
+      "method": "CQR",
+      "records": 331
+    },
+    {
+      "band": "5\u20139",
+      "coverage": 0.9513513513513514,
+      "mean width": 11.78918918918919,
+      "method": "CQR",
+      "records": 185
+    },
+    {
+      "band": "10\u201314",
+      "coverage": 0.7446808510638298,
+      "mean width": 12.627659574468085,
+      "method": "CQR",
+      "records": 94
+    },
+    {
+      "band": "15\u201321",
+      "coverage": 0.42857142857142855,
+      "mean width": 13.785714285714286,
+      "method": "CQR",
+      "records": 70
+    },
+    {
+      "band": "all",
+      "coverage": 0.888235294117647,
+      "mean width": 11.819117647058823,
+      "method": "mixture (16.4)",
+      "records": 680
+    },
+    {
+      "band": "0\u20134",
+      "coverage": 0.9667673716012085,
+      "mean width": 10.549848942598187,
+      "method": "mixture (16.4)",
+      "records": 331
+    },
+    {
+      "band": "5\u20139",
+      "coverage": 0.9621621621621622,
+      "mean width": 12.437837837837838,
+      "method": "mixture (16.4)",
+      "records": 185
+    },
+    {
+      "band": "10\u201314",
+      "coverage": 0.7872340425531915,
+      "mean width": 13.170212765957446,
+      "method": "mixture (16.4)",
+      "records": 94
+    },
+    {
+      "band": "15\u201321",
+      "coverage": 0.45714285714285713,
+      "mean width": 14.371428571428572,
+      "method": "mixture (16.4)",
+      "records": 70
+    },
+    {
+      "band": "all",
+      "coverage": 0.8217821782178217,
+      "mean width": 7.554455445544554,
+      "method": "profile (20+ training records)",
+      "records": 101
+    },
+    {
+      "band": "0\u20134",
+      "coverage": 0.9682539682539683,
+      "mean width": 6.650793650793651,
+      "method": "profile (20+ training records)",
+      "records": 63
+    },
+    {
+      "band": "5\u20139",
+      "coverage": 0.6666666666666666,
+      "mean width": 8.047619047619047,
+      "method": "profile (20+ training records)",
+      "records": 21
+    }
+  ],
+  "tests": [
+    {
+      "Holm-adjusted p": 0.0006499675016249187,
+      "comparison": "SVR (one-hot) vs training median, MAE",
+      "estimate": 0.8708402969058628,
+      "high": 1.0918623124840088,
+      "low": 0.656915195564056,
+      "p": 4.999750012499375e-05,
+      "positive means": "the model is better",
+      "records": 680,
+      "test": "P1",
+      "verdict": "favours: the model is better"
+    },
+    {
+      "Holm-adjusted p": 1.0,
+      "comparison": "adaptive follow-up vs best fixed pair (QS), MAE",
+      "estimate": 0.02794119203175881,
+      "high": 0.08676475844326537,
+      "low": -0.030882360202428582,
+      "p": 0.3638318084095795,
+      "positive means": "adaptive is better",
+      "records": 680,
+      "test": "P3",
+      "verdict": "no detectable difference"
+    },
+    {
+      "Holm-adjusted p": 1.0,
+      "comparison": "smooth quality + pooled interaction vs smooth quality, squared error",
+      "estimate": 0.030523969967879098,
+      "high": 0.12363615673172429,
+      "low": -0.05455238688992364,
+      "p": 0.4968251587420629,
+      "positive means": "the interaction is better",
+      "records": 680,
+      "test": "P4",
+      "verdict": "no detectable difference"
+    },
+    {
+      "Holm-adjusted p": 1.0,
+      "comparison": "SBERT template A vs one-hot ridge, unseen profiles, MAE",
+      "estimate": 0.029261344596776324,
+      "high": 0.1383134411808613,
+      "low": -0.08259887103314181,
+      "p": 0.6143692815359232,
+      "positive means": "SBERT is better",
+      "records": 26,
+      "test": "P5a",
+      "verdict": "no detectable difference"
+    },
+    {
+      "Holm-adjusted p": 0.9314534273286336,
+      "comparison": "SBERT template A vs random vectors, unseen profiles, MAE",
+      "estimate": -0.5121231190257098,
+      "high": 0.03087651338319848,
+      "low": -1.1134191334428372,
+      "p": 0.09314534273286336,
+      "positive means": "SBERT is better",
+      "records": 26,
+      "test": "P5b",
+      "verdict": "no detectable difference"
+    },
+    {
+      "Holm-adjusted p": 0.6831349206349207,
+      "comparison": "SBERT alignment with residual associations, given TF-IDF (exact one-sided)",
+      "estimate": 0.3701682383366725,
+      "high": NaN,
+      "low": NaN,
+      "p": 0.062103174603174605,
+      "positive means": "the wording aligns",
+      "records": 680,
+      "test": "P6",
+      "verdict": "no detectable difference"
+    },
+    {
+      "Holm-adjusted p": 1.0,
+      "comparison": "semantic vs equal sharing, full size, mean item RPS",
+      "estimate": 0.00010883960600323223,
+      "high": 0.0006300398802630072,
+      "low": -0.0004256840331443905,
+      "p": 0.6941152942352883,
+      "positive means": "semantic is better",
+      "records": 680,
+      "test": "P7 full",
+      "verdict": "no detectable difference"
+    },
+    {
+      "Holm-adjusted p": 0.001799910004499775,
+      "comparison": "semantic vs equal sharing, 20 draws of at most 200, mean item RPS",
+      "estimate": -0.0022703382898967314,
+      "high": -0.0010555674478528237,
+      "low": -0.0035194428044479456,
+      "p": 0.00014999250037498125,
+      "positive means": "semantic is better",
+      "records": 680,
+      "test": "P7 n = 200",
+      "verdict": "favours the comparator"
+    },
+    {
+      "Holm-adjusted p": 1.0,
+      "comparison": "Sleep adequacy: symptom-specific vs shared coefficients, RPS summed over symptoms",
+      "estimate": -0.0018958311142404946,
+      "high": 0.0027574866419021247,
+      "low": -0.006494069973143091,
+      "p": 0.4211289435528224,
+      "positive means": "symptom-specific is better",
+      "records": 680,
+      "test": "P9 Sleep adequacy",
+      "verdict": "no detectable difference"
+    },
+    {
+      "Holm-adjusted p": 1.0,
+      "comparison": "Sleep quality: symptom-specific vs shared coefficients, RPS summed over symptoms",
+      "estimate": -0.003046267356204336,
+      "high": 0.0027254856461677445,
+      "low": -0.008652389556412324,
+      "p": 0.2920353982300885,
+      "positive means": "symptom-specific is better",
+      "records": 680,
+      "test": "P9 Sleep quality",
+      "verdict": "no detectable difference"
+    },
+    {
+      "Holm-adjusted p": 1.0,
+      "comparison": "Exercise frequency: symptom-specific vs shared coefficients, RPS summed over symptoms",
+      "estimate": -0.00044784328682661906,
+      "high": 0.0017865555527530308,
+      "low": -0.002774164748052474,
+      "p": 0.6896155192240389,
+      "positive means": "symptom-specific is better",
+      "records": 680,
+      "test": "P9 Exercise frequency",
+      "verdict": "no detectable difference"
+    },
+    {
+      "Holm-adjusted p": 1.0,
+      "comparison": "In-person socializing: symptom-specific vs shared coefficients, RPS summed over symptoms",
+      "estimate": 0.00018914212201861318,
+      "high": 0.002772988231693802,
+      "low": -0.002299005534107744,
+      "p": 0.8819059047047647,
+      "positive means": "symptom-specific is better",
+      "records": 680,
+      "test": "P9 In-person socializing",
+      "verdict": "no detectable difference"
+    },
+    {
+      "Holm-adjusted p": 1.0,
+      "comparison": "symptom composition vs total only, impact RPS",
+      "estimate": 0.001755607155705816,
+      "high": 0.003901755805207147,
+      "low": -0.0004942073781665351,
+      "p": 0.12344382780860957,
+      "positive means": "composition helps",
+      "records": 550,
+      "test": "P8",
+      "verdict": "no detectable difference"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "comparison": "smooth quality + pooled interaction  vs  smooth quality",
+    "estimate": 0.02142659744448743,
+    "high": 0.07237147455878597,
+    "low": -0.0348432549772233,
+    "question": "P4: interaction (squared error)",
+    "verdict": "no detectable difference"
+  },
+  {
+    "comparison": "smooth quality + pooled interaction  vs  smooth quality",
+    "estimate": 0.004173992479804719,
+    "high": 0.010126439364081748,
+    "low": -0.0014277411115379939,
+    "question": "P4: interaction (MAE, reported only)",
+    "verdict": "no detectable difference"
+  },
+  {
+    "comparison": "free quality  vs  linear quality",
+    "estimate": 0.29914745643583346,
+    "high": 0.5016784020861299,
+    "low": 0.09827581357662289,
+    "question": "shape: free vs linear (squared error)",
+    "verdict": "free quality better"
+  },
+  {
+    "comparison": "smooth quality  vs  free quality",
+    "estimate": 0.011811339783446197,
+    "high": 0.06034788266485477,
+    "low": -0.03364906932830243,
+    "question": "shape: smooth vs free (squared error)",
+    "verdict": "no detectable difference"
+  },
+  {
+    "comparison": "smooth quality  vs  linear quality",
+    "estimate": 0.3109587962192796,
+    "high": 0.5036310106461795,
+    "low": 0.11796745934086017,
+    "question": "shape: smooth vs linear (squared error)",
+    "verdict": "smooth quality better"
+  }
+]

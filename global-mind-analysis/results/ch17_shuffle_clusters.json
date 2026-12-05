@@ -1,0 +1,116 @@
+{
+  "groups": [
+    {
+      "highest, n = 200": 0.006459971586883051,
+      "lowest, n = 200": 0.006255914464975789,
+      "mean gain, full size": 4.0810442271946995e-05,
+      "mean gain, n = 200": 0.006364712967558326,
+      "shuffles": 32.0,
+      "symptom left without sharing": "nervous, on edge"
+    },
+    {
+      "highest, n = 200": 0.00716168804378185,
+      "lowest, n = 200": 0.006886462903374649,
+      "mean gain, full size": 3.656930813648836e-05,
+      "mean gain, n = 200": 0.007005493348598568,
+      "shuffles": 22.0,
+      "symptom left without sharing": "can't stop worrying"
+    },
+    {
+      "highest, n = 200": 0.0075251752000023145,
+      "lowest, n = 200": 0.007208519200689331,
+      "mean gain, full size": 1.3330483295241491e-05,
+      "mean gain, n = 200": 0.00734894346448823,
+      "shuffles": 37.0,
+      "symptom left without sharing": "worrying too much"
+    },
+    {
+      "highest, n = 200": 0.0076242488028749385,
+      "lowest, n = 200": 0.00727610580100868,
+      "mean gain, full size": 0.00018005064587574987,
+      "mean gain, n = 200": 0.007414739461442653,
+      "shuffles": 20.0,
+      "symptom left without sharing": "trouble relaxing"
+    },
+    {
+      "highest, n = 200": 0.006829556188990976,
+      "lowest, n = 200": 0.006095846448020425,
+      "mean gain, full size": 0.00016952439672548623,
+      "mean gain, n = 200": 0.006594642046163145,
+      "shuffles": 27.0,
+      "symptom left without sharing": "restless"
+    },
+    {
+      "highest, n = 200": 0.006768425440279845,
+      "lowest, n = 200": 0.0064564088136152805,
+      "mean gain, full size": 4.360241226019617e-05,
+      "mean gain, n = 200": 0.0065931269295275595,
+      "shuffles": 32.0,
+      "symptom left without sharing": "irritable"
+    },
+    {
+      "highest, n = 200": 0.006533044307434197,
+      "lowest, n = 200": 0.0063775550054218245,
+      "mean gain, full size": 0.00012163998179474318,
+      "mean gain, n = 200": 0.006454079268449809,
+      "shuffles": 30.0,
+      "symptom left without sharing": "afraid"
+    }
+  ],
+  "n = 200 gains by symptom": [
+    {
+      "equal": 0.011641799304370596,
+      "equal minus semantic": 0.0015028618982279723,
+      "index": "nervous, on edge",
+      "semantic": 0.010138937406142624,
+      "share of the summed gap": 0.1269153118111583
+    },
+    {
+      "equal": 0.010481996480984693,
+      "equal minus semantic": 0.0018395052557985247,
+      "index": "can't stop worrying",
+      "semantic": 0.008642491225186169,
+      "share of the summed gap": 0.1553445352451939
+    },
+    {
+      "equal": 0.007704675051569093,
+      "equal minus semantic": 0.0018851552938671367,
+      "index": "worrying too much",
+      "semantic": 0.005819519757701956,
+      "share of the summed gap": 0.15919963917889565
+    },
+    {
+      "equal": 0.009009822783112669,
+      "equal minus semantic": 0.005258847758823565,
+      "index": "trouble relaxing",
+      "semantic": 0.0037509750242891034,
+      "share of the summed gap": 0.4441048800727931
+    },
+    {
+      "equal": 0.010155321909325795,
+      "equal minus semantic": 0.0007581152843927751,
+      "index": "restless",
+      "semantic": 0.00939720662493302,
+      "share of the summed gap": 0.06402214190203571
+    },
+    {
+      "equal": 0.00760187002414049,
+      "equal minus semantic": 0.00040922532639772833,
+      "index": "irritable",
+      "semantic": 0.007192644697742762,
+      "share of the summed gap": 0.0345587042708513
+    },
+    {
+      "equal": 0.007062892864490458,
+      "equal minus semantic": 0.00018774374602150128,
+      "index": "afraid",
+      "semantic": 0.0068751491184689565,
+      "share of the summed gap": 0.015854787519072024
+    }
+  ],
+  "shuffles leaving trouble relaxing alone that do at least as well as semantic": 14,
+  "variance share explained by the lone symptom": {
+    "200": 0.9462825589877537,
+    "full": 0.20173313324190278
+  }
+}

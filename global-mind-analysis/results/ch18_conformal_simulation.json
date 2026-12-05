@@ -1,0 +1,20 @@
+{
+  "continuous totals": {
+    "CQR coverage": 0.80157125,
+    "CQR mean width, narrowest group": 4.073374212131274,
+    "CQR mean width, widest group": 15.387894908968198,
+    "Monte Carlo SE": 0.0007632449119493416,
+    "guarantee k/(n+1)": 0.8009950248756219,
+    "plain conformal coverage": 0.8019662500000001,
+    "upper bound without ties": 0.8059701492537313
+  },
+  "totals rounded to whole numbers": {
+    "CQR coverage": 0.8466175,
+    "CQR mean width, narrowest group": 4.0324,
+    "CQR mean width, widest group": 15.08025,
+    "Monte Carlo SE": 0.000744349632271375,
+    "guarantee k/(n+1)": 0.8009950248756219,
+    "plain conformal coverage": 0.829965,
+    "upper bound without ties": 0.8059701492537313
+  }
+}

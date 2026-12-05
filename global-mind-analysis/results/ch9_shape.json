@@ -1,0 +1,54 @@
+[
+  {
+    "MSE free": 21.749275004004776,
+    "MSE linear": 21.77774419641194,
+    "MSE monotone": 21.749275004004634,
+    "factor": "Sleep adequacy",
+    "linear \u2212 monotone": 0.028469192407310117,
+    "linear \u2212 monotone high": 0.10357235285363775,
+    "linear \u2212 monotone low": -0.050050255077776246,
+    "monotone \u2212 free": -1.3959662047200363e-13,
+    "monotone \u2212 free high": -5.394967888497406e-14,
+    "monotone \u2212 free low": -2.2798218265317903e-13,
+    "shape verdict": "linear is enough"
+  },
+  {
+    "MSE free": 21.749275004004776,
+    "MSE linear": 22.04842246044061,
+    "MSE monotone": 21.73959364119891,
+    "factor": "Sleep quality",
+    "linear \u2212 monotone": 0.3088288192416984,
+    "linear \u2212 monotone high": 0.5024615257437697,
+    "linear \u2212 monotone low": 0.10985415904409865,
+    "monotone \u2212 free": -0.009681362805865736,
+    "monotone \u2212 free high": 0.009029087512715814,
+    "monotone \u2212 free low": -0.029547885988923283,
+    "shape verdict": "monotone but curved"
+  },
+  {
+    "MSE free": 21.749275004004776,
+    "MSE linear": 21.840117722384235,
+    "MSE monotone": 21.729662875506776,
+    "factor": "Exercise frequency",
+    "linear \u2212 monotone": 0.11045484687746053,
+    "linear \u2212 monotone high": 0.2128130082884223,
+    "linear \u2212 monotone low": 0.002784898850780672,
+    "monotone \u2212 free": -0.01961212849800035,
+    "monotone \u2212 free high": -0.00081015208827467,
+    "monotone \u2212 free low": -0.03884493563020461,
+    "shape verdict": "monotone but curved"
+  },
+  {
+    "MSE free": 21.749275004004776,
+    "MSE linear": 21.859513584270474,
+    "MSE monotone": 21.745078538825513,
+    "factor": "In-person socializing",
+    "linear \u2212 monotone": 0.11443504544496094,
+    "linear \u2212 monotone high": 0.23998084853568907,
+    "linear \u2212 monotone low": -0.010944482329003686,
+    "monotone \u2212 free": -0.004196465179258473,
+    "monotone \u2212 free high": -0.0010059374698779006,
+    "monotone \u2212 free low": -0.007476141612865731,
+    "shape verdict": "linear is enough"
+  }
+]

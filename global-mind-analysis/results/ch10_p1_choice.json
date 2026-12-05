@@ -1,0 +1,7 @@
+{
+  "chosen_by": "lowest out-of-fold MAE on development (primary cohort), section 10",
+  "comparison": "P1: this model vs the training-median baseline, MAE, scored once on the reserved records in section 21",
+  "development_MAE": 3.581479545977394,
+  "model": "SVR, one-hot",
+  "settings": "re-tuned by inner folds on all development records in section 21"
+}

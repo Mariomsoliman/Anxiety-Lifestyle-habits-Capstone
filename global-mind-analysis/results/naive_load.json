@@ -1,0 +1,32 @@
+{
+  "columns containing both 'N/A' and empty fields": 0,
+  "columns containing empty fields": {
+    "Repeat identifier 2": 467066
+  },
+  "exercise answers rejected by a strict lookup (GAD-7 respondents)": [
+    2095,
+    4421
+  ],
+  "exercise answers rejected by a strict lookup (whole export)": [
+    177915,
+    467066
+  ],
+  "non-missing values in 'Repeat identifier 2'": 0,
+  "real answers read as missing": {
+    "children_num": {
+      "None": 167129
+    },
+    "siblings_num": {
+      "None": 28491
+    }
+  },
+  "records": 467066,
+  "records left after df.dropna()": 0,
+  "records never shown the GAD-7 (all seven 'N/A')": 462645,
+  "records with GAD-7 total 0 after map-then-sum": 463398,
+  "seconds": 3.3,
+  "warnings raised": {
+    "DtypeWarning": 5
+  },
+  "warnings that mention 'Repeat identifier 2'": 0
+}

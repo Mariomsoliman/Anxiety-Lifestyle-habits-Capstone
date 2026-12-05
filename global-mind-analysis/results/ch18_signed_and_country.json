@@ -1,0 +1,104 @@
+{
+  "country coverage": [
+    {
+      "CQR": 0.8576158940397351,
+      "country": "United States",
+      "mixture (16.4)": 0.9006622516556292,
+      "plain conformal": 0.8327814569536424,
+      "records": 604.0
+    },
+    {
+      "CQR": 0.8417085427135679,
+      "country": "India",
+      "mixture (16.4)": 0.8793969849246231,
+      "plain conformal": 0.8241206030150754,
+      "records": 398.0
+    },
+    {
+      "CQR": 0.8591160220994475,
+      "country": "United Kingdom",
+      "mixture (16.4)": 0.9033149171270718,
+      "plain conformal": 0.7928176795580111,
+      "records": 362.0
+    },
+    {
+      "CQR": 0.8272727272727273,
+      "country": "Philippines",
+      "mixture (16.4)": 0.8727272727272727,
+      "plain conformal": 0.8121212121212121,
+      "records": 330.0
+    },
+    {
+      "CQR": 0.8244897959183674,
+      "country": "Kenya",
+      "mixture (16.4)": 0.8734693877551021,
+      "plain conformal": 0.763265306122449,
+      "records": 245.0
+    },
+    {
+      "CQR": 0.8451327433628318,
+      "country": "South Africa",
+      "mixture (16.4)": 0.8805309734513275,
+      "plain conformal": 0.7876106194690266,
+      "records": 226.0
+    },
+    {
+      "CQR": 0.8689320388349514,
+      "country": "Nigeria",
+      "mixture (16.4)": 0.9271844660194175,
+      "plain conformal": 0.8349514563106796,
+      "records": 206.0
+    },
+    {
+      "CQR": 0.8359788359788359,
+      "country": "Pakistan",
+      "mixture (16.4)": 0.873015873015873,
+      "plain conformal": 0.7936507936507936,
+      "records": 189.0
+    },
+    {
+      "CQR": 0.8833333333333333,
+      "country": "Australia",
+      "mixture (16.4)": 0.8833333333333333,
+      "plain conformal": 0.75,
+      "records": 120.0
+    },
+    {
+      "CQR": 0.8558558558558559,
+      "country": "Trinidad and Tobago",
+      "mixture (16.4)": 0.918918918918919,
+      "plain conformal": 0.8108108108108109,
+      "records": 111.0
+    }
+  ],
+  "signed errors": [
+    {
+      "median ridge (centre of plain conformal)": -2.045437721187073,
+      "mixture median (16.4)": -2.155006031363088,
+      "observed band": "0\u20134",
+      "profile median (20+ training records)": -0.26013513513513514,
+      "records": 1658
+    },
+    {
+      "median ridge (centre of plain conformal)": 1.2103292432916495,
+      "mixture median (16.4)": 1.2574468085106383,
+      "observed band": "5\u20139",
+      "profile median (20+ training records)": 2.5280898876404496,
+      "records": 940
+    },
+    {
+      "median ridge (centre of plain conformal)": 4.654112022627489,
+      "mixture median (16.4)": 4.927038626609442,
+      "observed band": "10\u201314",
+      "profile median (20+ training records)": 5.176470588235294,
+      "records": 466
+    },
+    {
+      "median ridge (centre of plain conformal)": 8.775976870850892,
+      "mixture median (16.4)": 9.24929178470255,
+      "observed band": "15\u201321",
+      "profile median (20+ training records)": 7.733333333333333,
+      "records": 353
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "correlation between the two forests' predictions": 0.9964147594026912,
+  "distinct profiles the trees grow on (this fold)": 522,
+  "held-out MAE, scikit-learn forest": 3.6974907602138702,
+  "held-out MAE, this forest": 3.697789899986711,
+  "held-out RMSE, scikit-learn forest": 4.76950953036896,
+  "held-out RMSE, this forest": 4.76393510196321,
+  "max |single-tree prediction - scikit-learn| over leaf sizes 5, 10, 20, 40, 80, 160": 0.0,
+  "root split from profile sums = brute force over records": true,
+  "training records (this fold)": 2737
+}

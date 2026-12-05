@@ -1,0 +1,163 @@
+{
+  "largest_margin_gap": 0.006492522680714041,
+  "loadings": {
+    "GAD7_afraid": 0.7038956858747946,
+    "GAD7_irritable": 0.6362169745837416,
+    "GAD7_nervous": 0.7976402409070338,
+    "GAD7_relax": 0.7727176789875642,
+    "GAD7_restless": 0.6709577402786967,
+    "GAD7_self_control": 0.8148808862458664,
+    "GAD7_worry": 0.8356954144520781
+  },
+  "pairs": [
+    {
+      "compared with one dimension": "above",
+      "one dimension: high": 0.312046853922405,
+      "one dimension: low": 0.24855441020165506,
+      "one dimension: median": 0.28155776760420365,
+      "pair": "nervous, on edge & can't stop worrying"
+    },
+    {
+      "compared with one dimension": "within",
+      "one dimension: high": 0.2945976674558281,
+      "one dimension: low": 0.23137548061248134,
+      "one dimension: median": 0.26046494826532696,
+      "pair": "nervous, on edge & worrying too much"
+    },
+    {
+      "compared with one dimension": "below",
+      "one dimension: high": 0.24350507780750033,
+      "one dimension: low": 0.18148308666832308,
+      "one dimension: median": 0.21191751039529405,
+      "pair": "nervous, on edge & trouble relaxing"
+    },
+    {
+      "compared with one dimension": "below",
+      "one dimension: high": 0.17315537679347448,
+      "one dimension: low": 0.0940423308508123,
+      "one dimension: median": 0.13358402290891258,
+      "pair": "nervous, on edge & restless"
+    },
+    {
+      "compared with one dimension": "within",
+      "one dimension: high": 0.16462393744776044,
+      "one dimension: low": 0.09386110246598642,
+      "one dimension: median": 0.1257028253004503,
+      "pair": "nervous, on edge & irritable"
+    },
+    {
+      "compared with one dimension": "above",
+      "one dimension: high": 0.19162108257163607,
+      "one dimension: low": 0.12156742725152811,
+      "one dimension: median": 0.15458720765990183,
+      "pair": "nervous, on edge & afraid"
+    },
+    {
+      "compared with one dimension": "above",
+      "one dimension: high": 0.33790393998875395,
+      "one dimension: low": 0.26754187828083925,
+      "one dimension: median": 0.3012642466644686,
+      "pair": "can't stop worrying & worrying too much"
+    },
+    {
+      "compared with one dimension": "below",
+      "one dimension: high": 0.28968055459501724,
+      "one dimension: low": 0.21952869634319894,
+      "one dimension: median": 0.2501588856914143,
+      "pair": "can't stop worrying & trouble relaxing"
+    },
+    {
+      "compared with one dimension": "below",
+      "one dimension: high": 0.1916632928615089,
+      "one dimension: low": 0.12916898635355226,
+      "one dimension: median": 0.16195448356217335,
+      "pair": "can't stop worrying & restless"
+    },
+    {
+      "compared with one dimension": "within",
+      "one dimension: high": 0.18310436992259996,
+      "one dimension: low": 0.11108073554387608,
+      "one dimension: median": 0.14754433766678351,
+      "pair": "can't stop worrying & irritable"
+    },
+    {
+      "compared with one dimension": "within",
+      "one dimension: high": 0.2220449836604717,
+      "one dimension: low": 0.15545151591432702,
+      "one dimension: median": 0.1921963802958206,
+      "pair": "can't stop worrying & afraid"
+    },
+    {
+      "compared with one dimension": "below",
+      "one dimension: high": 0.25961249295810024,
+      "one dimension: low": 0.19324502093568774,
+      "one dimension: median": 0.22582428402455051,
+      "pair": "worrying too much & trouble relaxing"
+    },
+    {
+      "compared with one dimension": "below",
+      "one dimension: high": 0.1725540671053777,
+      "one dimension: low": 0.1083283186046581,
+      "one dimension: median": 0.1416638450197007,
+      "pair": "worrying too much & restless"
+    },
+    {
+      "compared with one dimension": "below",
+      "one dimension: high": 0.16969447656611364,
+      "one dimension: low": 0.10201660902413219,
+      "one dimension: median": 0.13510872656387538,
+      "pair": "worrying too much & irritable"
+    },
+    {
+      "compared with one dimension": "above",
+      "one dimension: high": 0.1995007943474686,
+      "one dimension: low": 0.1259062207883234,
+      "one dimension: median": 0.1673006785482708,
+      "pair": "worrying too much & afraid"
+    },
+    {
+      "compared with one dimension": "above",
+      "one dimension: high": 0.16622214422540024,
+      "one dimension: low": 0.09832914382731969,
+      "one dimension: median": 0.12823262591125228,
+      "pair": "trouble relaxing & restless"
+    },
+    {
+      "compared with one dimension": "within",
+      "one dimension: high": 0.14660741418259216,
+      "one dimension: low": 0.08013741459688518,
+      "one dimension: median": 0.10782845715355616,
+      "pair": "trouble relaxing & irritable"
+    },
+    {
+      "compared with one dimension": "below",
+      "one dimension: high": 0.18260132190495806,
+      "one dimension: low": 0.10983259094821284,
+      "one dimension: median": 0.14615044701939794,
+      "pair": "trouble relaxing & afraid"
+    },
+    {
+      "compared with one dimension": "above",
+      "one dimension: high": 0.11063042437484429,
+      "one dimension: low": 0.03949472650598583,
+      "one dimension: median": 0.07869866370412505,
+      "pair": "restless & irritable"
+    },
+    {
+      "compared with one dimension": "above",
+      "one dimension: high": 0.1495764516692452,
+      "one dimension: low": 0.07579095190063831,
+      "one dimension: median": 0.10724653819294401,
+      "pair": "restless & afraid"
+    },
+    {
+      "compared with one dimension": "within",
+      "one dimension: high": 0.12244839927207733,
+      "one dimension: low": 0.05228923989747494,
+      "one dimension: median": 0.0853242410763634,
+      "pair": "irritable & afraid"
+    }
+  ],
+  "scale": 1.0960234592607048,
+  "target_mean_spearman": 0.5579681134388863
+}

@@ -1,0 +1,255 @@
+{
+  "cells_hidden": 5,
+  "cells_shown": [
+    {
+      "adequacy": "Hardly ever",
+      "quality": 1,
+      "raw deviation": 0.2702107636213475,
+      "records": 157,
+      "shrunk deviation": 0.10695854190468869,
+      "single-cell approximation n/(n + lambda_u) x raw": 0.09282951835569268
+    },
+    {
+      "adequacy": "Some of the time",
+      "quality": 1,
+      "raw deviation": -0.4334201832414393,
+      "records": 77,
+      "shrunk deviation": -0.08869580096817427,
+      "single-cell approximation n/(n + lambda_u) x raw": -0.08852348570183244
+    },
+    {
+      "adequacy": "Most of the time",
+      "quality": 1,
+      "raw deviation": 0.5425458019584074,
+      "records": 25,
+      "shrunk deviation": 0.047367587004681085,
+      "single-cell approximation n/(n + lambda_u) x raw": 0.04173429245833903
+    },
+    {
+      "adequacy": "Hardly ever",
+      "quality": 2,
+      "raw deviation": 0.19458860335304815,
+      "records": 94,
+      "shrunk deviation": 0.047960623704848764,
+      "single-cell approximation n/(n + lambda_u) x raw": 0.046424692170524175
+    },
+    {
+      "adequacy": "Some of the time",
+      "quality": 2,
+      "raw deviation": -0.09238203991563944,
+      "records": 97,
+      "shrunk deviation": -0.0312480327320266,
+      "single-cell approximation n/(n + lambda_u) x raw": -0.02257193418593709
+    },
+    {
+      "adequacy": "Most of the time",
+      "quality": 2,
+      "raw deviation": -0.0386057263418835,
+      "records": 34,
+      "shrunk deviation": -0.0001550164044059484,
+      "single-cell approximation n/(n + lambda_u) x raw": -0.0039299242383953265
+    },
+    {
+      "adequacy": "Hardly ever",
+      "quality": 3,
+      "raw deviation": -0.4228601794415026,
+      "records": 70,
+      "shrunk deviation": -0.08005790101966401,
+      "single-cell approximation n/(n + lambda_u) x raw": -0.08000057448893293
+    },
+    {
+      "adequacy": "Some of the time",
+      "quality": 3,
+      "raw deviation": -0.26109935681184043,
+      "records": 187,
+      "shrunk deviation": -0.11656041180109308,
+      "single-cell approximation n/(n + lambda_u) x raw": -0.10025786390926932
+    },
+    {
+      "adequacy": "Most of the time",
+      "quality": 3,
+      "raw deviation": -0.3822046955169384,
+      "records": 77,
+      "shrunk deviation": -0.0720327896348907,
+      "single-cell approximation n/(n + lambda_u) x raw": -0.07806302799682828
+    },
+    {
+      "adequacy": "All of the time",
+      "quality": 3,
+      "raw deviation": -0.4554534763767463,
+      "records": 16,
+      "shrunk deviation": -0.024102876737273734,
+      "single-cell approximation n/(n + lambda_u) x raw": -0.02306093551274665
+    },
+    {
+      "adequacy": "Hardly ever",
+      "quality": 4,
+      "raw deviation": -1.170875512303274,
+      "records": 41,
+      "shrunk deviation": -0.13125669635999002,
+      "single-cell approximation n/(n + lambda_u) x raw": -0.14077975367869278
+    },
+    {
+      "adequacy": "Some of the time",
+      "quality": 4,
+      "raw deviation": 0.6833696992086434,
+      "records": 197,
+      "shrunk deviation": 0.2861932163402911,
+      "single-cell approximation n/(n + lambda_u) x raw": 0.27087289888149446
+    },
+    {
+      "adequacy": "Most of the time",
+      "quality": 4,
+      "raw deviation": -0.096755994031847,
+      "records": 109,
+      "shrunk deviation": 0.003715790885947352,
+      "single-cell approximation n/(n + lambda_u) x raw": -0.02578582726032108
+    },
+    {
+      "adequacy": "Hardly ever",
+      "quality": 5,
+      "raw deviation": -0.9662456332701531,
+      "records": 22,
+      "shrunk deviation": -0.06347460782601481,
+      "single-cell approximation n/(n + lambda_u) x raw": -0.06601678239733966
+    },
+    {
+      "adequacy": "Some of the time",
+      "quality": 5,
+      "raw deviation": -0.5266120267889638,
+      "records": 247,
+      "shrunk deviation": -0.24010623455487703,
+      "single-cell approximation n/(n + lambda_u) x raw": -0.23779373056101288
+    },
+    {
+      "adequacy": "Most of the time",
+      "quality": 5,
+      "raw deviation": 0.5760055508348961,
+      "records": 270,
+      "shrunk deviation": 0.3049580523162712,
+      "single-cell approximation n/(n + lambda_u) x raw": 0.2728447346060034
+    },
+    {
+      "adequacy": "All of the time",
+      "quality": 5,
+      "raw deviation": 0.9843152151778869,
+      "records": 29,
+      "shrunk deviation": 0.08833167008746125,
+      "single-cell approximation n/(n + lambda_u) x raw": 0.08676334723452499
+    },
+    {
+      "adequacy": "Hardly ever",
+      "quality": 6,
+      "raw deviation": 1.1602700516602382,
+      "records": 10,
+      "shrunk deviation": 0.035440720021380726,
+      "single-cell approximation n/(n + lambda_u) x raw": 0.03742806618258833
+    },
+    {
+      "adequacy": "Some of the time",
+      "quality": 6,
+      "raw deviation": -0.27646248907490284,
+      "records": 121,
+      "shrunk deviation": -0.1090100179271324,
+      "single-cell approximation n/(n + lambda_u) x raw": -0.07945834009041151
+    },
+    {
+      "adequacy": "Most of the time",
+      "quality": 6,
+      "raw deviation": -0.2527883032515388,
+      "records": 261,
+      "shrunk deviation": -0.13203107853335155,
+      "single-cell approximation n/(n + lambda_u) x raw": -0.1176073924218389
+    },
+    {
+      "adequacy": "All of the time",
+      "quality": 6,
+      "raw deviation": 1.2897664342236066,
+      "records": 43,
+      "shrunk deviation": 0.15169373002772427,
+      "single-cell approximation n/(n + lambda_u) x raw": 0.16169083577730348
+    },
+    {
+      "adequacy": "Some of the time",
+      "quality": 7,
+      "raw deviation": 0.1370472587976388,
+      "records": 72,
+      "shrunk deviation": 0.001503174984447844,
+      "single-cell approximation n/(n + lambda_u) x raw": 0.026525275896317185
+    },
+    {
+      "adequacy": "Most of the time",
+      "quality": 7,
+      "raw deviation": -0.16588960843188966,
+      "records": 301,
+      "shrunk deviation": -0.11185412001940467,
+      "single-cell approximation n/(n + lambda_u) x raw": -0.08308281553743559
+    },
+    {
+      "adequacy": "All of the time",
+      "quality": 7,
+      "raw deviation": 0.16070010655390882,
+      "records": 76,
+      "shrunk deviation": 0.010935438655088003,
+      "single-cell approximation n/(n + lambda_u) x raw": 0.03248193643110923
+    },
+    {
+      "adequacy": "Some of the time",
+      "quality": 8,
+      "raw deviation": 0.9307322153639572,
+      "records": 41,
+      "shrunk deviation": 0.09759659332839199,
+      "single-cell approximation n/(n + lambda_u) x raw": 0.11190621944258723
+    },
+    {
+      "adequacy": "Most of the time",
+      "quality": 8,
+      "raw deviation": -0.16713432027389452,
+      "records": 237,
+      "shrunk deviation": -0.0947017289912194,
+      "single-cell approximation n/(n + lambda_u) x raw": -0.0737631916292607
+    },
+    {
+      "adequacy": "All of the time",
+      "quality": 8,
+      "raw deviation": -0.29270762918418763,
+      "records": 89,
+      "shrunk deviation": -0.0887898497729433,
+      "single-cell approximation n/(n + lambda_u) x raw": -0.06696909767967275
+    },
+    {
+      "adequacy": "Hardly ever",
+      "quality": 9,
+      "raw deviation": 0.33262734983412656,
+      "records": 10,
+      "shrunk deviation": 0.009404774383689458,
+      "single-cell approximation n/(n + lambda_u) x raw": 0.010729914510778276
+    },
+    {
+      "adequacy": "Some of the time",
+      "quality": 9,
+      "raw deviation": 1.7150921260167327,
+      "records": 42,
+      "shrunk deviation": 0.20032751333017332,
+      "single-cell approximation n/(n + lambda_u) x raw": 0.2106253488090724
+    },
+    {
+      "adequacy": "Most of the time",
+      "quality": 9,
+      "raw deviation": 0.16405307110699077,
+      "records": 169,
+      "shrunk deviation": 0.05473330337637228,
+      "single-cell approximation n/(n + lambda_u) x raw": 0.05911507253109049
+    },
+    {
+      "adequacy": "All of the time",
+      "quality": 9,
+      "raw deviation": -0.43378873270384327,
+      "records": 175,
+      "shrunk deviation": -0.18235108865820576,
+      "single-cell approximation n/(n + lambda_u) x raw": -0.15981690152246855
+    }
+  ],
+  "largest_abs_raw_shown": 1.7150921260167327,
+  "largest_abs_shrunk": 0.3049580523162712
+}

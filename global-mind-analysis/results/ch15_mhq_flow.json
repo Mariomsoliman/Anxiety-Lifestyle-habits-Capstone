@@ -1,0 +1,27 @@
+[
+  {
+    "index": "all records in the export",
+    "records": 467066,
+    "removed": 0
+  },
+  {
+    "index": "outside the GAD-7 cohort",
+    "records": 462645,
+    "removed": 4421
+  },
+  {
+    "index": "not linked to the cohort by a repeat identifier",
+    "records": 462538,
+    "removed": 107
+  },
+  {
+    "index": "all 47 ratings, understanding and a readable time",
+    "records": 462538,
+    "removed": 0
+  },
+  {
+    "index": "passes the official clean-data rules",
+    "records": 435787,
+    "removed": 26751
+  }
+]

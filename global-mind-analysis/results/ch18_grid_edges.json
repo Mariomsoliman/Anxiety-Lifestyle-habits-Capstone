@@ -1,0 +1,152 @@
+[
+  {
+    "alpha chosen": 0.1,
+    "at largest (1000)": false,
+    "at smallest (0.001)": false,
+    "duality gap of the final fit (per record)": 6.835538221516846e-13,
+    "loss at the chosen alpha": 1.1650024236761056,
+    "loss at the smallest alpha minus at its neighbour": 1.943251781710842e-09,
+    "outer fold": 1,
+    "quantile": 0.1
+  },
+  {
+    "alpha chosen": 0.1,
+    "at largest (1000)": false,
+    "at smallest (0.001)": false,
+    "duality gap of the final fit (per record)": 7.763761255802305e-13,
+    "loss at the chosen alpha": 1.1390962671956215,
+    "loss at the smallest alpha minus at its neighbour": 3.2507330161024584e-13,
+    "outer fold": 2,
+    "quantile": 0.1
+  },
+  {
+    "alpha chosen": 0.1,
+    "at largest (1000)": false,
+    "at smallest (0.001)": false,
+    "duality gap of the final fit (per record)": 5.769346516311629e-13,
+    "loss at the chosen alpha": 1.1729860105541074,
+    "loss at the smallest alpha minus at its neighbour": 7.16093850883226e-13,
+    "outer fold": 3,
+    "quantile": 0.1
+  },
+  {
+    "alpha chosen": 0.1,
+    "at largest (1000)": false,
+    "at smallest (0.001)": false,
+    "duality gap of the final fit (per record)": 8.133837156755934e-13,
+    "loss at the chosen alpha": 1.1611545988272522,
+    "loss at the smallest alpha minus at its neighbour": 1.1828560353421835e-10,
+    "outer fold": 4,
+    "quantile": 0.1
+  },
+  {
+    "alpha chosen": 0.1,
+    "at largest (1000)": false,
+    "at smallest (0.001)": false,
+    "duality gap of the final fit (per record)": 8.524283675440386e-13,
+    "loss at the chosen alpha": 1.1463235294098104,
+    "loss at the smallest alpha minus at its neighbour": 2.2648549702353193e-14,
+    "outer fold": 5,
+    "quantile": 0.1
+  },
+  {
+    "alpha chosen": 0.001,
+    "at largest (1000)": false,
+    "at smallest (0.001)": true,
+    "duality gap of the final fit (per record)": 5.510753161493749e-13,
+    "loss at the chosen alpha": 3.5497657133627203,
+    "loss at the smallest alpha minus at its neighbour": -2.944311461305915e-13,
+    "outer fold": 1,
+    "quantile": 0.5
+  },
+  {
+    "alpha chosen": 0.1,
+    "at largest (1000)": false,
+    "at smallest (0.001)": false,
+    "duality gap of the final fit (per record)": 6.731868936993138e-13,
+    "loss at the chosen alpha": 3.5562079538056386,
+    "loss at the smallest alpha minus at its neighbour": 0.00030697445928762335,
+    "outer fold": 2,
+    "quantile": 0.5
+  },
+  {
+    "alpha chosen": 0.001,
+    "at largest (1000)": false,
+    "at smallest (0.001)": true,
+    "duality gap of the final fit (per record)": 9.976801504252962e-13,
+    "loss at the chosen alpha": 3.5609623733703404,
+    "loss at the smallest alpha minus at its neighbour": -1.0014211682118912e-12,
+    "outer fold": 3,
+    "quantile": 0.5
+  },
+  {
+    "alpha chosen": 0.1,
+    "at largest (1000)": false,
+    "at smallest (0.001)": false,
+    "duality gap of the final fit (per record)": 9.0860478523499e-13,
+    "loss at the chosen alpha": 3.5913278013612095,
+    "loss at the smallest alpha minus at its neighbour": 5.824247146035688e-05,
+    "outer fold": 4,
+    "quantile": 0.5
+  },
+  {
+    "alpha chosen": 0.1,
+    "at largest (1000)": false,
+    "at smallest (0.001)": false,
+    "duality gap of the final fit (per record)": 7.556830977966242e-13,
+    "loss at the chosen alpha": 3.6028035414137687,
+    "loss at the smallest alpha minus at its neighbour": -1.4317436125566019e-12,
+    "outer fold": 5,
+    "quantile": 0.5
+  },
+  {
+    "alpha chosen": 0.01,
+    "at largest (1000)": false,
+    "at smallest (0.001)": false,
+    "duality gap of the final fit (per record)": 4.765699334059793e-13,
+    "loss at the chosen alpha": 1.8908055557404304,
+    "loss at the smallest alpha minus at its neighbour": 0.001063890052566574,
+    "outer fold": 1,
+    "quantile": 0.9
+  },
+  {
+    "alpha chosen": 0.01,
+    "at largest (1000)": false,
+    "at smallest (0.001)": false,
+    "duality gap of the final fit (per record)": 7.564976804776296e-13,
+    "loss at the chosen alpha": 1.9348477407077773,
+    "loss at the smallest alpha minus at its neighbour": 0.001858218798824307,
+    "outer fold": 2,
+    "quantile": 0.9
+  },
+  {
+    "alpha chosen": 0.1,
+    "at largest (1000)": false,
+    "at smallest (0.001)": false,
+    "duality gap of the final fit (per record)": 7.326850708928076e-13,
+    "loss at the chosen alpha": 1.9356327384237675,
+    "loss at the smallest alpha minus at its neighbour": 0.00029596422846078774,
+    "outer fold": 3,
+    "quantile": 0.9
+  },
+  {
+    "alpha chosen": 0.01,
+    "at largest (1000)": false,
+    "at smallest (0.001)": false,
+    "duality gap of the final fit (per record)": 8.342967543171431e-13,
+    "loss at the chosen alpha": 1.9841487279842809,
+    "loss at the smallest alpha minus at its neighbour": 2.382538610845586e-13,
+    "outer fold": 4,
+    "quantile": 0.9
+  },
+  {
+    "alpha chosen": 0.01,
+    "at largest (1000)": false,
+    "at smallest (0.001)": false,
+    "duality gap of the final fit (per record)": 7.287103382587506e-13,
+    "loss at the chosen alpha": 1.9647672815234603,
+    "loss at the smallest alpha minus at its neighbour": 0.0011178725378748755,
+    "outer fold": 5,
+    "quantile": 0.9
+  }
+]

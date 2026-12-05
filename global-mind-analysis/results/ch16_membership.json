@@ -1,0 +1,17 @@
+{
+  "K": 8,
+  "gain (shares minus model), per person": 0.14489699923923152,
+  "gain high": 0.16111556328136067,
+  "gain low": 0.12803392727995347,
+  "held-out soft cross-entropy, class shares": 1.9068585875152253,
+  "held-out soft cross-entropy, lifestyle model": 1.7619615882759938,
+  "penalties chosen (5 folds)": [
+    0.0001,
+    3e-05,
+    3e-05,
+    3e-05,
+    0.0003
+  ],
+  "relative reduction in cross-entropy": 0.07598728095933048,
+  "selected family": "unconstrained"
+}

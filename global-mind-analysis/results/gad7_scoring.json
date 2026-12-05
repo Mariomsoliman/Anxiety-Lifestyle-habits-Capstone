@@ -1,0 +1,15 @@
+{
+  "impact_routing": {
+    "total 1\u201321 | impact 'N/A'": 0,
+    "total 1\u201321 | impact answered": 3668,
+    "total = 0 | impact 'N/A'": 753,
+    "total = 0 | impact answered": 0
+  },
+  "naive_map_then_sum_zero": 463398,
+  "zeros_vs_missing": {
+    "all seven 'N/A' (never shown): no total": 462645,
+    "all seven 'Not at all': observed total 0": 753,
+    "all seven answered: total 1\u201321": 3668,
+    "some but not all seven answered: no total": 0
+  }
+}

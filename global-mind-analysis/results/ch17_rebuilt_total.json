@@ -1,0 +1,12 @@
+{
+  "MAE, direct ridge": 3.6700777018438644,
+  "MAE, rebuilt": 3.679204685034558,
+  "MAE, training median": 4.376353526485221,
+  "MSE difference, ridge minus rebuilt": -0.07406383761243657,
+  "RMSE, direct ridge (one-hot)": 4.663836325927362,
+  "RMSE, rebuilt from symptoms": 4.671769805186474,
+  "correlation of the two predictions": 0.996330961761008,
+  "high": 0.01244744133244558,
+  "largest |rebuilt - ridge| prediction (records, averaged over repeats)": 1.2350688261418323,
+  "low": -0.15906666174266962
+}

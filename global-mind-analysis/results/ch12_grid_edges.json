@@ -1,0 +1,212 @@
+[
+  {
+    "at the largest penalty": 0,
+    "at the smallest penalty": 3,
+    "chosen penalties": "1 x3, 0.1 x9, 0.01 x3",
+    "model": "ridge",
+    "subset": "A"
+  },
+  {
+    "at the largest penalty": 0,
+    "at the smallest penalty": 6,
+    "chosen penalties": "0.1 x9, 0.01 x6",
+    "model": "ridge",
+    "subset": "Q"
+  },
+  {
+    "at the largest penalty": 0,
+    "at the smallest penalty": 0,
+    "chosen penalties": "3 x3, 1 x10, 0.1 x2",
+    "model": "ridge",
+    "subset": "E"
+  },
+  {
+    "at the largest penalty": 0,
+    "at the smallest penalty": 0,
+    "chosen penalties": "3 x1, 1 x10, 0.1 x4",
+    "model": "ridge",
+    "subset": "S"
+  },
+  {
+    "at the largest penalty": 0,
+    "at the smallest penalty": 0,
+    "chosen penalties": "1 x2, 0.1 x13",
+    "model": "ridge",
+    "subset": "AQ"
+  },
+  {
+    "at the largest penalty": 0,
+    "at the smallest penalty": 0,
+    "chosen penalties": "3 x1, 1 x7, 0.1 x7",
+    "model": "ridge",
+    "subset": "AE"
+  },
+  {
+    "at the largest penalty": 0,
+    "at the smallest penalty": 0,
+    "chosen penalties": "1 x9, 0.1 x6",
+    "model": "ridge",
+    "subset": "AS"
+  },
+  {
+    "at the largest penalty": 0,
+    "at the smallest penalty": 2,
+    "chosen penalties": "1 x1, 0.1 x12, 0.01 x2",
+    "model": "ridge",
+    "subset": "QE"
+  },
+  {
+    "at the largest penalty": 0,
+    "at the smallest penalty": 4,
+    "chosen penalties": "0.1 x11, 0.01 x4",
+    "model": "ridge",
+    "subset": "QS"
+  },
+  {
+    "at the largest penalty": 0,
+    "at the smallest penalty": 0,
+    "chosen penalties": "3 x10, 1 x5",
+    "model": "ridge",
+    "subset": "ES"
+  },
+  {
+    "at the largest penalty": 0,
+    "at the smallest penalty": 0,
+    "chosen penalties": "1 x4, 0.1 x11",
+    "model": "ridge",
+    "subset": "AQE"
+  },
+  {
+    "at the largest penalty": 0,
+    "at the smallest penalty": 1,
+    "chosen penalties": "1 x3, 0.1 x11, 0.01 x1",
+    "model": "ridge",
+    "subset": "AQS"
+  },
+  {
+    "at the largest penalty": 0,
+    "at the smallest penalty": 0,
+    "chosen penalties": "3 x4, 1 x10, 0.1 x1",
+    "model": "ridge",
+    "subset": "AES"
+  },
+  {
+    "at the largest penalty": 0,
+    "at the smallest penalty": 4,
+    "chosen penalties": "1 x1, 0.1 x10, 0.01 x4",
+    "model": "ridge",
+    "subset": "QES"
+  },
+  {
+    "at the largest penalty": 0,
+    "at the smallest penalty": 0,
+    "chosen penalties": "1 x4, 0.1 x11",
+    "model": "ridge",
+    "subset": "AQES"
+  },
+  {
+    "at the largest penalty": 0,
+    "at the smallest penalty": 1,
+    "chosen penalties": "1 x8, 0.1 x5, 0.01 x1, 0.001 x1",
+    "model": "median ridge",
+    "subset": "A"
+  },
+  {
+    "at the largest penalty": 0,
+    "at the smallest penalty": 8,
+    "chosen penalties": "0.1 x2, 0.01 x5, 0.001 x8",
+    "model": "median ridge",
+    "subset": "Q"
+  },
+  {
+    "at the largest penalty": 0,
+    "at the smallest penalty": 0,
+    "chosen penalties": "1 x5, 0.1 x6, 0.01 x4",
+    "model": "median ridge",
+    "subset": "E"
+  },
+  {
+    "at the largest penalty": 0,
+    "at the smallest penalty": 1,
+    "chosen penalties": "1 x8, 0.1 x1, 0.01 x5, 0.001 x1",
+    "model": "median ridge",
+    "subset": "S"
+  },
+  {
+    "at the largest penalty": 0,
+    "at the smallest penalty": 4,
+    "chosen penalties": "0.1 x5, 0.01 x6, 0.001 x4",
+    "model": "median ridge",
+    "subset": "AQ"
+  },
+  {
+    "at the largest penalty": 0,
+    "at the smallest penalty": 3,
+    "chosen penalties": "0.1 x6, 0.01 x6, 0.001 x3",
+    "model": "median ridge",
+    "subset": "AE"
+  },
+  {
+    "at the largest penalty": 0,
+    "at the smallest penalty": 5,
+    "chosen penalties": "0.1 x6, 0.01 x4, 0.001 x5",
+    "model": "median ridge",
+    "subset": "AS"
+  },
+  {
+    "at the largest penalty": 0,
+    "at the smallest penalty": 3,
+    "chosen penalties": "0.1 x7, 0.01 x5, 0.001 x3",
+    "model": "median ridge",
+    "subset": "QE"
+  },
+  {
+    "at the largest penalty": 0,
+    "at the smallest penalty": 6,
+    "chosen penalties": "0.1 x5, 0.01 x4, 0.001 x6",
+    "model": "median ridge",
+    "subset": "QS"
+  },
+  {
+    "at the largest penalty": 0,
+    "at the smallest penalty": 2,
+    "chosen penalties": "3 x2, 1 x10, 0.1 x1, 0.001 x2",
+    "model": "median ridge",
+    "subset": "ES"
+  },
+  {
+    "at the largest penalty": 0,
+    "at the smallest penalty": 7,
+    "chosen penalties": "0.1 x6, 0.01 x2, 0.001 x7",
+    "model": "median ridge",
+    "subset": "AQE"
+  },
+  {
+    "at the largest penalty": 0,
+    "at the smallest penalty": 6,
+    "chosen penalties": "0.1 x5, 0.01 x4, 0.001 x6",
+    "model": "median ridge",
+    "subset": "AQS"
+  },
+  {
+    "at the largest penalty": 0,
+    "at the smallest penalty": 4,
+    "chosen penalties": "1 x3, 0.1 x5, 0.01 x3, 0.001 x4",
+    "model": "median ridge",
+    "subset": "AES"
+  },
+  {
+    "at the largest penalty": 0,
+    "at the smallest penalty": 3,
+    "chosen penalties": "0.1 x6, 0.01 x6, 0.001 x3",
+    "model": "median ridge",
+    "subset": "QES"
+  },
+  {
+    "at the largest penalty": 0,
+    "at the smallest penalty": 3,
+    "chosen penalties": "0.1 x7, 0.01 x5, 0.001 x3",
+    "model": "median ridge",
+    "subset": "AQES"
+  }
+]

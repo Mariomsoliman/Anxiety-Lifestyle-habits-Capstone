@@ -1,0 +1,7 @@
+{
+  "changing one label inside the budget changes the predictions": true,
+  "inner-fold scores identical": true,
+  "other records whose labels were randomized": 3317,
+  "predictions identical": true,
+  "training records in the budget": 100
+}

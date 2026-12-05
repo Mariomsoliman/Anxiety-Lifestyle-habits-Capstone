@@ -1,0 +1,174 @@
+{
+  "comparison": {
+    "best K, ordered": 8,
+    "best K, unconstrained": 8,
+    "held-out gain over one class, ordered": 1.727639630705753,
+    "held-out gain over one class, unconstrained": 1.8988339670827679,
+    "high": 0.1983179464476184,
+    "low": 0.14337248608466135,
+    "paired difference, unconstrained minus ordered (per person)": 0.17119433637701476,
+    "share of the unconstrained gain reached by the ordered model": 0.9098423878312935
+  },
+  "table": [
+    {
+      "BIC": 56804.89717565058,
+      "EM iterations (best start)": 2,
+      "K": 1,
+      "held-out log-likelihood per person": -8.292592957251854,
+      "log-likelihood (all development)": -28317.015146178077,
+      "model": "unconstrained",
+      "parameters": 21,
+      "starts reaching the best objective (of 20)": 20
+    },
+    {
+      "BIC": 48325.542128174275,
+      "EM iterations (best start)": 33,
+      "K": 2,
+      "held-out log-likelihood per person": -7.03476211201029,
+      "log-likelihood (all development)": -23987.835921666658,
+      "model": "unconstrained",
+      "parameters": 43,
+      "starts reaching the best objective (of 20)": 3
+    },
+    {
+      "BIC": 45596.67614062772,
+      "EM iterations (best start)": 35,
+      "K": 3,
+      "held-out log-likelihood per person": -6.617630313736381,
+      "log-likelihood (all development)": -22533.901227120114,
+      "model": "unconstrained",
+      "parameters": 65,
+      "starts reaching the best objective (of 20)": 15
+    },
+    {
+      "BIC": 44783.56125426978,
+      "EM iterations (best start)": 48,
+      "K": 4,
+      "held-out log-likelihood per person": -6.480064030037126,
+      "log-likelihood (all development)": -22037.842083167874,
+      "model": "unconstrained",
+      "parameters": 87,
+      "starts reaching the best objective (of 20)": 17
+    },
+    {
+      "BIC": 44625.95730262558,
+      "EM iterations (best start)": 91,
+      "K": 5,
+      "held-out log-likelihood per person": -6.446965037509187,
+      "log-likelihood (all development)": -21869.53840657251,
+      "model": "unconstrained",
+      "parameters": 109,
+      "starts reaching the best objective (of 20)": 8
+    },
+    {
+      "BIC": 44510.43129963823,
+      "EM iterations (best start)": 111,
+      "K": 6,
+      "held-out log-likelihood per person": -6.40837306329568,
+      "log-likelihood (all development)": -21722.273704305564,
+      "model": "unconstrained",
+      "parameters": 131,
+      "starts reaching the best objective (of 20)": 14
+    },
+    {
+      "BIC": 44541.76298076086,
+      "EM iterations (best start)": 161,
+      "K": 7,
+      "held-out log-likelihood per person": -6.397031981183031,
+      "log-likelihood (all development)": -21648.437844093613,
+      "model": "unconstrained",
+      "parameters": 153,
+      "starts reaching the best objective (of 20)": 3
+    },
+    {
+      "BIC": 44604.57439748459,
+      "EM iterations (best start)": 454,
+      "K": 8,
+      "held-out log-likelihood per person": -6.393758990169087,
+      "log-likelihood (all development)": -21590.341851682206,
+      "model": "unconstrained",
+      "parameters": 175,
+      "starts reaching the best objective (of 20)": 7
+    },
+    {
+      "BIC": 56804.8969944597,
+      "EM iterations (best start)": 2,
+      "K": 1,
+      "held-out log-likelihood per person": -8.29259434088305,
+      "log-likelihood (all development)": -28317.015055582637,
+      "model": "ordered",
+      "parameters": 21,
+      "starts reaching the best objective (of 20)": 18
+    },
+    {
+      "BIC": 48367.18262213865,
+      "EM iterations (best start)": 38,
+      "K": 2,
+      "held-out log-likelihood per person": -7.058253501519176,
+      "log-likelihood (all development)": -24090.02135117,
+      "model": "ordered",
+      "parameters": 23,
+      "starts reaching the best objective (of 20)": 9
+    },
+    {
+      "BIC": 45783.13062766154,
+      "EM iterations (best start)": 21,
+      "K": 3,
+      "held-out log-likelihood per person": -6.677998012043901,
+      "log-likelihood (all development)": -22789.85883567933,
+      "model": "ordered",
+      "parameters": 25,
+      "starts reaching the best objective (of 20)": 3
+    },
+    {
+      "BIC": 45184.365475363076,
+      "EM iterations (best start)": 96,
+      "K": 4,
+      "held-out log-likelihood per person": -6.587741251556924,
+      "log-likelihood (all development)": -22482.33974127798,
+      "model": "ordered",
+      "parameters": 27,
+      "starts reaching the best objective (of 20)": 17
+    },
+    {
+      "BIC": 45043.03573260466,
+      "EM iterations (best start)": 161,
+      "K": 5,
+      "held-out log-likelihood per person": -6.565617531728749,
+      "log-likelihood (all development)": -22403.538351646657,
+      "model": "ordered",
+      "parameters": 29,
+      "starts reaching the best objective (of 20)": 9
+    },
+    {
+      "BIC": 45050.71768407568,
+      "EM iterations (best start)": 1867,
+      "K": 6,
+      "held-out log-likelihood per person": -6.564956616938148,
+      "log-likelihood (all development)": -22399.242809130054,
+      "model": "ordered",
+      "parameters": 31,
+      "starts reaching the best objective (of 20)": 4
+    },
+    {
+      "BIC": 45065.72053782322,
+      "EM iterations (best start)": 455,
+      "K": 7,
+      "held-out log-likelihood per person": -6.565068084374211,
+      "log-likelihood (all development)": -22398.607717751707,
+      "model": "ordered",
+      "parameters": 33,
+      "starts reaching the best objective (of 20)": 2
+    },
+    {
+      "BIC": 45081.998901131614,
+      "EM iterations (best start)": 834,
+      "K": 8,
+      "held-out log-likelihood per person": -6.564953326546102,
+      "log-likelihood (all development)": -22398.61038115379,
+      "model": "ordered",
+      "parameters": 35,
+      "starts reaching the best objective (of 20)": 1
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "alignment": [
+    {
+      "Mantel p": 9.999000099990002e-05,
+      "alignment": 0.4360183732085918,
+      "behaviour": "raw",
+      "random-vector null: 97.5th percentile": 0.06190991274823122,
+      "representation": "TF-IDF"
+    },
+    {
+      "Mantel p": 9.999000099990002e-05,
+      "alignment": 0.33192863910400633,
+      "behaviour": "residual",
+      "random-vector null: 97.5th percentile": 0.05828249892797207,
+      "representation": "TF-IDF"
+    },
+    {
+      "Mantel p": 9.999000099990002e-05,
+      "alignment": 0.5305559592878276,
+      "behaviour": "raw",
+      "random-vector null: 97.5th percentile": 0.06190991274823122,
+      "representation": "GloVe (SIF)"
+    },
+    {
+      "Mantel p": 9.999000099990002e-05,
+      "alignment": 0.40981268912482055,
+      "behaviour": "residual",
+      "random-vector null: 97.5th percentile": 0.05828249892797207,
+      "representation": "GloVe (SIF)"
+    },
+    {
+      "Mantel p": 9.999000099990002e-05,
+      "alignment": 0.6064425126092713,
+      "behaviour": "raw",
+      "random-vector null: 97.5th percentile": 0.06190991274823122,
+      "representation": "BERT, mean-pooled"
+    },
+    {
+      "Mantel p": 9.999000099990002e-05,
+      "alignment": 0.39151200870769765,
+      "behaviour": "residual",
+      "random-vector null: 97.5th percentile": 0.05828249892797207,
+      "representation": "BERT, mean-pooled"
+    },
+    {
+      "Mantel p": 9.999000099990002e-05,
+      "alignment": 0.5932231590710851,
+      "behaviour": "raw",
+      "random-vector null: 97.5th percentile": 0.06190991274823122,
+      "representation": "SBERT"
+    },
+    {
+      "Mantel p": 9.999000099990002e-05,
+      "alignment": 0.465628001274464,
+      "behaviour": "residual",
+      "random-vector null: 97.5th percentile": 0.05828249892797207,
+      "representation": "SBERT"
+    },
+    {
+      "Mantel p": 9.999000099990002e-05,
+      "alignment": 0.4791025537323353,
+      "behaviour": "raw",
+      "random-vector null: 97.5th percentile": NaN,
+      "representation": "SBERT given TF-IDF"
+    },
+    {
+      "Mantel p": 9.999000099990002e-05,
+      "alignment": 0.36524158854024197,
+      "behaviour": "residual",
+      "random-vector null: 97.5th percentile": NaN,
+      "representation": "SBERT given TF-IDF"
+    }
+  ],
+  "behaviour_records": 435787,
+  "cross_instrument": [
+    {
+      "alignment": 0.13429395489477997,
+      "permutation p (relabel MHQ items)": 9.999000099990002e-05,
+      "representation": "TF-IDF"
+    },
+    {
+      "alignment": 0.33952210218427137,
+      "permutation p (relabel MHQ items)": 9.999000099990002e-05,
+      "representation": "GloVe (SIF)"
+    },
+    {
+      "alignment": 0.23533552591674023,
+      "permutation p (relabel MHQ items)": 9.999000099990002e-05,
+      "representation": "BERT, mean-pooled"
+    },
+    {
+      "alignment": 0.46917117651419676,
+      "permutation p (relabel MHQ items)": 9.999000099990002e-05,
+      "representation": "SBERT"
+    }
+  ],
+  "mantel_check": {
+    "independent: mean p": 0.51145,
+    "independent: share of p < 0.05": 0.025,
+    "planted: p": 0.001,
+    "planted: statistic": 0.4064362903824893
+  },
+  "reversed": [
+    "adapt_to_change",
+    "self_worth_confidence",
+    "creativity_problem_solving",
+    "drive_motivation",
+    "stability_calmness",
+    "sleep_quality",
+    "self_control_impulsivity",
+    "ability_learn",
+    "coordination",
+    "relationships",
+    "emotional_resilience",
+    "planning_organization",
+    "physical_intimacy",
+    "speech_language",
+    "memory",
+    "social_cooperation",
+    "decision_risk",
+    "curiosity_enthusiasm",
+    "energy",
+    "emotional_control",
+    "focus_concentration",
+    "appetite_regulation",
+    "empathy",
+    "sensory_sensitivity",
+    "self_image",
+    "outlook_optimism",
+    "selective_attention"
+  ],
+  "texts": {
+    "ability_learn": "Ability to Learn: Your ability to incorporate new information and concepts into your existing knowledge and to pick up new skills",
+    "adapt_to_change": "Adaptability to Change: Your ability to be flexible when faced with societal changes, or changes in your daily routine or environment, and to adopt new ways of living or working accordingly",
+    "addictions": "Addictions: Having a dependence you can't control on something that has a negative impact on your health and wellbeing (e.g. substances, video games, gambling)",
+    "aggression": "Aggression Towards Others: Displaying threatening, destructive or violent behavior towards others",
+    "anger": "Anger & Irritability: Feeling or being angry, annoyed, frustrated or losing your temper when alone, or with those around you",
+    "appetite_regulation": "Appetite Regulation: Your ability to consistently eat the quantity and type of foods needed to maintain a steady and healthy body weight",
+    "avoidance": "Avoidance & Withdrawal: Having negative feelings that cause you to disengage from others or prevent you going to certain places",
+    "confusion": "Confusion or Slowed Thinking: Having periods or episodes of feeling muddled and unclear in your mind and an inability to make sense of things",
+    "coordination": "Coordination: Your ability to coordinate your actions and body movements including your fine motor skills and hand eye coordination",
+    "creativity_problem_solving": "Creativity & Problem Solving: Your imagination, artistic expression and your ability to generate novel ideas and find solutions to problems",
+    "curiosity_enthusiasm": "Curiosity, Interest & Enthusiasm: Your ability to explore, understand and try new things in the world and excitement to participate in activities with the people around you",
+    "decision_risk": "Decision-making & Risk-taking: Your ability to analyze the possible outcomes and risks of a situation and make choices quickly and effectively",
+    "detached_reality": "Sense of being detached from reality: The sense that you are just observing your life, that your life is a dream or that you are not part of reality",
+    "drive_motivation": "Drive & Motivation: Your ability and desire to initiate, persevere with and complete effortful tasks and activities",
+    "emotional_control": "Emotional Control: Your ability to appropriately restrain or control your behavior when you experience strong feelings or emotions",
+    "emotional_resilience": "Emotional Resilience: Your ability to bounce back and restore your emotional balance after setbacks",
+    "empathy": "Empathy: Your ability to infer the mental and emotional state of other people, see things from their perspective, and respond appropriately",
+    "energy": "Energy Level: Having the mental, emotional and physical energy needed to perform tasks and activities",
+    "fear_anxiety": "Fear & Anxiety: Being scared or worried and experiencing feelings and sensations of, nervousness or panic in your mind or body",
+    "flashblacks": "Traumatic Flashbacks: Experiencing emotionally distressing flashbacks or unwanted memories of negative experiences from the past",
+    "focus_concentration": "Focus & Concentration: Your ability to concentrate and immerse yourself in tasks and activities for a sustained period of time without getting distracted (sometimes called being in the zone, or flow)",
+    "guilt_blame": "Guilt & Blame: Experiencing thoughts or feelings that you are at fault or have done something wrong even when you are not responsible for the situation or event",
+    "hallucinations": "Hallucinations: Hearing, seeing, feeling, smelling or tasting things that other people don't experience",
+    "infections": "Susceptibility to Infections: The frequency with which you get colds, coughs, allergies or other types of infections",
+    "memory": "Memory: Your ability to hold important information in your mind, recall past events and factual knowledge, and perform learned skills",
+    "mood_swings": "Mood Swings: Switching quickly from one mood to another (e.g. happy to irritable) or experiencing extremes of different moods",
+    "nightmares": "Nightmares: Having emotionally distressing dreams that wake you up during the night",
+    "obsessive_thoughts": "Unwanted, Strange or Obsessive Thoughts: Repetitive, strange or unpleasant thoughts that you can't stop thinking about or easily control",
+    "outlook_optimism": "Outlook & Optimism: Your ability to have a hopeful and confident view of the future and to be positive in your attitude and approach",
+    "pain": "Experience of Pain: The experience of physical pain in your head or body",
+    "physical_health": "Physical Health Issues: Having ongoing physical symptoms (e.g. digestive problems), or a chronic physical illness of any kind",
+    "physical_intimacy": "Physical Intimacy: Your level of satisfaction with your sexual and non-sexual physical touch in relationships",
+    "planning_organization": "Planning & Organisation: Your ability to prioritize and keep track of tasks and activities and form realistic expectations for the future",
+    "relationships": "Relationships with others: Your ability to form secure, enduring and meaningful connections and emotional bonds with family and peers",
+    "repetitive_actions": "Repetitive or Compulsive Actions: Repetitive, unwanted, or strange behaviors, habits, actions or movements that you can't easily control",
+    "restless_hyperactive": "Restlessness & Hyperactivity: The experience of being so fidgety or active that you are unable to relax or be still, even when it is required",
+    "sad_hopeless": "Feelings of Sadness, Distress or Hopelessness: Experiencing overwhelming feelings of unhappiness, sorrow and hopelessness, or having spells of uncontrollable crying",
+    "selective_attention": "Selective Attention: Your ability to pick up on important information in your surroundings",
+    "self_control_impulsivity": "Self Control & Impulsivity: Your ability to demonstrate appropriate levels of self control in your thoughts and actions and to regulate your impulsivity",
+    "self_image": "Self-Image: Your ability to have a positive perception of yourself and your body and a strong sense of your own identity",
+    "self_worth_confidence": "Self Worth & Confidence: Your ability to think highly of yourself and demonstrate appropriate levels of confidence and self-belief",
+    "sensory_sensitivity": "Sensory Sensitivity: Your ability to detect and respond appropriately to sounds, touch, smells, tastes or visual sensations in your environment",
+    "sleep_quality": "Sleep Quality: Your ability to easily fall asleep, stay asleep during the night and wake up feeling rested",
+    "social_cooperation": "Social interactions & Cooperation: Your ability to engage, interact, and work together with others using your verbal and nonverbal communication skills such as appropriate eye contact",
+    "speech_language": "Speech & Language: Your ability to formulate sentences and make yourself understood to others",
+    "stability_calmness": "Stability & Calmness: Your ability to approach situations consistently and calmly without uncontrolled emotion.",
+    "suicidal_thoughts": "Suicidal Thoughts or Intentions: Thinking or feeling like you want to kill or physically harm yourself"
+  }
+}

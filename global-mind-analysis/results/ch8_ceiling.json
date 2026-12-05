@@ -1,0 +1,15 @@
+{
+  "corrected": 0.31096857068704253,
+  "jackknife": {
+    "estimate": 0.31096857068704253,
+    "groups": 3410,
+    "high": 0.34731677311310366,
+    "low": 0.2746203682609814,
+    "se": 0.01854500123778629
+  },
+  "plug_in": 0.4204955221264265,
+  "profiles": 544,
+  "records": 3417,
+  "singleton_profiles": 103,
+  "variance_identity_error": 3.552713678800501e-15
+}

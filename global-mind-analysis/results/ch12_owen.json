@@ -1,0 +1,128 @@
+{
+  "checks": {
+    "median ridge": {
+      "max |domain - quotient Shapley|": 3.1086244689504383e-15,
+      "max |exercise, socializing - quotient Shapley|": 1.3322676295501878e-15,
+      "max |sum - v(F)|": 3.552713678800501e-15
+    },
+    "ridge": {
+      "max |domain - quotient Shapley|": 4.263256414560601e-14,
+      "max |exercise, socializing - quotient Shapley|": 2.842170943040401e-14,
+      "max |sum - v(F)|": 2.842170943040401e-14
+    }
+  },
+  "table": [
+    {
+      "estimate": 0.568272369276219,
+      "high": 0.6530065046034695,
+      "low": 0.4814955938298326,
+      "quantity": "sleep domain (adequacy + quality)",
+      "unit": "MAE reduction (GAD-7 points)"
+    },
+    {
+      "estimate": 0.20613654137611376,
+      "high": 0.2498690264666216,
+      "low": 0.16183342167339207,
+      "quantity": "sleep adequacy (Owen)",
+      "unit": "MAE reduction (GAD-7 points)"
+    },
+    {
+      "estimate": 0.36213582790010534,
+      "high": 0.42545349085001466,
+      "low": 0.2978337663035899,
+      "quantity": "sleep quality (Owen)",
+      "unit": "MAE reduction (GAD-7 points)"
+    },
+    {
+      "estimate": 0.3208403172810725,
+      "high": 0.38103099827671616,
+      "low": 0.263325396435022,
+      "quantity": "shared by the two sleep measures",
+      "unit": "MAE reduction (GAD-7 points)"
+    },
+    {
+      "estimate": 0.1905606018513143,
+      "high": 0.23832420790533704,
+      "low": 0.1444981556146553,
+      "quantity": "sleep quality, added last",
+      "unit": "MAE reduction (GAD-7 points)"
+    },
+    {
+      "estimate": 0.05687145014383226,
+      "high": 0.0878184469549308,
+      "low": 0.027527622787013664,
+      "quantity": "sleep adequacy, added last",
+      "unit": "MAE reduction (GAD-7 points)"
+    },
+    {
+      "estimate": 0.08690961728698184,
+      "high": 0.11861932628441216,
+      "low": 0.055250445547364926,
+      "quantity": "exercise frequency (Owen)",
+      "unit": "MAE reduction (GAD-7 points)"
+    },
+    {
+      "estimate": 0.13592647352061077,
+      "high": 0.17686856191425745,
+      "low": 0.09642213894414943,
+      "quantity": "in-person socializing (Owen)",
+      "unit": "MAE reduction (GAD-7 points)"
+    },
+    {
+      "estimate": 0.2032293167770651,
+      "high": 0.22923535771051415,
+      "low": 0.17695640962016143,
+      "quantity": "sleep domain (adequacy + quality)",
+      "unit": "share of variance explained"
+    },
+    {
+      "estimate": 0.07628626876749388,
+      "high": 0.08998940529839929,
+      "low": 0.06151072903062959,
+      "quantity": "sleep adequacy (Owen)",
+      "unit": "share of variance explained"
+    },
+    {
+      "estimate": 0.1269430480095712,
+      "high": 0.14648788778292757,
+      "low": 0.10739656422519113,
+      "quantity": "sleep quality (Owen)",
+      "unit": "share of variance explained"
+    },
+    {
+      "estimate": 0.1278699109162407,
+      "high": 0.145329850895033,
+      "low": 0.11113630630923511,
+      "quantity": "shared by the two sleep measures",
+      "unit": "share of variance explained"
+    },
+    {
+      "estimate": 0.05929715404990793,
+      "high": 0.07460915107276005,
+      "low": 0.04378568649977896,
+      "quantity": "sleep quality, added last",
+      "unit": "share of variance explained"
+    },
+    {
+      "estimate": 0.01606225181091651,
+      "high": 0.023749781574488562,
+      "low": 0.008098543265075638,
+      "quantity": "sleep adequacy, added last",
+      "unit": "share of variance explained"
+    },
+    {
+      "estimate": 0.03139030156970508,
+      "high": 0.04196141188680198,
+      "low": 0.020287510634148402,
+      "quantity": "exercise frequency (Owen)",
+      "unit": "share of variance explained"
+    },
+    {
+      "estimate": 0.053617311178964976,
+      "high": 0.06719416230546899,
+      "low": 0.039856760303469775,
+      "quantity": "in-person socializing (Owen)",
+      "unit": "share of variance explained"
+    }
+  ]
+}

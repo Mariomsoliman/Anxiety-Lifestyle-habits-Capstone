@@ -1,0 +1,77 @@
+{
+  "config": {
+    "adequate_sleep_levels": [
+      "All of the time",
+      "Most of the time"
+    ],
+    "bert_model": "bert-base-uncased",
+    "bootstrap_draws": 2000,
+    "conformal_calibration_range": [
+      20,
+      40
+    ],
+    "country_min_dev_records": 100,
+    "decision_threshold_range": [
+      0.05,
+      0.5
+    ],
+    "elevated_gad7_threshold": 10,
+    "elevated_symptom_level": 2,
+    "gad7_band_edges": [
+      0,
+      5,
+      10,
+      15,
+      22
+    ],
+    "glove_model": "glove-wiki-gigaword-300",
+    "good_sleep_quality": [
+      7,
+      8,
+      9
+    ],
+    "inner_folds": 4,
+    "label_budget_resamples": 20,
+    "label_budget_sizes": [
+      100,
+      200,
+      400,
+      800,
+      1600,
+      "full"
+    ],
+    "latent_class_K": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "latent_class_starts": 20,
+    "learning_curve_sizes": [
+      100,
+      200,
+      400,
+      800,
+      1600,
+      "full"
+    ],
+    "mantel_permutations": 10000,
+    "outer_folds": 5,
+    "outer_repeats": 3,
+    "poor_sleep_quality": [
+      1,
+      2,
+      3
+    ],
+    "profile_min_records": 20,
+    "random_vector_draws": 1000,
+    "reserved_percent": 20,
+    "sbert_model": "sentence-transformers/all-mpnet-base-v2",
+    "seed": 156,
+    "shuffled_wording_permutations": 200,
+    "split_salt": "cs156-a2|",
+    "suppress_cells_below": 10
+  },
+  "config_sha256": "0400f5aaf41cb47ec6c55b8809ff6332a646b474998531eb47fa475b43feaed4"
+}

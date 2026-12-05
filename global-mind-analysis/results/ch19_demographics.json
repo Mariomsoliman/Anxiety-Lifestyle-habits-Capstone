@@ -1,0 +1,156 @@
+{
+  "adds": [
+    {
+      "MAE(first) - MAE(both), GAD-7 points": "lifestyle beyond age",
+      "estimate": 0.687021350187689,
+      "high": 0.7798016197960271,
+      "low": 0.5935886829677963
+    },
+    {
+      "MAE(first) - MAE(both), GAD-7 points": "age beyond lifestyle",
+      "estimate": 0.1440879197897401,
+      "high": 0.18789799393650908,
+      "low": 0.10249112820610749
+    },
+    {
+      "MAE(first) - MAE(both), GAD-7 points": "lifestyle beyond demographics",
+      "estimate": 0.49896658220675283,
+      "high": 0.5769043406087953,
+      "low": 0.4184900522677527
+    },
+    {
+      "MAE(first) - MAE(both), GAD-7 points": "demographics beyond lifestyle",
+      "estimate": 0.1615033245275885,
+      "high": 0.20990879775496757,
+      "low": 0.11334463125502806
+    }
+  ],
+  "by age": [
+    {
+      "MAE, demographics + lifestyle": 3.8586607427707085,
+      "MAE, lifestyle only": 4.754980968275092,
+      "age band": "18-24",
+      "records": 291.0,
+      "signed error, demographics + lifestyle": 0.3265470604519791,
+      "signed error, lifestyle only": 3.634753741653618
+    },
+    {
+      "MAE, demographics + lifestyle": 3.8240747067704075,
+      "MAE, lifestyle only": 4.217799539143183,
+      "age band": "25-34",
+      "records": 299.0,
+      "signed error, demographics + lifestyle": 0.7318495494075962,
+      "signed error, lifestyle only": 2.3857936752602504
+    },
+    {
+      "MAE, demographics + lifestyle": 3.7819835761994804,
+      "MAE, lifestyle only": 3.8274731389794443,
+      "age band": "35-44",
+      "records": 467.0,
+      "signed error, demographics + lifestyle": 0.7826077002714046,
+      "signed error, lifestyle only": 1.289203243720506
+    },
+    {
+      "MAE, demographics + lifestyle": 3.627295882343939,
+      "MAE, lifestyle only": 3.6714341729190663,
+      "age band": "45-54",
+      "records": 600.0,
+      "signed error, demographics + lifestyle": 0.7568200004754787,
+      "signed error, lifestyle only": 1.0689447367782712
+    },
+    {
+      "MAE, demographics + lifestyle": 3.480467768148836,
+      "MAE, lifestyle only": 3.5280237030128716,
+      "age band": "55-64",
+      "records": 779.0,
+      "signed error, demographics + lifestyle": 0.7154158897132571,
+      "signed error, lifestyle only": 0.34668301191880774
+    },
+    {
+      "MAE, demographics + lifestyle": 2.9266632206599774,
+      "MAE, lifestyle only": 2.9585924341526515,
+      "age band": "65-74",
+      "records": 666.0,
+      "signed error, demographics + lifestyle": 0.5900262656584702,
+      "signed error, lifestyle only": -0.29767522034044114
+    },
+    {
+      "MAE, demographics + lifestyle": 2.6506074168554337,
+      "MAE, lifestyle only": 2.8907988249003687,
+      "age band": "75-84",
+      "records": 272.0,
+      "signed error, demographics + lifestyle": 0.34486348031193825,
+      "signed error, lifestyle only": -0.712747840049628
+    },
+    {
+      "MAE, demographics + lifestyle": 2.527575471826204,
+      "MAE, lifestyle only": 2.5725605139840666,
+      "age band": "85+",
+      "records": 43.0,
+      "signed error, demographics + lifestyle": 0.4264515400313743,
+      "signed error, lifestyle only": -0.580177132211475
+    }
+  ],
+  "countries": [
+    "United States",
+    "India",
+    "United Kingdom",
+    "Philippines",
+    "Kenya",
+    "South Africa",
+    "Nigeria",
+    "Pakistan",
+    "Australia",
+    "Trinidad and Tobago"
+  ],
+  "table": [
+    {
+      "MAE": 4.376353526485221,
+      "gain over the training median": NaN,
+      "high": NaN,
+      "inputs": 0,
+      "low": NaN,
+      "model": "training median"
+    },
+    {
+      "MAE": 4.128178496799357,
+      "gain over the training median": 0.24817502968586394,
+      "high": 0.3045599183909404,
+      "inputs": 7,
+      "low": 0.1892279685847168,
+      "model": "age only"
+    },
+    {
+      "MAE": 3.5852450664014084,
+      "gain over the training median": 0.7911084600838129,
+      "high": 0.8895201639374688,
+      "inputs": 18,
+      "low": 0.6864668890227734,
+      "model": "lifestyle only"
+    },
+    {
+      "MAE": 3.441157146611668,
+      "gain over the training median": 0.935196379873553,
+      "high": 1.03694434286802,
+      "inputs": 25,
+      "low": 0.8318452807387777,
+      "model": "age + lifestyle"
+    },
+    {
+      "MAE": 3.9227083240805722,
+      "gain over the training median": 0.45364520240464845,
+      "high": 0.5327673087078483,
+      "inputs": 36,
+      "low": 0.3768707962705684,
+      "model": "demographics only"
+    },
+    {
+      "MAE": 3.42374174187382,
+      "gain over the training median": 0.9526117846114013,
+      "high": 1.0450653009759392,
+      "inputs": 54,
+      "low": 0.8516268319795663,
+      "model": "demographics + lifestyle"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "MAE": 4.376353526485221,
+    "MAE gain over floor": 0.0,
+    "MSE": 31.637108574773194,
+    "MSE high": 33.38440152180275,
+    "MSE low": 29.84329080765672,
+    "R2 out of fold": -0.03525094238313731,
+    "gain high": 0.0,
+    "gain low": 0.0,
+    "model": "floor: training median"
+  },
+  {
+    "MAE": 4.498544993367443,
+    "MAE gain over floor": -0.12219146688222247,
+    "MSE": 30.559845231287486,
+    "MSE high": 31.973962768597975,
+    "MSE low": 29.06674285783449,
+    "R2 out of fold": 0.0,
+    "gain high": -0.08847191931436697,
+    "gain low": -0.1563518037206407,
+    "model": "baseline: training mean"
+  },
+  {
+    "MAE": 3.694439528616823,
+    "MAE gain over floor": 0.6819139978683982,
+    "MSE": 22.048422460440605,
+    "MSE high": 23.2271554286863,
+    "MSE low": 20.95894769737891,
+    "R2 out of fold": 0.2785165535502385,
+    "gain high": 0.7723279064444052,
+    "gain low": 0.5910543237348679,
+    "model": "linear quality"
+  },
+  {
+    "MAE": 3.6692444259243016,
+    "MAE gain over floor": 0.7071091005609192,
+    "MSE": 21.749275004004776,
+    "MSE high": 22.875360720453443,
+    "MSE low": 20.612687984937743,
+    "R2 out of fold": 0.28830545968414645,
+    "gain high": 0.8055664693705947,
+    "gain low": 0.6156294221209148,
+    "model": "free quality"
+  },
+  {
+    "MAE": 3.6685125622317245,
+    "MAE gain over floor": 0.707840964253497,
+    "MSE": 21.737463664221327,
+    "MSE high": 22.849302018913907,
+    "MSE low": 20.521871825020682,
+    "R2 out of fold": 0.2886919583622012,
+    "gain high": 0.7997429616958396,
+    "gain low": 0.6113840881344598,
+    "model": "smooth quality"
+  },
+  {
+    "MAE": 3.664338569751919,
+    "MAE gain over floor": 0.7120149567333017,
+    "MSE": 21.71603706677684,
+    "MSE high": 22.882190133452337,
+    "MSE low": 20.597841179701117,
+    "R2 out of fold": 0.28939309402837765,
+    "gain high": 0.8089059850203437,
+    "gain low": 0.6124319735344608,
+    "model": "smooth quality + pooled interaction"
+  }
+]

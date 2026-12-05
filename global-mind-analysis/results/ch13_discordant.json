@@ -1,0 +1,86 @@
+{
+  "contrasts": [
+    {
+      "additive model (model 3)": 3.85710878265069,
+      "adjusted": 3.8228213771852735,
+      "adjusted high": 4.358559176585882,
+      "adjusted low": 3.2945549305254795,
+      "comparison": "poor minus good quality, enough sleep",
+      "raw": 4.7229766205722346,
+      "raw high": 5.6944130735266825,
+      "raw low": 3.755343838857959
+    },
+    {
+      "additive model (model 3)": 4.399748333035291,
+      "adjusted": 4.197220578569962,
+      "adjusted high": 4.715580444151291,
+      "adjusted low": 3.659705825682956,
+      "comparison": "poor minus good quality, not enough sleep",
+      "raw": 4.0739140127934705,
+      "raw high": 4.935332179275696,
+      "raw low": 3.201153781073485
+    },
+    {
+      "additive model (model 3)": 0.5426395503846009,
+      "adjusted": 0.37439920138468885,
+      "adjusted high": 0.7184829369480594,
+      "adjusted low": 0.02921373490167616,
+      "comparison": "difference in differences (not enough minus enough)",
+      "raw": -0.649062607778764,
+      "raw high": 0.6482921788544171,
+      "raw low": -1.945098785231324
+    },
+    {
+      "additive model (model 3)": 1.755736078412291,
+      "adjusted": 1.9670025371278665,
+      "adjusted high": 2.383804191089561,
+      "adjusted low": 1.5351027118047493,
+      "comparison": "not enough minus enough sleep, good quality",
+      "raw": 3.014611504884465,
+      "raw high": 3.787589140976335,
+      "raw low": 2.2168713811909475
+    }
+  ],
+  "groups": [
+    {
+      "adjusted": 3.6462604268547265,
+      "adjusted high": 3.902498285822604,
+      "adjusted low": 3.4115749754394167,
+      "group": "enough sleep, good quality",
+      "raw high": 3.4477767186325203,
+      "raw low": 2.9604737500279135,
+      "raw mean": 3.190066857688634,
+      "records": 1047
+    },
+    {
+      "adjusted": 7.46908180404,
+      "adjusted high": 7.96735298167824,
+      "adjusted low": 6.9846906071125465,
+      "group": "enough sleep, poor quality",
+      "raw high": 8.867144346950518,
+      "raw low": 6.959147743604484,
+      "raw mean": 7.913043478260869,
+      "records": 161
+    },
+    {
+      "adjusted": 5.613262963982593,
+      "adjusted high": 6.0477221637276415,
+      "adjusted low": 5.181474442500504,
+      "group": "not enough sleep, good quality",
+      "raw high": 6.947146875627888,
+      "raw low": 5.4624193718938345,
+      "raw mean": 6.204678362573099,
+      "records": 171
+    },
+    {
+      "adjusted": 9.810483542552555,
+      "adjusted high": 10.183810170803714,
+      "adjusted low": 9.402275736051092,
+      "group": "not enough sleep, poor quality",
+      "raw high": 10.72118610338438,
+      "raw low": 9.825695178869534,
+      "raw mean": 10.27859237536657,
+      "records": 682
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "SBERT vs one-hot": {
+    "estimate": -0.008315038869186489,
+    "high": 0.002469862937492331,
+    "low": -0.019617176296151145
+  },
+  "SBERT vs random vectors": {
+    "estimate": 0.8349273228960128,
+    "high": 0.9795512631243406,
+    "low": 0.6876405373018691
+  },
+  "passes on development": false
+}

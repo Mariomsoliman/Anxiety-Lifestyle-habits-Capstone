@@ -1,0 +1,42 @@
+{
+  "by_answers_that_differ": [
+    {
+      "answers that differ": 1,
+      "largest": 1.0000000000000009,
+      "median": 0.140625,
+      "one-hot squared distance": 2,
+      "ordinal squared distance: smallest": 0.015624999999999556,
+      "pairs of profiles": 3991
+    },
+    {
+      "answers that differ": 2,
+      "largest": 2.000000000000001,
+      "median": 0.5069444444444444,
+      "one-hot squared distance": 4,
+      "ordinal squared distance: smallest": 0.07812499999999956,
+      "pairs of profiles": 23896
+    },
+    {
+      "answers that differ": 3,
+      "largest": 3.0000000000000004,
+      "median": 0.8055555555555556,
+      "one-hot squared distance": 6,
+      "ordinal squared distance: smallest": 0.18923611111111072,
+      "pairs of profiles": 61618
+    },
+    {
+      "answers that differ": 4,
+      "largest": 4.0,
+      "median": 1.1892361111111107,
+      "one-hot squared distance": 8,
+      "ordinal squared distance: smallest": 0.30034722222222143,
+      "pairs of profiles": 58191
+    }
+  ],
+  "correlation between the two distance matrices": 0.4493283924182701,
+  "distinct development profiles": 544,
+  "distinct similarity values, one-hot kernel (gamma = 1)": 4,
+  "distinct similarity values, ordinal kernel (gamma = 1)": 289,
+  "pairs": 147696,
+  "share of 20,000 random pairs-of-pairs that the two codings rank in opposite order": 0.273812291715105
+}

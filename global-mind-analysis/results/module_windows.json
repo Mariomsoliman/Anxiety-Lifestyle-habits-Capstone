@@ -1,0 +1,61 @@
+{
+  "gad7_answers_outside_documented_window": 0,
+  "gad7_by_language_in_window": {
+    "Arabic": {
+      "answered GAD-7 items": 0,
+      "records started in the GAD-7 window": 3500
+    },
+    "English": {
+      "answered GAD-7 items": 4421,
+      "records started in the GAD-7 window": 4627
+    },
+    "French": {
+      "answered GAD-7 items": 0,
+      "records started in the GAD-7 window": 1637
+    },
+    "German": {
+      "answered GAD-7 items": 0,
+      "records started in the GAD-7 window": 770
+    },
+    "Portuguese": {
+      "answered GAD-7 items": 0,
+      "records started in the GAD-7 window": 1188
+    },
+    "Spanish": {
+      "answered GAD-7 items": 0,
+      "records started in the GAD-7 window": 7664
+    },
+    "Swahili": {
+      "answered GAD-7 items": 0,
+      "records started in the GAD-7 window": 725
+    }
+  },
+  "gad7_items_answered_histogram": [
+    462645,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4421
+  ],
+  "windows": {
+    "GAD-7": {
+      "documented end": "2022-09-29",
+      "documented routing": "English only",
+      "documented start": "2022-09-14",
+      "first day with answers": "2022-09-14",
+      "last day with answers": "2022-09-29",
+      "records answering any item": 4421
+    },
+    "PHQ-9": {
+      "documented end": "2022-09-14",
+      "documented routing": "English only",
+      "documented start": "2022-08-24",
+      "first day with answers": "2022-08-24",
+      "last day with answers": "2022-09-14",
+      "records answering any item": 6003
+    }
+  }
+}

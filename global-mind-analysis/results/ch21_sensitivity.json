@@ -1,0 +1,61 @@
+{
+  "P1": [
+    {
+      "index": "MAE gain over the training median",
+      "primary cohort (816 reserved)": 0.7640891974809401,
+      "with flagged records (848 reserved)": 0.782481363076397
+    },
+    {
+      "index": "low",
+      "primary cohort (816 reserved)": 0.5578290775564952,
+      "with flagged records (848 reserved)": 0.5730784422798408
+    },
+    {
+      "index": "high",
+      "primary cohort (816 reserved)": 0.9725009632826452,
+      "with flagged records (848 reserved)": 0.9949976494151954
+    },
+    {
+      "index": "MAE, model",
+      "primary cohort (816 reserved)": 3.5557637436955303,
+      "with flagged records (848 reserved)": 3.5583205237160556
+    },
+    {
+      "index": "MAE, training median",
+      "primary cohort (816 reserved)": 4.319852941176471,
+      "with flagged records (848 reserved)": 4.340801886792453
+    }
+  ],
+  "P2 Shapley (MAE)": [
+    {
+      "change": -0.0013873465959665099,
+      "factor": "Sleep adequacy",
+      "primary cohort": 0.26995271560128115,
+      "with flagged records": 0.26856536900531464
+    },
+    {
+      "change": -0.008766765326700676,
+      "factor": "Sleep quality",
+      "primary cohort": 0.3581103811181161,
+      "with flagged records": 0.34934361579141543
+    },
+    {
+      "change": 0.013443207418120467,
+      "factor": "Exercise frequency",
+      "primary cohort": 0.08727622697399837,
+      "with flagged records": 0.10071943439211883
+    },
+    {
+      "change": 0.001702507924793345,
+      "factor": "In-person socializing",
+      "primary cohort": 0.07346662980222231,
+      "with flagged records": 0.07516913772701565
+    },
+    {
+      "change": -0.012450200894112085,
+      "factor": "sleep domain (Owen)",
+      "primary cohort": 0.6083189420417963,
+      "with flagged records": 0.5958687411476842
+    }
+  ]
+}

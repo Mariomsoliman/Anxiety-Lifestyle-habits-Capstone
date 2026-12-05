@@ -1,0 +1,38 @@
+[
+  {
+    "RPS summed over symptoms, free": 3.095279578579271,
+    "RPS summed over symptoms, shared": 3.096077321479466,
+    "factor": "Sleep adequacy",
+    "high": 0.0026076761197097176,
+    "low": -0.001107678641077618,
+    "shared minus free": 0.0007977429001958541,
+    "verdict": "no detectable difference"
+  },
+  {
+    "RPS summed over symptoms, free": 3.095279578579271,
+    "RPS summed over symptoms, shared": 3.094854150047444,
+    "factor": "Sleep quality",
+    "high": 0.0019343599100884684,
+    "low": -0.0028669272800431254,
+    "shared minus free": -0.0004254285318262461,
+    "verdict": "no detectable difference"
+  },
+  {
+    "RPS summed over symptoms, free": 3.095279578579271,
+    "RPS summed over symptoms, shared": 3.093671923071446,
+    "factor": "Exercise frequency",
+    "high": -0.0005957236563149126,
+    "low": -0.002625693754499663,
+    "shared minus free": -0.0016076555078245655,
+    "verdict": "shared better"
+  },
+  {
+    "RPS summed over symptoms, free": 3.095279578579271,
+    "RPS summed over symptoms, shared": 3.095036798780032,
+    "factor": "In-person socializing",
+    "high": 0.0009502073617501793,
+    "low": -0.0014303277343065929,
+    "shared minus free": -0.00024277979923855087,
+    "verdict": "no detectable difference"
+  }
+]

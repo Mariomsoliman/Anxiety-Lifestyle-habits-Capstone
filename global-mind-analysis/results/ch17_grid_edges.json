@@ -1,0 +1,298 @@
+[
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 0,
+    "fits": 15,
+    "lambda = 0.0001 (smallest)": "\u2013",
+    "lambda = 100 (largest)": "\u2013",
+    "setting": "full size | independent"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 0,
+    "fits": 15,
+    "lambda = 0.0001 (smallest)": 0,
+    "lambda = 100 (largest)": 0,
+    "setting": "full size | equal"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 0,
+    "fits": 15,
+    "lambda = 0.0001 (smallest)": 0,
+    "lambda = 100 (largest)": 3,
+    "setting": "full size | semantic"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 0,
+    "fits": 15,
+    "lambda = 0.0001 (smallest)": 3,
+    "lambda = 100 (largest)": 0,
+    "setting": "full size | shuffled"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 2,
+    "fits": 15,
+    "lambda = 0.0001 (smallest)": 0,
+    "lambda = 100 (largest)": 0,
+    "setting": "full size | data-driven"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 0,
+    "fits": 15,
+    "lambda = 0.0001 (smallest)": "\u2013",
+    "lambda = 100 (largest)": "\u2013",
+    "setting": "full size | shared Sleep adequacy"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 3,
+    "fits": 15,
+    "lambda = 0.0001 (smallest)": "\u2013",
+    "lambda = 100 (largest)": "\u2013",
+    "setting": "full size | shared Sleep quality"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 0,
+    "fits": 15,
+    "lambda = 0.0001 (smallest)": "\u2013",
+    "lambda = 100 (largest)": "\u2013",
+    "setting": "full size | shared Exercise frequency"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 0,
+    "fits": 15,
+    "lambda = 0.0001 (smallest)": "\u2013",
+    "lambda = 100 (largest)": "\u2013",
+    "setting": "full size | shared In-person socializing"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 15,
+    "fits": 210,
+    "lambda = 0.0001 (smallest)": "\u2013",
+    "lambda = 100 (largest)": "\u2013",
+    "setting": "full size | the 14 subsets"
+  },
+  {
+    "alpha = 0.1 (largest)": 2,
+    "alpha = 1e-06 (smallest)": 0,
+    "fits": 20,
+    "lambda = 0.0001 (smallest)": "\u2013",
+    "lambda = 100 (largest)": "\u2013",
+    "setting": "budget 100 | independent"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 0,
+    "fits": 20,
+    "lambda = 0.0001 (smallest)": 0,
+    "lambda = 100 (largest)": 7,
+    "setting": "budget 100 | equal"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 0,
+    "fits": 20,
+    "lambda = 0.0001 (smallest)": 0,
+    "lambda = 100 (largest)": 11,
+    "setting": "budget 100 | semantic"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 0,
+    "fits": 20,
+    "lambda = 0.0001 (smallest)": 0,
+    "lambda = 100 (largest)": 5,
+    "setting": "budget 100 | shuffled"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 0,
+    "fits": 20,
+    "lambda = 0.0001 (smallest)": 0,
+    "lambda = 100 (largest)": 5,
+    "setting": "budget 100 | data-driven"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 0,
+    "fits": 20,
+    "lambda = 0.0001 (smallest)": "\u2013",
+    "lambda = 100 (largest)": "\u2013",
+    "setting": "budget 200 | independent"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 1,
+    "fits": 20,
+    "lambda = 0.0001 (smallest)": 0,
+    "lambda = 100 (largest)": 7,
+    "setting": "budget 200 | equal"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 0,
+    "fits": 20,
+    "lambda = 0.0001 (smallest)": 0,
+    "lambda = 100 (largest)": 8,
+    "setting": "budget 200 | semantic"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 1,
+    "fits": 20,
+    "lambda = 0.0001 (smallest)": 0,
+    "lambda = 100 (largest)": 3,
+    "setting": "budget 200 | shuffled"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 1,
+    "fits": 20,
+    "lambda = 0.0001 (smallest)": 0,
+    "lambda = 100 (largest)": 4,
+    "setting": "budget 200 | data-driven"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 0,
+    "fits": 20,
+    "lambda = 0.0001 (smallest)": "\u2013",
+    "lambda = 100 (largest)": "\u2013",
+    "setting": "budget 400 | independent"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 0,
+    "fits": 20,
+    "lambda = 0.0001 (smallest)": 0,
+    "lambda = 100 (largest)": 3,
+    "setting": "budget 400 | equal"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 0,
+    "fits": 20,
+    "lambda = 0.0001 (smallest)": 0,
+    "lambda = 100 (largest)": 3,
+    "setting": "budget 400 | semantic"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 0,
+    "fits": 20,
+    "lambda = 0.0001 (smallest)": 0,
+    "lambda = 100 (largest)": 3,
+    "setting": "budget 400 | shuffled"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 0,
+    "fits": 20,
+    "lambda = 0.0001 (smallest)": 0,
+    "lambda = 100 (largest)": 4,
+    "setting": "budget 400 | data-driven"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 0,
+    "fits": 20,
+    "lambda = 0.0001 (smallest)": "\u2013",
+    "lambda = 100 (largest)": "\u2013",
+    "setting": "budget 800 | independent"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 1,
+    "fits": 20,
+    "lambda = 0.0001 (smallest)": 0,
+    "lambda = 100 (largest)": 1,
+    "setting": "budget 800 | equal"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 2,
+    "fits": 20,
+    "lambda = 0.0001 (smallest)": 0,
+    "lambda = 100 (largest)": 7,
+    "setting": "budget 800 | semantic"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 0,
+    "fits": 20,
+    "lambda = 0.0001 (smallest)": 0,
+    "lambda = 100 (largest)": 3,
+    "setting": "budget 800 | shuffled"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 2,
+    "fits": 20,
+    "lambda = 0.0001 (smallest)": 0,
+    "lambda = 100 (largest)": 3,
+    "setting": "budget 800 | data-driven"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 0,
+    "fits": 20,
+    "lambda = 0.0001 (smallest)": "\u2013",
+    "lambda = 100 (largest)": "\u2013",
+    "setting": "budget 1600 | independent"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 0,
+    "fits": 20,
+    "lambda = 0.0001 (smallest)": 0,
+    "lambda = 100 (largest)": 0,
+    "setting": "budget 1600 | equal"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 2,
+    "fits": 20,
+    "lambda = 0.0001 (smallest)": 0,
+    "lambda = 100 (largest)": 5,
+    "setting": "budget 1600 | semantic"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 0,
+    "fits": 20,
+    "lambda = 0.0001 (smallest)": 0,
+    "lambda = 100 (largest)": 2,
+    "setting": "budget 1600 | shuffled"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 2,
+    "fits": 20,
+    "lambda = 0.0001 (smallest)": 0,
+    "lambda = 100 (largest)": 3,
+    "setting": "budget 1600 | data-driven"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 124,
+    "fits": 4000,
+    "lambda = 0.0001 (smallest)": 0,
+    "lambda = 100 (largest)": 982,
+    "setting": "shuffles | 200"
+  },
+  {
+    "alpha = 0.1 (largest)": 0,
+    "alpha = 1e-06 (smallest)": 58,
+    "fits": 1000,
+    "lambda = 0.0001 (smallest)": 58,
+    "lambda = 100 (largest)": 36,
+    "setting": "shuffles | full"
+  }
+]

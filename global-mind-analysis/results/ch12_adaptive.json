@@ -1,0 +1,74 @@
+{
+  "routing": {
+    "first question chosen (folds)": {
+      "Sleep quality": 15
+    },
+    "shrinkage m chosen (folds)": {
+      "100": 2,
+      "1000": 5,
+      "300": 6,
+      "inf": 2
+    }
+  },
+  "table": [
+    {
+      "MAE": 3.755243499269053,
+      "MAE high": 3.862765745377031,
+      "MAE low": 3.6373703330252853,
+      "questions asked": "first question only"
+    },
+    {
+      "MAE": 3.6884859452558105,
+      "MAE high": 3.7984163815371397,
+      "MAE low": 3.584086439622683,
+      "questions asked": "random follow-up"
+    },
+    {
+      "MAE": 3.6733004134029335,
+      "MAE high": 3.779375892830528,
+      "MAE low": 3.56710440025641,
+      "questions asked": "best fixed follow-up"
+    },
+    {
+      "MAE": 3.652912129545795,
+      "MAE high": 3.7579204589143766,
+      "MAE low": 3.5467093109536436,
+      "questions asked": "adaptive follow-up"
+    },
+    {
+      "MAE": 3.6733004134029335,
+      "MAE high": 3.7805779540267848,
+      "MAE low": 3.5693840299936013,
+      "questions asked": "best fixed pair"
+    },
+    {
+      "MAE": 3.5852450664014093,
+      "MAE high": 3.6875563062377608,
+      "MAE low": 3.479280834004158,
+      "questions asked": "all four questions"
+    }
+  ],
+  "verdicts": [
+    {
+      "comparison": "adaptive follow-up  vs  best fixed pair",
+      "estimate": 0.02038828385713827,
+      "high": 0.04058451195081797,
+      "low": 0.0010673741420443648,
+      "verdict": "adaptive better"
+    },
+    {
+      "comparison": "adaptive follow-up  vs  best fixed follow-up",
+      "estimate": 0.02038828385713827,
+      "high": 0.0401187356176345,
+      "low": 0.0013616960543690036,
+      "verdict": "adaptive better"
+    },
+    {
+      "comparison": "adaptive follow-up  vs  random follow-up",
+      "estimate": 0.03557381571001531,
+      "high": 0.05890835111228767,
+      "low": 0.012097718742703326,
+      "verdict": "adaptive better"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "last_section": "4.6",
+  "primary_cohort": 4233,
+  "sensitivity_cohort": 4421,
+  "split_assigned_to": "the sensitivity cohort, before the quality exclusion (section 5)",
+  "steps": [
+    {
+      "records": 467066,
+      "removed": 0,
+      "removed because": "",
+      "step": "records in the export"
+    },
+    {
+      "records": 4421,
+      "removed": 462645,
+      "removed because": "GAD-7 module never shown: all seven items 'N/A'",
+      "step": "answered at least one GAD-7 symptom item"
+    },
+    {
+      "records": 4421,
+      "removed": 0,
+      "removed because": "one or more of the seven items missing",
+      "step": "answered all seven GAD-7 symptom items"
+    },
+    {
+      "records": 4421,
+      "removed": 0,
+      "removed because": "a lifestyle answer missing or not a dictionary option",
+      "step": "all four lifestyle answers valid (sensitivity cohort; the split is assigned here)"
+    },
+    {
+      "records": 4233,
+      "removed": 188,
+      "removed because": "flagged by at least one quality rule (kept in the sensitivity analysis)",
+      "step": "passes the three official quality rules (primary cohort)"
+    }
+  ]
+}

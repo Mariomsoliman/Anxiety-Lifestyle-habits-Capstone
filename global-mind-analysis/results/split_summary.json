@@ -1,0 +1,30 @@
+{
+  "manifest_file": "results/split_manifest.csv (gitignored)",
+  "manifest_sha256": "316905daa4a5e93d91076722bd58b5bd2d421f6790fb35c74b04899f5364a135",
+  "table": [
+    {
+      "conformal_calibration_records": 897,
+      "groups": 3566,
+      "partition": "development",
+      "primary_cohort_records": 3417,
+      "records": 3573,
+      "share of records": 0.8082
+    },
+    {
+      "conformal_calibration_records": 0,
+      "groups": 847,
+      "partition": "reserved",
+      "primary_cohort_records": 816,
+      "records": 848,
+      "share of records": 0.1918
+    },
+    {
+      "conformal_calibration_records": 897,
+      "groups": 4413,
+      "partition": "total",
+      "primary_cohort_records": 4233,
+      "records": 4421,
+      "share of records": 1.0
+    }
+  ]
+}

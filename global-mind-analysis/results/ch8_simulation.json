@@ -1,0 +1,18 @@
+{
+  "95% group-bootstrap intervals that cover the truth (the failed method)": "0.0% of 40",
+  "95% jackknife intervals that cover the truth": "97.5% of 200",
+  "average error, corrected estimate": 0.0006,
+  "average error, plug-in estimate": 0.1221,
+  "average jackknife standard error": 0.017,
+  "average true ceiling": 0.2354,
+  "replications": 200.0,
+  "settings": {
+    "bootstrap_draws": 200,
+    "bootstrap_replications": 40,
+    "grand_mean": 6.0,
+    "noise_sd": 4.5,
+    "profile_mean_sd": 2.5,
+    "replications": 200
+  },
+  "spread of the corrected estimate's error (SD)": 0.0138
+}

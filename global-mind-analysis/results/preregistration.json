@@ -1,0 +1,63 @@
+{
+  "comparisons": [
+    {
+      "chapter": "10",
+      "comparison": "Best lifestyle model vs the training-median baseline (MAE in GAD-7 points)",
+      "holm": true,
+      "id": "P1"
+    },
+    {
+      "chapter": "12",
+      "comparison": "Each factor's standalone and added-last value, and the Owen split of the sleep domain",
+      "holm": false,
+      "id": "P2"
+    },
+    {
+      "chapter": "12",
+      "comparison": "Adaptive second question vs the best fixed pair",
+      "holm": true,
+      "id": "P3"
+    },
+    {
+      "chapter": "13",
+      "comparison": "Smooth quality + pooled interaction vs smooth quality alone",
+      "holm": true,
+      "id": "P4"
+    },
+    {
+      "chapter": "11",
+      "comparison": "Sentence-encoder ridge vs one-hot ridge and vs the random-vector control, on unseen profiles",
+      "holm": true,
+      "id": "P5"
+    },
+    {
+      "chapter": "15",
+      "comparison": "SBERT alignment with residual symptom associations, controlling for TF-IDF",
+      "holm": true,
+      "id": "P6"
+    },
+    {
+      "chapter": "17",
+      "comparison": "Semantic sharing vs equal sharing (mean item RPS), at n = 200 and at full development size",
+      "holm": true,
+      "id": "P7"
+    },
+    {
+      "chapter": "20",
+      "comparison": "Symptom-composition contrasts vs total only, for impact",
+      "holm": true,
+      "id": "P8"
+    },
+    {
+      "chapter": "17.2",
+      "comparison": "For each factor, symptom-specific vs shared coefficients across the seven symptoms (four tests)",
+      "holm": true,
+      "id": "P9"
+    }
+  ],
+  "everything_else": "exploratory",
+  "multiplicity": "Holm across P1 and P3-P9",
+  "registered_before_any_model": true,
+  "scored_once_in": "chapter 21",
+  "sha256": "fb959d2d00d3122cbc7650b517a59e1b422421962e28bb7e0af3cfce811b425c"
+}

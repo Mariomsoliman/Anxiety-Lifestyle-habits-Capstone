@@ -1,0 +1,7 @@
+{
+  "ADMM with alpha = 1e-4 (absolute part of the objective, per record)": 3.5517512205481743,
+  "alpha = 10: final duality gap per record": 9.973260030353945e-07,
+  "alpha = 10: iterations to a certified gap below 1e-6": 550,
+  "difference": 1.7187001288831993e-07,
+  "least absolute deviations, linear program (objective per record)": 3.5517510486781614
+}

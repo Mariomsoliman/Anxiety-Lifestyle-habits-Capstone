@@ -1,0 +1,210 @@
+{
+  "cuts": {
+    "CQR cut": 0.0,
+    "alpha chosen (q10, q50, q90)": [
+      0.1,
+      0.001,
+      0.1
+    ],
+    "calibration records": 853,
+    "plain conformal cut": 5.749999999911443
+  },
+  "flag": {
+    "ECE, Platt (frozen)": 0.020487393937561483,
+    "ECE, raw": 0.02507399678423879,
+    "average precision": 0.5012374371016537,
+    "false negatives": 39,
+    "false positives": 259,
+    "flagged": 416,
+    "net benefit at 0.2 (Platt)": 0.11611519607843136,
+    "net benefit at 0.2, flag everyone": 0.0502450980392157,
+    "precision": 0.37740384615384615,
+    "prevalence": 0.24019607843137256,
+    "sensitivity": 0.8010204081632653,
+    "specificity": 0.582258064516129,
+    "true negatives": 361,
+    "true positives": 157
+  },
+  "intervals": [
+    {
+      "band": "all",
+      "coverage": 0.7941176470588235,
+      "development coverage": 0.8127011998829382,
+      "development mean width": 9.29265437518291,
+      "mean width": 9.261029411764707,
+      "method": "plain conformal",
+      "records": 816
+    },
+    {
+      "band": "0\u20134",
+      "coverage": 0.9102564102564102,
+      "development coverage": 0.9125452352231604,
+      "development mean width": 8.559107358262967,
+      "mean width": 8.584615384615384,
+      "method": "plain conformal",
+      "records": 390
+    },
+    {
+      "band": "5\u20139",
+      "coverage": 0.8608695652173913,
+      "development coverage": 0.9297872340425531,
+      "development mean width": 9.671276595744681,
+      "mean width": 9.57391304347826,
+      "method": "plain conformal",
+      "records": 230
+    },
+    {
+      "band": "10\u201314",
+      "coverage": 0.6036036036036037,
+      "development coverage": 0.628755364806867,
+      "development mean width": 10.221030042918455,
+      "mean width": 10.144144144144144,
+      "method": "plain conformal",
+      "records": 111
+    },
+    {
+      "band": "15\u201321",
+      "coverage": 0.32941176470588235,
+      "development coverage": 0.2747875354107649,
+      "development mean width": 10.504249291784703,
+      "mean width": 10.364705882352942,
+      "method": "plain conformal",
+      "records": 85
+    },
+    {
+      "band": "all",
+      "coverage": 0.8737745098039216,
+      "development coverage": 0.8516242317822651,
+      "development mean width": 11.378987415861868,
+      "mean width": 11.487745098039216,
+      "method": "CQR",
+      "records": 816
+    },
+    {
+      "band": "0\u20134",
+      "coverage": 0.9051282051282051,
+      "development coverage": 0.8962605548854041,
+      "development mean width": 9.987334137515079,
+      "mean width": 10.092307692307692,
+      "method": "CQR",
+      "records": 390
+    },
+    {
+      "band": "5\u20139",
+      "coverage": 0.9652173913043478,
+      "development coverage": 0.9638297872340426,
+      "development mean width": 11.886170212765958,
+      "mean width": 11.97391304347826,
+      "method": "CQR",
+      "records": 230
+    },
+    {
+      "band": "10\u201314",
+      "coverage": 0.8198198198198198,
+      "development coverage": 0.7854077253218884,
+      "development mean width": 13.229613733905579,
+      "mean width": 13.234234234234235,
+      "method": "CQR",
+      "records": 111
+    },
+    {
+      "band": "15\u201321",
+      "coverage": 0.5529411764705883,
+      "development coverage": 0.43059490084985835,
+      "development mean width": 14.121813031161473,
+      "mean width": 14.294117647058824,
+      "method": "CQR",
+      "records": 85
+    },
+    {
+      "band": "all",
+      "coverage": 0.9031862745098039,
+      "development coverage": 0.8943517705589699,
+      "development mean width": 12.159203980099502,
+      "mean width": 12.136029411764707,
+      "method": "mixture (16.4)",
+      "records": 816
+    },
+    {
+      "band": "0\u20134",
+      "coverage": 0.9538461538461539,
+      "development coverage": 0.9493365500603136,
+      "development mean width": 10.870325693606755,
+      "mean width": 10.925641025641026,
+      "method": "mixture (16.4)",
+      "records": 390
+    },
+    {
+      "band": "5\u20139",
+      "coverage": 0.9826086956521739,
+      "development coverage": 0.9861702127659574,
+      "development mean width": 12.711702127659574,
+      "mean width": 12.639130434782608,
+      "method": "mixture (16.4)",
+      "records": 230
+    },
+    {
+      "band": "10\u201314",
+      "coverage": 0.8288288288288288,
+      "development coverage": 0.8454935622317596,
+      "development mean width": 13.744635193133048,
+      "mean width": 13.54954954954955,
+      "method": "mixture (16.4)",
+      "records": 111
+    },
+    {
+      "band": "15\u201321",
+      "coverage": 0.5529411764705883,
+      "development coverage": 0.45609065155807366,
+      "development mean width": 14.648725212464589,
+      "mean width": 14.48235294117647,
+      "method": "mixture (16.4)",
+      "records": 85
+    },
+    {
+      "band": "all",
+      "coverage": 0.8716216216216216,
+      "development coverage": 0.8663697104677061,
+      "development mean width": 8.115812917594655,
+      "mean width": 9.641891891891891,
+      "method": "profile (20+ training records)",
+      "records": 148
+    },
+    {
+      "band": "0\u20134",
+      "coverage": 0.9565217391304348,
+      "development coverage": 0.9763513513513513,
+      "development mean width": 7.35472972972973,
+      "mean width": 8.717391304347826,
+      "method": "profile (20+ training records)",
+      "records": 92
+    },
+    {
+      "band": "5\u20139",
+      "coverage": 0.8387096774193549,
+      "development coverage": 0.7528089887640449,
+      "development mean width": 8.640449438202246,
+      "mean width": 9.774193548387096,
+      "method": "profile (20+ training records)",
+      "records": 31
+    },
+    {
+      "band": "10\u201314",
+      "coverage": 0.5384615384615384,
+      "development coverage": 0.47058823529411764,
+      "development mean width": 9.911764705882353,
+      "mean width": 11.538461538461538,
+      "method": "profile (20+ training records)",
+      "records": 13
+    },
+    {
+      "band": "15\u201321",
+      "coverage": 0.6666666666666666,
+      "development coverage": 0.5666666666666667,
+      "development mean width": 12.033333333333333,
+      "mean width": 14.333333333333334,
+      "method": "profile (20+ training records)",
+      "records": 12
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+field,raw text,canonical text,rule,GAD-7 respondents,whole export
+exercise_freq,Everyday,Every day,alias → dictionary option,813,61774
+exercise_freq,Several days a week,Few days a week,alias → dictionary option,1282,116141
+exercise_freq,Once a week,Once a week,"dictionary option, exact text",452,40874
+exercise_freq,Less than once a week,Less than once a week,"dictionary option, exact text",666,62456
+exercise_freq,Rarely/Never,Rarely/Never,"dictionary option, exact text",1208,185821
+sleep_freq,All of the time,All of the time,"dictionary option, exact text",560,57908
+sleep_freq,Most of the time,Most of the time,"dictionary option, exact text",1915,192196
+sleep_freq,Some of the time,Some of the time,"dictionary option, exact text",1417,161946
+sleep_freq,Hardly ever,Hardly ever,"dictionary option, exact text",529,54681
+sleep_freq,Rarely,(missing),not a dictionary option → missing,0,335
+sleep_quality,1,1,"dictionary option, exact text",356,44460
+sleep_quality,2,2,"dictionary option, exact text",309,33624
+sleep_quality,3,3,"dictionary option, exact text",454,48794
+sleep_quality,4,4,"dictionary option, exact text",456,47875
+sleep_quality,5,5,"dictionary option, exact text",731,78086
+sleep_quality,6,6,"dictionary option, exact text",583,52704
+sleep_quality,7,7,"dictionary option, exact text",568,59980
+sleep_quality,8,8,"dictionary option, exact text",479,46411
+sleep_quality,9,9,"dictionary option, exact text",485,55132
+social_freq,Several days a week,Several days a week,"dictionary option, exact text",1428,162339
+social_freq,Once a week,Once a week,"dictionary option, exact text",879,85957
+social_freq,1-3 times a month,1-3 times a month,"dictionary option, exact text",1059,107963
+social_freq,Rarely/Never,Rarely/Never,"dictionary option, exact text",1055,110807

@@ -1,0 +1,8 @@
+{
+  "closed form vs augmented least squares, max |difference|": 3.552713678800501e-14,
+  "gradient at the solution, max |entry|": 1.0885514711844735e-11,
+  "gradient vs finite differences, max relative error": 2.576509689887988e-10,
+  "smallest eigenvalue of X'X + P (model 4 with lambda_u = 20)": 4.626656074154993,
+  "smooth with lambda_s = 0 vs free, max |prediction difference|": 0.0,
+  "smooth with lambda_s = 1e8 vs linear, max |prediction difference|": 6.0537878807664924e-05
+}

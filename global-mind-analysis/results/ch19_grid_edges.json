@@ -1,0 +1,53 @@
+{
+  "lambda chosen": [
+    3e-05,
+    0.0001,
+    3e-05,
+    0.0001,
+    3e-05
+  ],
+  "table": [
+    {
+      "fits": 15.0,
+      "fits at the smallest value": 4.0,
+      "kind of fit": "19.1 median ridge, age only",
+      "largest improvement beyond it (inner-fold loss)": 3.90884657974766e-10
+    },
+    {
+      "fits": 15.0,
+      "fits at the smallest value": 3.0,
+      "kind of fit": "19.1 median ridge, lifestyle only",
+      "largest improvement beyond it (inner-fold loss)": 6.262755502195461e-06
+    },
+    {
+      "fits": 15.0,
+      "fits at the smallest value": 4.0,
+      "kind of fit": "19.1 median ridge, age + lifestyle",
+      "largest improvement beyond it (inner-fold loss)": 0.000412259417594818
+    },
+    {
+      "fits": 15.0,
+      "fits at the smallest value": 2.0,
+      "kind of fit": "19.1 median ridge, demographics only",
+      "largest improvement beyond it (inner-fold loss)": 0.00033807405796837386
+    },
+    {
+      "fits": 15.0,
+      "fits at the smallest value": 4.0,
+      "kind of fit": "19.1 median ridge, demographics + lifestyle",
+      "largest improvement beyond it (inner-fold loss)": 0.0010680696232325815
+    },
+    {
+      "fits": 10.0,
+      "fits at the smallest value": 1.0,
+      "kind of fit": "19.3 median ridge, leave one country out",
+      "largest improvement beyond it (inner-fold loss)": 0.0
+    },
+    {
+      "fits": 5.0,
+      "fits at the smallest value": 0.0,
+      "kind of fit": "19.2 logistic ridge",
+      "largest improvement beyond it (inner-fold loss)": 0.0
+    }
+  ]
+}

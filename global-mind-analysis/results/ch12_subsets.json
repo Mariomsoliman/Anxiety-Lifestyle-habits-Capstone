@@ -1,0 +1,138 @@
+{
+  "negative_marginals": {
+    "median ridge": {
+      "negative": 0,
+      "of": 32,
+      "smallest": 0.02357492793067084
+    },
+    "ridge": {
+      "negative": 0,
+      "of": 32,
+      "smallest": 0.4016282918755092
+    }
+  },
+  "shapley_checks": {
+    "median ridge": {
+      "max |sum of shares - v(F)|": 1.7763568394002505e-15,
+      "max |weights - orderings|": 3.1086244689504383e-15
+    },
+    "ridge": {
+      "max |sum of shares - v(F)|": 2.842170943040401e-14,
+      "max |weights - orderings|": 5.684341886080802e-14
+    }
+  },
+  "table": [
+    {
+      "MAE (median ridge)": 4.376353526485221,
+      "questions": 0,
+      "subset": "\u2205",
+      "v: MAE reduction": 0.0,
+      "v: share of variance (ridge)": 0.0
+    },
+    {
+      "MAE (median ridge)": 3.937469633426137,
+      "questions": 1,
+      "subset": "A",
+      "v: MAE reduction": 0.438883893059084,
+      "v: share of variance (ridge)": 0.1632698574769182
+    },
+    {
+      "MAE (median ridge)": 3.755243499269053,
+      "questions": 1,
+      "subset": "Q",
+      "v: MAE reduction": 0.6211100272161681,
+      "v: share of variance (ridge)": 0.2224063205066592
+    },
+    {
+      "MAE (median ridge)": 4.21334522294155,
+      "questions": 1,
+      "subset": "E",
+      "v: MAE reduction": 0.16300830354367127,
+      "v: share of variance (ridge)": 0.055789903313982814
+    },
+    {
+      "MAE (median ridge)": 4.128865671191908,
+      "questions": 1,
+      "subset": "S",
+      "v: MAE reduction": 0.24748785529331324,
+      "v: share of variance (ridge)": 0.08979913961236254
+    },
+    {
+      "MAE (median ridge)": 3.6862747554968385,
+      "questions": 2,
+      "subset": "AQ",
+      "v: MAE reduction": 0.6900787709883823,
+      "v: share of variance (ridge)": 0.24297900569946382
+    },
+    {
+      "MAE (median ridge)": 3.8632329586719467,
+      "questions": 2,
+      "subset": "AE",
+      "v: MAE reduction": 0.5131205678132738,
+      "v: share of variance (ridge)": 0.19308811769503206
+    },
+    {
+      "MAE (median ridge)": 3.820115269013463,
+      "questions": 2,
+      "subset": "AS",
+      "v: MAE reduction": 0.5562382574717583,
+      "v: share of variance (ridge)": 0.21208318075358584
+    },
+    {
+      "MAE (median ridge)": 3.713491635794681,
+      "questions": 2,
+      "subset": "QE",
+      "v: MAE reduction": 0.6628618906905404,
+      "v: share of variance (ridge)": 0.24690843081004973
+    },
+    {
+      "MAE (median ridge)": 3.6656914444759123,
+      "questions": 2,
+      "subset": "QS",
+      "v: MAE reduction": 0.7106620820093086,
+      "v: share of variance (ridge)": 0.2574608125535674
+    },
+    {
+      "MAE (median ridge)": 4.0683531657868395,
+      "questions": 2,
+      "subset": "ES",
+      "v: MAE reduction": 0.3080003606983821,
+      "v: share of variance (ridge)": 0.11860564790027048
+    },
+    {
+      "MAE (median ridge)": 3.646252289970692,
+      "questions": 3,
+      "subset": "AQE",
+      "v: MAE reduction": 0.7301012365145294,
+      "v: share of variance (ridge)": 0.26464979300936947
+    },
+    {
+      "MAE (median ridge)": 3.632698129253076,
+      "questions": 3,
+      "subset": "AQS",
+      "v: MAE reduction": 0.7436553972321452,
+      "v: share of variance (ridge)": 0.2750945759295096
+    },
+    {
+      "MAE (median ridge)": 3.775805668252724,
+      "questions": 3,
+      "subset": "AES",
+      "v: MAE reduction": 0.6005478582324975,
+      "v: share of variance (ridge)": 0.22893977547582728
+    },
+    {
+      "MAE (median ridge)": 3.6421165165452414,
+      "questions": 3,
+      "subset": "QES",
+      "v: MAE reduction": 0.7342370099399794,
+      "v: share of variance (ridge)": 0.2721746777148186
+    },
+    {
+      "MAE (median ridge)": 3.5852450664014093,
+      "questions": 4,
+      "subset": "AQES",
+      "v: MAE reduction": 0.7911084600838116,
+      "v: share of variance (ridge)": 0.28823692952573515
+    }
+  ]
+}

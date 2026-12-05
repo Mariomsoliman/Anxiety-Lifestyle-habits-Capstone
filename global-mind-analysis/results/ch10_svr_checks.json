@@ -1,0 +1,8 @@
+{
+  "onehot_full: max |my kernel - scikit-learn kernel| (test x train)": 0.0,
+  "onehot_full: max |prediction difference|, default tolerance 1e-3": 0.0,
+  "onehot_full: max |prediction difference|, strict tolerance 1e-10": 0.0,
+  "ordinal: max |my kernel - scikit-learn kernel| (test x train)": 3.3306690738754696e-16,
+  "ordinal: max |prediction difference|, default tolerance 1e-3": 0.0008334423106255429,
+  "ordinal: max |prediction difference|, strict tolerance 1e-10": 4.810374321095878e-11
+}

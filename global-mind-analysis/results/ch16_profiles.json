@@ -1,0 +1,504 @@
+{
+  "bvr": [
+    {
+      "index": "nervous, on edge & can't stop worrying",
+      "ordered, K = 8": 251.68867494109332,
+      "unconstrained, K = 1": 2725.0089942996938,
+      "unconstrained, K = 8": 8.391303022383
+    },
+    {
+      "index": "nervous, on edge & worrying too much",
+      "ordered, K = 8": 163.87691367817402,
+      "unconstrained, K = 1": 2372.876498284369,
+      "unconstrained, K = 8": 2.075170576549521
+    },
+    {
+      "index": "nervous, on edge & trouble relaxing",
+      "ordered, K = 8": 74.07436250627484,
+      "unconstrained, K = 1": 1822.1704306737063,
+      "unconstrained, K = 8": 4.330165999750008
+    },
+    {
+      "index": "nervous, on edge & restless",
+      "ordered, K = 8": 60.99832255869215,
+      "unconstrained, K = 1": 1090.0522593271323,
+      "unconstrained, K = 8": 7.545028446549447
+    },
+    {
+      "index": "nervous, on edge & irritable",
+      "ordered, K = 8": 98.93516218724929,
+      "unconstrained, K = 1": 1237.2219688562275,
+      "unconstrained, K = 8": 6.204968659350053
+    },
+    {
+      "index": "nervous, on edge & afraid",
+      "ordered, K = 8": 54.2391506643911,
+      "unconstrained, K = 1": 1582.2620792837563,
+      "unconstrained, K = 8": 12.52380081513803
+    },
+    {
+      "index": "can't stop worrying & worrying too much",
+      "ordered, K = 8": 466.24264455598353,
+      "unconstrained, K = 1": 3423.1400193179575,
+      "unconstrained, K = 8": 16.75350580648046
+    },
+    {
+      "index": "can't stop worrying & trouble relaxing",
+      "ordered, K = 8": 76.57294732104586,
+      "unconstrained, K = 1": 1976.1933695592347,
+      "unconstrained, K = 8": 5.132768624718031
+    },
+    {
+      "index": "can't stop worrying & restless",
+      "ordered, K = 8": 61.54983045488619,
+      "unconstrained, K = 1": 1211.3575249838218,
+      "unconstrained, K = 8": 4.42231261404755
+    },
+    {
+      "index": "can't stop worrying & irritable",
+      "ordered, K = 8": 86.97592185918512,
+      "unconstrained, K = 1": 1274.7046613836217,
+      "unconstrained, K = 8": 2.9741059654845765
+    },
+    {
+      "index": "can't stop worrying & afraid",
+      "ordered, K = 8": 62.13471218018729,
+      "unconstrained, K = 1": 1678.7411360289655,
+      "unconstrained, K = 8": 1.6513848431961282
+    },
+    {
+      "index": "worrying too much & trouble relaxing",
+      "ordered, K = 8": 91.6263133528341,
+      "unconstrained, K = 1": 1977.554899389975,
+      "unconstrained, K = 8": 2.6303705860405504
+    },
+    {
+      "index": "worrying too much & restless",
+      "ordered, K = 8": 44.75561312099522,
+      "unconstrained, K = 1": 1139.3043809071128,
+      "unconstrained, K = 8": 2.6049664961201175
+    },
+    {
+      "index": "worrying too much & irritable",
+      "ordered, K = 8": 146.59172577024745,
+      "unconstrained, K = 1": 1166.7302086196025,
+      "unconstrained, K = 8": 3.646815838580484
+    },
+    {
+      "index": "worrying too much & afraid",
+      "ordered, K = 8": 56.40674289271037,
+      "unconstrained, K = 1": 1625.222857787434,
+      "unconstrained, K = 8": 2.9237928726744133
+    },
+    {
+      "index": "trouble relaxing & restless",
+      "ordered, K = 8": 102.27294473645887,
+      "unconstrained, K = 1": 1695.3981647922728,
+      "unconstrained, K = 8": 39.630530357784444
+    },
+    {
+      "index": "trouble relaxing & irritable",
+      "ordered, K = 8": 96.47073603816747,
+      "unconstrained, K = 1": 1138.7866511970728,
+      "unconstrained, K = 8": 5.254798809462921
+    },
+    {
+      "index": "trouble relaxing & afraid",
+      "ordered, K = 8": 65.18113838935511,
+      "unconstrained, K = 1": 1291.895563888184,
+      "unconstrained, K = 8": 7.361147656083569
+    },
+    {
+      "index": "restless & irritable",
+      "ordered, K = 8": 44.39464757743015,
+      "unconstrained, K = 1": 1119.0363020338127,
+      "unconstrained, K = 8": 32.27870625865157
+    },
+    {
+      "index": "restless & afraid",
+      "ordered, K = 8": 61.53972627803145,
+      "unconstrained, K = 1": 1015.7378099483615,
+      "unconstrained, K = 8": 6.249664251763874
+    },
+    {
+      "index": "irritable & afraid",
+      "ordered, K = 8": 166.522371158751,
+      "unconstrained, K = 1": 995.3284440818805,
+      "unconstrained, K = 8": 17.222121943540067
+    }
+  ],
+  "class_item_means": [
+    [
+      0.10128549701330744,
+      0.05293505493473044,
+      0.11347683416829304,
+      0.078088874797626,
+      0.02169952074276668,
+      0.15743730686578364,
+      0.05864887428625391
+    ],
+    [
+      0.5283193352074205,
+      0.17203208678517484,
+      0.2964080955872973,
+      0.6632279936161474,
+      0.5487860208044105,
+      0.9120550477374175,
+      0.18562239931176228
+    ],
+    [
+      0.6988327103104452,
+      0.6861696848975612,
+      0.8088284881512159,
+      0.3816145893845957,
+      0.0555089155002526,
+      0.513330478310645,
+      0.34637475655059885
+    ],
+    [
+      1.0907432230552607,
+      1.0557277743267832,
+      1.4669438855488433,
+      0.760310062114874,
+      0.4222008200201223,
+      0.7451195620426103,
+      0.7339466226323742
+    ],
+    [
+      1.1603703250250874,
+      1.0579235748511262,
+      1.1727588937475193,
+      1.1373008330966525,
+      0.7530484298940788,
+      1.0078878794791262,
+      0.8877850879917186
+    ],
+    [
+      1.9133386536596138,
+      1.8736132050555352,
+      1.9358852484720117,
+      1.7158913976146928,
+      1.19242312474781,
+      1.466788795473453,
+      1.3179020014426766
+    ],
+    [
+      2.2591565449156135,
+      2.4496869644626194,
+      2.4221142587176074,
+      1.8869506105471812,
+      1.092820033821391,
+      1.5049537573790748,
+      1.6130419304717092
+    ],
+    [
+      2.844494490091406,
+      2.920258377873755,
+      2.9631521854663982,
+      2.8489335938412563,
+      2.233994093065748,
+      2.3489564866955517,
+      2.4756594253511377
+    ]
+  ],
+  "class_shares": [
+    0.2784389459395378,
+    0.05565494438117568,
+    0.18235476283226743,
+    0.0772393867930279,
+    0.16469600138836138,
+    0.08218431570186158,
+    0.095768209799879,
+    0.06366343316388925
+  ],
+  "same_total": [
+    {
+      "afraid": NaN,
+      "band": "total 5-9",
+      "can't stop worrying": NaN,
+      "class": 1,
+      "irritable": NaN,
+      "nervous, on edge": NaN,
+      "records": "<10",
+      "restless": NaN,
+      "trouble relaxing": NaN,
+      "worrying too much": NaN
+    },
+    {
+      "afraid": 0.42105263157894735,
+      "band": "total 5-9",
+      "can't stop worrying": 0.15789473684210525,
+      "class": 2,
+      "irritable": 1.3157894736842106,
+      "nervous, on edge": 0.868421052631579,
+      "records": 38,
+      "restless": 1.263157894736842,
+      "trouble relaxing": 0.9736842105263158,
+      "worrying too much": 0.34210526315789475
+    },
+    {
+      "afraid": 0.6560509554140127,
+      "band": "total 5-9",
+      "can't stop worrying": 0.9299363057324841,
+      "class": 3,
+      "irritable": 0.9235668789808917,
+      "nervous, on edge": 0.9745222929936306,
+      "records": 157,
+      "restless": 0.006369426751592357,
+      "trouble relaxing": 0.7197452229299363,
+      "worrying too much": 0.9363057324840764
+    },
+    {
+      "afraid": 0.6829268292682927,
+      "band": "total 5-9",
+      "can't stop worrying": 1.146341463414634,
+      "class": 4,
+      "irritable": 0.6951219512195121,
+      "nervous, on edge": 1.25,
+      "records": 164,
+      "restless": 0.42073170731707316,
+      "trouble relaxing": 0.8414634146341463,
+      "worrying too much": 1.579268292682927
+    },
+    {
+      "afraid": 0.8549019607843137,
+      "band": "total 5-9",
+      "can't stop worrying": 1.0568627450980392,
+      "class": 5,
+      "irritable": 0.9803921568627451,
+      "nervous, on edge": 1.1647058823529413,
+      "records": 510,
+      "restless": 0.7549019607843137,
+      "trouble relaxing": 1.103921568627451,
+      "worrying too much": 1.1686274509803922
+    },
+    {
+      "afraid": 0.9024390243902439,
+      "band": "total 5-9",
+      "can't stop worrying": 1.829268292682927,
+      "class": 6,
+      "irritable": 0.9024390243902439,
+      "nervous, on edge": 1.6341463414634145,
+      "records": 41,
+      "restless": 0.43902439024390244,
+      "trouble relaxing": 1.1219512195121952,
+      "worrying too much": 1.829268292682927
+    },
+    {
+      "afraid": 0.4444444444444444,
+      "band": "total 5-9",
+      "can't stop worrying": 2.888888888888889,
+      "class": 7,
+      "irritable": 0.7037037037037037,
+      "nervous, on edge": 1.1851851851851851,
+      "records": 27,
+      "restless": 0.18518518518518517,
+      "trouble relaxing": 1.1481481481481481,
+      "worrying too much": 2.037037037037037
+    },
+    {
+      "afraid": NaN,
+      "band": "total 5-9",
+      "can't stop worrying": NaN,
+      "class": 8,
+      "irritable": NaN,
+      "nervous, on edge": NaN,
+      "records": "<10",
+      "restless": NaN,
+      "trouble relaxing": NaN,
+      "worrying too much": NaN
+    },
+    {
+      "afraid": NaN,
+      "band": "total 10-14",
+      "can't stop worrying": NaN,
+      "class": 1,
+      "irritable": NaN,
+      "nervous, on edge": NaN,
+      "records": "<10",
+      "restless": NaN,
+      "trouble relaxing": NaN,
+      "worrying too much": NaN
+    },
+    {
+      "afraid": NaN,
+      "band": "total 10-14",
+      "can't stop worrying": NaN,
+      "class": 2,
+      "irritable": NaN,
+      "nervous, on edge": NaN,
+      "records": "<10",
+      "restless": NaN,
+      "trouble relaxing": NaN,
+      "worrying too much": NaN
+    },
+    {
+      "afraid": NaN,
+      "band": "total 10-14",
+      "can't stop worrying": NaN,
+      "class": 3,
+      "irritable": NaN,
+      "nervous, on edge": NaN,
+      "records": "<10",
+      "restless": NaN,
+      "trouble relaxing": NaN,
+      "worrying too much": NaN
+    },
+    {
+      "afraid": 1.8181818181818181,
+      "band": "total 10-14",
+      "can't stop worrying": 1.5,
+      "class": 4,
+      "irritable": 2.090909090909091,
+      "nervous, on edge": 1.1818181818181819,
+      "records": 22,
+      "restless": 1.1818181818181819,
+      "trouble relaxing": 0.9545454545454546,
+      "worrying too much": 1.9090909090909092
+    },
+    {
+      "afraid": 1.7083333333333333,
+      "band": "total 10-14",
+      "can't stop worrying": 1.125,
+      "class": 5,
+      "irritable": 1.75,
+      "nervous, on edge": 1.3125,
+      "records": 48,
+      "restless": 1.4791666666666667,
+      "trouble relaxing": 1.6666666666666667,
+      "worrying too much": 1.4166666666666667
+    },
+    {
+      "afraid": 1.3640776699029127,
+      "band": "total 10-14",
+      "can't stop worrying": 1.8737864077669903,
+      "class": 6,
+      "irritable": 1.5097087378640777,
+      "nervous, on edge": 1.9320388349514563,
+      "records": 206,
+      "restless": 1.266990291262136,
+      "trouble relaxing": 1.8349514563106797,
+      "worrying too much": 1.9514563106796117
+    },
+    {
+      "afraid": 1.4814814814814814,
+      "band": "total 10-14",
+      "can't stop worrying": 2.312169312169312,
+      "class": 7,
+      "irritable": 1.3968253968253967,
+      "nervous, on edge": 2.232804232804233,
+      "records": 189,
+      "restless": 0.9206349206349206,
+      "trouble relaxing": 1.8042328042328042,
+      "worrying too much": 2.291005291005291
+    },
+    {
+      "afraid": NaN,
+      "band": "total 10-14",
+      "can't stop worrying": NaN,
+      "class": 8,
+      "irritable": NaN,
+      "nervous, on edge": NaN,
+      "records": "<10",
+      "restless": NaN,
+      "trouble relaxing": NaN,
+      "worrying too much": NaN
+    },
+    {
+      "afraid": NaN,
+      "band": "total 15-21",
+      "can't stop worrying": NaN,
+      "class": 1,
+      "irritable": NaN,
+      "nervous, on edge": NaN,
+      "records": "<10",
+      "restless": NaN,
+      "trouble relaxing": NaN,
+      "worrying too much": NaN
+    },
+    {
+      "afraid": NaN,
+      "band": "total 15-21",
+      "can't stop worrying": NaN,
+      "class": 2,
+      "irritable": NaN,
+      "nervous, on edge": NaN,
+      "records": "<10",
+      "restless": NaN,
+      "trouble relaxing": NaN,
+      "worrying too much": NaN
+    },
+    {
+      "afraid": NaN,
+      "band": "total 15-21",
+      "can't stop worrying": NaN,
+      "class": 3,
+      "irritable": NaN,
+      "nervous, on edge": NaN,
+      "records": "<10",
+      "restless": NaN,
+      "trouble relaxing": NaN,
+      "worrying too much": NaN
+    },
+    {
+      "afraid": NaN,
+      "band": "total 15-21",
+      "can't stop worrying": NaN,
+      "class": 4,
+      "irritable": NaN,
+      "nervous, on edge": NaN,
+      "records": "<10",
+      "restless": NaN,
+      "trouble relaxing": NaN,
+      "worrying too much": NaN
+    },
+    {
+      "afraid": NaN,
+      "band": "total 15-21",
+      "can't stop worrying": NaN,
+      "class": 5,
+      "irritable": NaN,
+      "nervous, on edge": NaN,
+      "records": "<10",
+      "restless": NaN,
+      "trouble relaxing": NaN,
+      "worrying too much": NaN
+    },
+    {
+      "afraid": 1.8181818181818181,
+      "band": "total 15-21",
+      "can't stop worrying": 2.1363636363636362,
+      "class": 6,
+      "irritable": 2.1363636363636362,
+      "nervous, on edge": 2.409090909090909,
+      "records": 22,
+      "restless": 2.272727272727273,
+      "trouble relaxing": 2.227272727272727,
+      "worrying too much": 2.3636363636363638
+    },
+    {
+      "afraid": 1.9821428571428572,
+      "band": "total 15-21",
+      "can't stop worrying": 2.767857142857143,
+      "class": 7,
+      "irritable": 1.9196428571428572,
+      "nervous, on edge": 2.625,
+      "records": 112,
+      "restless": 1.375,
+      "trouble relaxing": 2.2142857142857144,
+      "worrying too much": 2.7142857142857144
+    },
+    {
+      "afraid": 2.5662100456621006,
+      "band": "total 15-21",
+      "can't stop worrying": 2.9315068493150687,
+      "class": 8,
+      "irritable": 2.3424657534246576,
+      "nervous, on edge": 2.8812785388127855,
+      "records": 219,
+      "restless": 2.310502283105023,
+      "trouble relaxing": 2.863013698630137,
+      "worrying too much": 2.9771689497716896
+    }
+  ]
+}

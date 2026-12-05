@@ -1,0 +1,161 @@
+{
+  "chosen": [
+    {
+      "alpha": 0.0,
+      "lambda": 0.1,
+      "model": "A"
+    },
+    {
+      "alpha": 0.1,
+      "lambda": 0.1,
+      "model": "B"
+    },
+    {
+      "alpha": 0.0,
+      "lambda": 0.1,
+      "model": "A"
+    },
+    {
+      "alpha": 0.03,
+      "lambda": 0.1,
+      "model": "B"
+    },
+    {
+      "alpha": 0.0,
+      "lambda": 0.03,
+      "model": "A"
+    },
+    {
+      "alpha": 0.1,
+      "lambda": 0.03,
+      "model": "B"
+    },
+    {
+      "alpha": 0.0,
+      "lambda": 0.1,
+      "model": "A"
+    },
+    {
+      "alpha": 0.01,
+      "lambda": 0.1,
+      "model": "B"
+    },
+    {
+      "alpha": 0.0,
+      "lambda": 0.03,
+      "model": "A"
+    },
+    {
+      "alpha": 0.03,
+      "lambda": 0.03,
+      "model": "B"
+    },
+    {
+      "alpha": 0.0,
+      "lambda": 0.1,
+      "model": "A"
+    },
+    {
+      "alpha": 0.1,
+      "lambda": 0.1,
+      "model": "B"
+    },
+    {
+      "alpha": 0.0,
+      "lambda": 0.1,
+      "model": "A"
+    },
+    {
+      "alpha": 0.03,
+      "lambda": 0.1,
+      "model": "B"
+    },
+    {
+      "alpha": 0.0,
+      "lambda": 0.1,
+      "model": "A"
+    },
+    {
+      "alpha": 0.03,
+      "lambda": 0.1,
+      "model": "B"
+    },
+    {
+      "alpha": 0.0,
+      "lambda": 0.03,
+      "model": "A"
+    },
+    {
+      "alpha": 0.03,
+      "lambda": 0.03,
+      "model": "B"
+    },
+    {
+      "alpha": 0.0,
+      "lambda": 0.1,
+      "model": "A"
+    },
+    {
+      "alpha": 0.03,
+      "lambda": 0.1,
+      "model": "B"
+    },
+    {
+      "alpha": 0.0,
+      "lambda": 0.03,
+      "model": "A"
+    },
+    {
+      "alpha": 0.03,
+      "lambda": 0.1,
+      "model": "B"
+    },
+    {
+      "alpha": 0.0,
+      "lambda": 0.03,
+      "model": "A"
+    },
+    {
+      "alpha": 0.1,
+      "lambda": 0.03,
+      "model": "B"
+    },
+    {
+      "alpha": 0.0,
+      "lambda": 0.1,
+      "model": "A"
+    },
+    {
+      "alpha": 0.01,
+      "lambda": 0.1,
+      "model": "B"
+    },
+    {
+      "alpha": 0.0,
+      "lambda": 0.1,
+      "model": "A"
+    },
+    {
+      "alpha": 0.03,
+      "lambda": 0.1,
+      "model": "B"
+    },
+    {
+      "alpha": 0.0,
+      "lambda": 0.1,
+      "model": "A"
+    },
+    {
+      "alpha": 0.01,
+      "lambda": 0.1,
+      "model": "B"
+    }
+  ],
+  "table": [
+    {
+      "fits at this end": 4,
+      "grid end chosen": "model C: alpha_L at smallest",
+      "largest improvement beyond it": 6.832733262357449e-05
+    }
+  ]
+}

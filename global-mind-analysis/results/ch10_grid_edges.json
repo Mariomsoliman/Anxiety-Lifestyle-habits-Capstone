@@ -1,0 +1,74 @@
+{
+  "SVR, one-hot": {
+    "C": {
+      "chosen at highest": 0,
+      "chosen at lowest": 0,
+      "highest": 100,
+      "lowest": 0.3
+    },
+    "epsilon": {
+      "chosen at highest": 0,
+      "chosen at lowest": 9,
+      "highest": 1.5,
+      "lowest": 0.0
+    },
+    "gamma": {
+      "chosen at highest": 0,
+      "chosen at lowest": 6,
+      "highest": 3,
+      "lowest": 0.01
+    }
+  },
+  "SVR, ordinal": {
+    "C": {
+      "chosen at highest": 6,
+      "chosen at lowest": 0,
+      "highest": 100,
+      "lowest": 0.3
+    },
+    "epsilon": {
+      "chosen at highest": 0,
+      "chosen at lowest": 9,
+      "highest": 1.5,
+      "lowest": 0.0
+    },
+    "gamma": {
+      "chosen at highest": 1,
+      "chosen at lowest": 0,
+      "highest": 3,
+      "lowest": 0.01
+    }
+  },
+  "forest, ordinal": {
+    "min_samples_leaf": {
+      "chosen at highest": 0,
+      "chosen at lowest": 0,
+      "highest": 160,
+      "lowest": 5
+    }
+  },
+  "median ridge, one-hot": {
+    "alpha": {
+      "chosen at highest": 0,
+      "chosen at lowest": 3,
+      "highest": 1000,
+      "lowest": 0.001
+    }
+  },
+  "ridge, one-hot": {
+    "alpha": {
+      "chosen at highest": 0,
+      "chosen at lowest": 0,
+      "highest": 3000,
+      "lowest": 0.01
+    }
+  },
+  "ridge, ordinal": {
+    "alpha": {
+      "chosen at highest": 0,
+      "chosen at lowest": 0,
+      "highest": 3000,
+      "lowest": 0.01
+    }
+  }
+}

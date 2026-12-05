@@ -1,0 +1,17 @@
+{
+  "denominator": 0.4550197825616308,
+  "elevated on 'Not being able to stop or control worrying'": 873,
+  "elevated on 'Worrying too much about different things'": 953,
+  "elevated on both": 695,
+  "excess = p_jk - p_j p_k": 0.13213948847920703,
+  "numerator r_jk - r_jR r_kR": 0.19009446602818203,
+  "p_j": 0.25548726953467954,
+  "p_j x p_k (if independent)": 0.07125530227291471,
+  "p_jk": 0.20339479075212175,
+  "p_k": 0.27889961954931225,
+  "partial r_jk.R": 0.4177718712755844,
+  "r_jR": 0.7446793209679553,
+  "r_jk (Spearman)": 0.7348861358577455,
+  "r_kR": 0.7315788883749691,
+  "records": 3417
+}

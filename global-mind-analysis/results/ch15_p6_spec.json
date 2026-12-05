@@ -1,0 +1,5 @@
+{
+  "chapter_21": "residual associations recomputed on the reserved primary-cohort records; tested once; Holm across P1, P3-P9",
+  "statistic": "partial Spearman of SBERT similarity and residual association (partial given rest-score), given TF-IDF similarity, over the 21 GAD-7 pairs",
+  "test": "one-sided exact permutation over all 5,040 relabellings of the behavioural side"
+}

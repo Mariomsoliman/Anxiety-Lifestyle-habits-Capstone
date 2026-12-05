@@ -1,0 +1,58 @@
+{
+  "means_cells_with_10_or_more": {
+    "1": {
+      "All of the time": NaN,
+      "Hardly ever": 12.726,
+      "Most of the time": 10.92,
+      "Some of the time": 11.403
+    },
+    "2": {
+      "All of the time": NaN,
+      "Hardly ever": 11.0,
+      "Most of the time": 8.559,
+      "Some of the time": 9.856
+    },
+    "3": {
+      "All of the time": 6.375,
+      "Hardly ever": 8.757,
+      "Most of the time": 6.675,
+      "Some of the time": 8.187
+    },
+    "4": {
+      "All of the time": NaN,
+      "Hardly ever": 7.122,
+      "Most of the time": 5.899,
+      "Some of the time": 8.228
+    },
+    "5": {
+      "All of the time": 5.759,
+      "Hardly ever": 6.636,
+      "Most of the time": 5.704,
+      "Some of the time": 6.275
+    },
+    "6": {
+      "All of the time": 4.465,
+      "Hardly ever": 8.5,
+      "Most of the time": 3.843,
+      "Some of the time": 5.579
+    },
+    "7": {
+      "All of the time": 2.974,
+      "Hardly ever": NaN,
+      "Most of the time": 3.472,
+      "Some of the time": 5.361
+    },
+    "8": {
+      "All of the time": 2.303,
+      "Hardly ever": NaN,
+      "Most of the time": 3.262,
+      "Some of the time": 6.073
+    },
+    "9": {
+      "All of the time": 2.474,
+      "Hardly ever": 6.4,
+      "Most of the time": 3.893,
+      "Some of the time": 7.119
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "GAD-7 respondents": 4421,
+  "distinct lifestyle profiles observed": 570,
+  "exact duplicate records (identical in every column)": 0,
+  "possible lifestyle profiles (9 \u00d7 4 \u00d7 5 \u00d7 4)": 720,
+  "records carrying such an identifier": 14,
+  "records that share their profile with at least one other record": 4329,
+  "records with a repeat identifier": 1674,
+  "records with no repeat identifier ('N/A')": 2747,
+  "repeat identifiers carried by 2 or more records": 6,
+  "repeat_identifier_consistency": [
+    {
+      "consistent": 3995,
+      "identifiers with 2+ records (whole export)": 4219,
+      "share consistent": 0.9469,
+      "what must match across one identifier's records": "biological sex"
+    },
+    {
+      "consistent": 4093,
+      "identifiers with 2+ records (whole export)": 4219,
+      "share consistent": 0.9701,
+      "what must match across one identifier's records": "country"
+    },
+    {
+      "consistent": 3883,
+      "identifiers with 2+ records (whole export)": 4219,
+      "share consistent": 0.9204,
+      "what must match across one identifier's records": "biological sex and country"
+    },
+    {
+      "consistent": 3588,
+      "identifiers with 2+ records (whole export)": 4219,
+      "share consistent": 0.8504,
+      "what must match across one identifier's records": "biological sex, country and age band"
+    }
+  ]
+}

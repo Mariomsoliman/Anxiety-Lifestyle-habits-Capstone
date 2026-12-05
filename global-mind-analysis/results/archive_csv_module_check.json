@@ -1,0 +1,95 @@
+{
+  "GAD-7 answered counts identical in both parsers": true,
+  "columns whose answers match the next column better than their own": 0,
+  "fields in every record": 204,
+  "header names with no field in any record": "Repeat identifier 2",
+  "low_match_columns": [
+    {
+      "answered": 30015,
+      "column": "city",
+      "position": 73,
+      "share matching next column's options": 0.0447,
+      "share matching own options": 0.5457
+    },
+    {
+      "answered": 223917,
+      "column": "employment_sector",
+      "position": 77,
+      "share matching next column's options": NaN,
+      "share matching own options": 0.3234
+    },
+    {
+      "answered": 61857,
+      "column": "income_household",
+      "position": 79,
+      "share matching next column's options": NaN,
+      "share matching own options": 0.1692
+    },
+    {
+      "answered": 467066,
+      "column": "exercise_freq",
+      "position": 102,
+      "share matching next column's options": 0.0,
+      "share matching own options": 0.6191
+    },
+    {
+      "answered": 452770,
+      "column": "children_num",
+      "position": 129,
+      "share matching next column's options": 0.5727,
+      "share matching own options": 0.6309
+    },
+    {
+      "answered": 452770,
+      "column": "siblings_num",
+      "position": 131,
+      "share matching next column's options": NaN,
+      "share matching own options": 0.9371
+    },
+    {
+      "answered": 307124,
+      "column": "friends_help_out",
+      "position": 136,
+      "share matching next column's options": 0.7993,
+      "share matching own options": 0.7993
+    },
+    {
+      "answered": 284380,
+      "column": "friends_confide_in",
+      "position": 137,
+      "share matching next column's options": 0.0,
+      "share matching own options": 0.7832
+    },
+    {
+      "answered": 307124,
+      "column": "family_relationships",
+      "position": 142,
+      "share matching next column's options": 0.0,
+      "share matching own options": 0.894
+    },
+    {
+      "answered": 398,
+      "column": "mood_current",
+      "position": 195,
+      "share matching next column's options": 0.9899,
+      "share matching own options": 0.9899
+    },
+    {
+      "answered": 398,
+      "column": "alertness_current",
+      "position": 196,
+      "share matching next column's options": NaN,
+      "share matching own options": 0.9874
+    }
+  ],
+  "names in the header": 205,
+  "records (csv module)": 467066,
+  "records (pandas)": 467066,
+  "repeat identifiers that are neither N/A nor 64-char hex": 0,
+  "repeat_identifier_format": {
+    "64-char hex": 169022,
+    "N/A": 298044
+  },
+  "seconds": 23.1,
+  "single-choice columns checked for alignment": 102
+}

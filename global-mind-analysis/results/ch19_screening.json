@@ -1,0 +1,439 @@
+{
+  "confusion": [
+    [
+      659,
+      160
+    ],
+    [
+      1052,
+      1546
+    ]
+  ],
+  "flag": [
+    {
+      "estimate": 0.8046398046398047,
+      "high": 0.8300733496332519,
+      "index": "sensitivity",
+      "low": 0.7777777777777778
+    },
+    {
+      "estimate": 0.5950731331793687,
+      "high": 0.6137586471944658,
+      "index": "specificity",
+      "low": 0.5760900779772345
+    },
+    {
+      "estimate": 0.38515488018702515,
+      "high": 0.408187134502924,
+      "index": "precision",
+      "low": 0.36235716540377055
+    }
+  ],
+  "net benefit": [
+    {
+      "Platt": 0.20045284413844092,
+      "flag everyone": 0.19966729818400258,
+      "flag no one": 0.0,
+      "isotonic": 0.19835805492660538,
+      "logistic": 0.2006376784806617,
+      "threshold probability": 0.05
+    },
+    {
+      "Platt": 0.19223656436216913,
+      "flag everyone": 0.19115312050510896,
+      "flag no one": 0.0,
+      "isotonic": 0.19160766878996754,
+      "logistic": 0.19210580389666188,
+      "threshold probability": 0.06
+    },
+    {
+      "Platt": 0.18507085068018542,
+      "flag everyone": 0.18245584223097036,
+      "flag no one": 0.0,
+      "isotonic": 0.18673866593660413,
+      "logistic": 0.18563727850312006,
+      "threshold probability": 0.07
+    },
+    {
+      "Platt": 0.17906630530213385,
+      "flag everyone": 0.17356949269000266,
+      "flag no one": 0.0,
+      "isotonic": 0.18245091677164052,
+      "logistic": 0.17989337201460728,
+      "threshold probability": 0.08
+    },
+    {
+      "Platt": 0.17563443287762864,
+      "flag everyone": 0.1644878387635192,
+      "flag no one": 0.0,
+      "isotonic": 0.1768146983247949,
+      "logistic": 0.1763451649316443,
+      "threshold probability": 0.09
+    },
+    {
+      "Platt": 0.17230839267713716,
+      "flag everyone": 0.15520437030533604,
+      "flag no one": 0.0,
+      "isotonic": 0.17126784378759796,
+      "logistic": 0.17182063538516568,
+      "threshold probability": 0.1
+    },
+    {
+      "Platt": 0.16656966325017344,
+      "flag everyone": 0.14571228457842972,
+      "flag no one": 0.0,
+      "isotonic": 0.16563908810211994,
+      "logistic": 0.16589885996323733,
+      "threshold probability": 0.11
+    },
+    {
+      "Platt": 0.15802006012717162,
+      "flag everyone": 0.13600446963045731,
+      "flag no one": 0.0,
+      "isotonic": 0.15988240615106286,
+      "logistic": 0.1565700907228563,
+      "threshold probability": 0.12
+    },
+    {
+      "Platt": 0.14925036749989068,
+      "flag everyone": 0.12607348652276143,
+      "flag no one": 0.0,
+      "isotonic": 0.1516756985861766,
+      "logistic": 0.1488366147625631,
+      "threshold probability": 0.13
+    },
+    {
+      "Platt": 0.14242739789424966,
+      "flag everyone": 0.1159115503195377,
+      "flag no one": 0.0,
+      "isotonic": 0.14541519488739613,
+      "logistic": 0.14112746799518142,
+      "threshold probability": 0.14
+    },
+    {
+      "Platt": 0.1363769388352356,
+      "flag everyone": 0.10551050973506171,
+      "flag no one": 0.0,
+      "isotonic": 0.13933791251355682,
+      "logistic": 0.13665237824717244,
+      "threshold probability": 0.15
+    },
+    {
+      "Platt": 0.1334503950834065,
+      "flag everyone": 0.09486182532714574,
+      "flag no one": 0.0,
+      "isotonic": 0.13233552127318587,
+      "logistic": 0.13396602422063353,
+      "threshold probability": 0.16
+    },
+    {
+      "Platt": 0.12885607398866755,
+      "flag everyone": 0.0839565461142198,
+      "flag no one": 0.0,
+      "isotonic": 0.12752326249687074,
+      "logistic": 0.12934970787451827,
+      "threshold probability": 0.17
+    },
+    {
+      "Platt": 0.12588420879818982,
+      "flag everyone": 0.07278528448146643,
+      "flag no one": 0.0,
+      "isotonic": 0.12541310663326127,
+      "logistic": 0.1251918313739766,
+      "threshold probability": 0.18
+    },
+    {
+      "Platt": 0.12106858590128515,
+      "flag everyone": 0.06133818922815115,
+      "flag no one": 0.0,
+      "isotonic": 0.12031346535297369,
+      "logistic": 0.12158163431209965,
+      "threshold probability": 0.19
+    },
+    {
+      "Platt": 0.11786654960491658,
+      "flag everyone": 0.04960491659350305,
+      "flag no one": 0.0,
+      "isotonic": 0.11596429616622769,
+      "logistic": 0.11779338601112087,
+      "threshold probability": 0.2
+    },
+    {
+      "Platt": 0.11249411912885314,
+      "flag everyone": 0.037574599082028426,
+      "flag no one": 0.0,
+      "isotonic": 0.11005286301182102,
+      "logistic": 0.11229778138347728,
+      "threshold probability": 0.21
+    },
+    {
+      "Platt": 0.10679633506674771,
+      "flag everyone": 0.02523581189077237,
+      "flag no one": 0.0,
+      "isotonic": 0.1046952267321012,
+      "logistic": 0.10736663590043748,
+      "threshold probability": 0.22
+    },
+    {
+      "Platt": 0.10370606858754357,
+      "flag everyone": 0.01257653672052264,
+      "flag no one": 0.0,
+      "isotonic": 0.10066550365057829,
+      "logistic": 0.10358824669623615,
+      "threshold probability": 0.23
+    },
+    {
+      "Platt": 0.09925604177256134,
+      "flag everyone": -0.00041587726999678387,
+      "flag no one": 0.0,
+      "isotonic": 0.09652973522480479,
+      "logistic": 0.09968732190440985,
+      "threshold probability": 0.24
+    },
+    {
+      "Platt": 0.09550287776802263,
+      "flag everyone": -0.013754755633596766,
+      "flag no one": 0.0,
+      "isotonic": 0.0946249146424739,
+      "logistic": 0.09530777485123403,
+      "threshold probability": 0.25
+    },
+    {
+      "Platt": 0.09132398421248289,
+      "flag everyone": -0.027454144223239968,
+      "flag no one": 0.0,
+      "isotonic": 0.0924550538246763,
+      "logistic": 0.0910155106818847,
+      "threshold probability": 0.26
+    },
+    {
+      "Platt": 0.08899900176795313,
+      "flag everyone": -0.04152885852766794,
+      "flag no one": 0.0,
+      "isotonic": 0.0862047538295629,
+      "logistic": 0.08921548582630762,
+      "threshold probability": 0.27
+    },
+    {
+      "Platt": 0.08539004324781321,
+      "flag everyone": -0.055994537118329996,
+      "flag no one": 0.0,
+      "isotonic": 0.08288622248235944,
+      "logistic": 0.08493480310863981,
+      "threshold probability": 0.28
+    },
+    {
+      "Platt": 0.08330344961192382,
+      "flag everyone": -0.07086769961295433,
+      "flag no one": 0.0,
+      "isotonic": 0.0802120301557663,
+      "logistic": 0.08306437984064763,
+      "threshold probability": 0.29
+    },
+    {
+      "Platt": 0.0795183745139847,
+      "flag everyone": -0.08616580960742512,
+      "flag no one": 0.0,
+      "isotonic": 0.0787240269242025,
+      "logistic": 0.0795183745139847,
+      "threshold probability": 0.3
+    },
+    {
+      "Platt": 0.07827868330979373,
+      "flag everyone": -0.10190734307999647,
+      "flag no one": 0.0,
+      "isotonic": 0.07662454988484688,
+      "logistic": 0.07814720090934923,
+      "threshold probability": 0.31
+    },
+    {
+      "Platt": 0.07534989412797605,
+      "flag everyone": -0.11811186283117295,
+      "flag no one": 0.0,
+      "isotonic": 0.07338738831792593,
+      "logistic": 0.07524660434849971,
+      "threshold probability": 0.32
+    },
+    {
+      "Platt": 0.07055591227357502,
+      "flag everyone": -0.1348000995898472,
+      "flag no one": 0.0,
+      "isotonic": 0.06833698059308374,
+      "logistic": 0.07041176907385807,
+      "threshold probability": 0.33
+    },
+    {
+      "Platt": 0.06819733773201728,
+      "flag everyone": -0.15199404049272366,
+      "flag no one": 0.0,
+      "isotonic": 0.06552797509777317,
+      "logistic": 0.06833036244800948,
+      "threshold probability": 0.34
+    },
+    {
+      "Platt": 0.06740055379212534,
+      "flag everyone": -0.16971702573107314,
+      "flag no one": 0.0,
+      "isotonic": 0.06262803628914253,
+      "logistic": 0.06661263816663289,
+      "threshold probability": 0.35
+    },
+    {
+      "Platt": 0.06460345332162716,
+      "flag everyone": -0.18799385425812112,
+      "flag no one": 0.0,
+      "isotonic": 0.059884401521802744,
+      "logistic": 0.06520705297044192,
+      "threshold probability": 0.36
+    },
+    {
+      "Platt": 0.06282313920593113,
+      "flag everyone": -0.20685089956380562,
+      "flag no one": 0.0,
+      "isotonic": 0.05705366723803949,
+      "logistic": 0.06301359681517715,
+      "threshold probability": 0.37
+    },
+    {
+      "Platt": 0.05951268326300188,
+      "flag everyone": -0.22631623665354453,
+      "flag no one": 0.0,
+      "isotonic": 0.05831374437112351,
+      "logistic": 0.060730503082311406,
+      "threshold probability": 0.38
+    },
+    {
+      "Platt": 0.0591401718504872,
+      "flag everyone": -0.24641978151671737,
+      "flag no one": 0.0,
+      "isotonic": 0.05595935462513854,
+      "logistic": 0.05783042358122598,
+      "threshold probability": 0.39
+    },
+    {
+      "Platt": 0.05423861086723246,
+      "flag everyone": -0.267193444541996,
+      "flag no one": 0.0,
+      "isotonic": 0.05336064774168374,
+      "logistic": 0.05638474295190713,
+      "threshold probability": 0.4
+    },
+    {
+      "Platt": 0.05108554932218272,
+      "flag everyone": -0.2886712995342331,
+      "flag no one": 0.0,
+      "isotonic": 0.05067384909946779,
+      "logistic": 0.051060748103946875,
+      "threshold probability": 0.41
+    },
+    {
+      "Platt": 0.04613847597711241,
+      "flag everyone": -0.31088977021585773,
+      "flag no one": 0.0,
+      "isotonic": 0.04620911668836347,
+      "logistic": 0.048227422724107655,
+      "threshold probability": 0.42
+    },
+    {
+      "Platt": 0.04423188495089055,
+      "flag everyone": -0.33388783635999575,
+      "flag no one": 0.0,
+      "isotonic": 0.04282509023509903,
+      "logistic": 0.04466316508273904,
+      "threshold probability": 0.43
+    },
+    {
+      "Platt": 0.04153601739203145,
+      "flag everyone": -0.3577072620092814,
+      "flag no one": 0.0,
+      "isotonic": 0.040386303775241446,
+      "logistic": 0.04095070864166564,
+      "threshold probability": 0.44
+    },
+    {
+      "Platt": 0.039056056615319135,
+      "flag everyone": -0.3823928485912683,
+      "flag no one": 0.0,
+      "isotonic": 0.036289142522680715,
+      "logistic": 0.04020006917285232,
+      "threshold probability": 0.45
+    },
+    {
+      "Platt": 0.035758029026978395,
+      "flag everyone": -0.4079927161577733,
+      "flag no one": 0.0,
+      "isotonic": 0.034945100207025875,
+      "logistic": 0.03765486294020096,
+      "threshold probability": 0.46
+    },
+    {
+      "Platt": 0.0329871176857113,
+      "flag everyone": -0.43455861646263694,
+      "flag no one": 0.0,
+      "isotonic": 0.0325619405745965,
+      "logistic": 0.03295950878239215,
+      "threshold probability": 0.47
+    },
+    {
+      "Platt": 0.03180927939488081,
+      "flag everyone": -0.46214628216384146,
+      "flag no one": 0.0,
+      "isotonic": 0.0327097543954436,
+      "logistic": 0.0323270525202044,
+      "threshold probability": 0.48
+    },
+    {
+      "Platt": 0.031359924713227405,
+      "flag everyone": -0.4908158171082305,
+      "flag no one": 0.0,
+      "isotonic": 0.03113039186994669,
+      "logistic": 0.029965512690297076,
+      "threshold probability": 0.49
+    },
+    {
+      "Platt": 0.030143400643839628,
+      "flag everyone": -0.5206321334503952,
+      "flag no one": 0.0,
+      "isotonic": 0.02955809189347381,
+      "logistic": 0.029850746268656712,
+      "threshold probability": 0.5
+    }
+  ],
+  "scores": [
+    {
+      "AP high": 0.2543911007025761,
+      "AP low": 0.2259953161592506,
+      "ECE (10 bins)": 3.1970372049716644e-07,
+      "average precision": 0.23968393327480245,
+      "index": "prevalence"
+    },
+    {
+      "AP high": 0.5743044939122657,
+      "AP low": 0.5025576630631254,
+      "ECE (10 bins)": 0.0226076240016237,
+      "average precision": 0.5374854145413468,
+      "index": "logistic"
+    },
+    {
+      "AP high": 0.5755438443253786,
+      "AP low": 0.5008482210376325,
+      "ECE (10 bins)": 0.019029970208703003,
+      "average precision": 0.5383534728871338,
+      "index": "Platt"
+    },
+    {
+      "AP high": 0.5604054405070794,
+      "AP low": 0.48916227059615297,
+      "ECE (10 bins)": 0.007887761094781016,
+      "average precision": 0.5237531130696754,
+      "index": "isotonic"
+    },
+    {
+      "AP high": 0.5768462909379785,
+      "AP low": 0.5020850372890177,
+      "ECE (10 bins)": NaN,
+      "average precision": 0.5388716915209293,
+      "index": "P1 model (predicted total)"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "folds where replacing held-out scores changed the table": 0,
+  "folds where scrambling other answers and scores changed a route": 0,
+  "held-out records used to build any routing table": 0,
+  "outer folds checked": 15
+}

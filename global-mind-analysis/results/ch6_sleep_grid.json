@@ -1,0 +1,66 @@
+{
+  "counts": {
+    "1": {
+      "All of the time": 5,
+      "Hardly ever": 157,
+      "Most of the time": 25,
+      "Some of the time": 77
+    },
+    "2": {
+      "All of the time": 4,
+      "Hardly ever": 94,
+      "Most of the time": 34,
+      "Some of the time": 97
+    },
+    "3": {
+      "All of the time": 16,
+      "Hardly ever": 70,
+      "Most of the time": 77,
+      "Some of the time": 187
+    },
+    "4": {
+      "All of the time": 6,
+      "Hardly ever": 41,
+      "Most of the time": 109,
+      "Some of the time": 197
+    },
+    "5": {
+      "All of the time": 29,
+      "Hardly ever": 22,
+      "Most of the time": 270,
+      "Some of the time": 247
+    },
+    "6": {
+      "All of the time": 43,
+      "Hardly ever": 10,
+      "Most of the time": 261,
+      "Some of the time": 121
+    },
+    "7": {
+      "All of the time": 76,
+      "Hardly ever": 3,
+      "Most of the time": 301,
+      "Some of the time": 72
+    },
+    "8": {
+      "All of the time": 89,
+      "Hardly ever": 3,
+      "Most of the time": 237,
+      "Some of the time": 41
+    },
+    "9": {
+      "All of the time": 175,
+      "Hardly ever": 10,
+      "Most of the time": 169,
+      "Some of the time": 42
+    }
+  },
+  "discordant_development_primary": {
+    "enough sleep but poor quality (1\u20133)": 161,
+    "not enough sleep but good quality (7\u20139)": 171
+  },
+  "discordant_whole_cohort_lifestyle_only": {
+    "enough sleep but poor quality (1\u20133)": 209,
+    "not enough sleep but good quality (7\u20139)": 208
+  }
+}

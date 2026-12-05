@@ -1,0 +1,3086 @@
+{
+  "rows": [
+    {
+      "best extra minus chosen": -3.1300341249984598e-06,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -3.1300341249984598e-06,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": -3.6686257740559114e-06,
+      "condition": "semantic",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -3.6686257740559114e-06,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": 6.278571534790167e-06,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 3.44331163296685e-05,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": -1.5669095974057967e-06,
+      "condition": "shuffled",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -1.5669095974057967e-06,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": -2.7050096630953924e-06,
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -2.7050096630953924e-06,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": 1.828054911945376e-06,
+      "condition": "independent",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 2.51680632984419e-06,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": 7.558679393504519e-07,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 7.558679393504519e-07,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": 1.133269530217973e-06,
+      "condition": "shuffled",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 1.8771214294610594e-06,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": 1.540694127277753e-06,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 1.6578535957934015e-06,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": 2.159945752866488e-06,
+      "condition": "semantic",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 2.5906940607778317e-06,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": -3.6500626776625467e-07,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 3.7760879911807876e-07,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": 9.642080173732914e-07,
+      "condition": "semantic",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 9.642080173732914e-07,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": 6.182754663242029e-07,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 3.5863516133494144e-06,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": 6.689694443395844e-07,
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 1.000044408727696e-06,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": 5.770968307117208e-07,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 8.269110978731398e-07,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": -8.067830337632476e-06,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 3.6629809970212257e-06,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": 1.145874147234771e-06,
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 1.6701429965126913e-06,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": 1.240968428795064e-06,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 2.3417298293804123e-06,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": -3.6817812997802513e-06,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -3.6817812997802513e-06,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": -8.747129767561201e-06,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.4018554099270997e-05,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": 1.0355389253369207e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.4439102241692314e-05,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": -5.793440867041255e-07,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -5.793440867041255e-07,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": -2.555651677838e-06,
+      "condition": "semantic",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -4.63802207306685e-07,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": -1.2666875366329489e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -1.2666875366329489e-05,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": -8.483331810360539e-07,
+      "condition": "shuffled",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -4.2337882383280956e-07,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": -5.83769592277239e-07,
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -5.83769592277239e-07,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": 3.697913003269937e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1e-4 (smallest)",
+      "farthest extra minus chosen": 5.0228416099917794e-05,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": -1.4965517197707e-07,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 1.262405320279214e-07,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": -1.0482011689183501e-06,
+      "condition": "semantic",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -1.0482011689183501e-06,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": 4.685498927181619e-06,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.6971450932878884e-05,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": 1.7942829195760623e-06,
+      "condition": "shuffled",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 2.2793045921232213e-06,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": 6.043967110030968e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1e-4 (smallest)",
+      "farthest extra minus chosen": 9.25424578842593e-05,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": 6.175777261807625e-08,
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 2.725474373965753e-07,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": -1.3614212746593246e-06,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -1.3614212746593246e-06,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": -3.971040076766741e-07,
+      "condition": "semantic",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -2.0816352314101394e-07,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": 4.3372976776812067e-07,
+      "condition": "shuffled",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 5.871402979917839e-07,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": 6.487912703612153e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1e-4 (smallest)",
+      "farthest extra minus chosen": 9.041482090527131e-05,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": -1.4009143294857473e-06,
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -1.4009143294857473e-06,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": 9.703303597841106e-07,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 1.2802438441594788e-06,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": -1.6612328218590378e-07,
+      "condition": "semantic",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 1.9075731516049466e-06,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": 4.775055217620672e-06,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.4567835924184092e-05,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": 7.882860385000079e-07,
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 1.4513435618312975e-06,
+      "label": "full size (15 fits)",
+      "where": "full size (15 fits)"
+    },
+    {
+      "best extra minus chosen": 1.828054911945376e-06,
+      "condition": "independent",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 2.51680632984419e-06,
+      "label": "budget full",
+      "where": "budget full"
+    },
+    {
+      "best extra minus chosen": -3.1300341249984598e-06,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -3.1300341249984598e-06,
+      "label": "budget full",
+      "where": "budget full"
+    },
+    {
+      "best extra minus chosen": -3.6686257740559114e-06,
+      "condition": "semantic",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -3.6686257740559114e-06,
+      "label": "budget full",
+      "where": "budget full"
+    },
+    {
+      "best extra minus chosen": 6.278571534790167e-06,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 3.44331163296685e-05,
+      "label": "budget full",
+      "where": "budget full"
+    },
+    {
+      "best extra minus chosen": -1.5669095974057967e-06,
+      "condition": "shuffled",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -1.5669095974057967e-06,
+      "label": "budget full",
+      "where": "budget full"
+    },
+    {
+      "best extra minus chosen": -2.7050096630953924e-06,
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -2.7050096630953924e-06,
+      "label": "budget full",
+      "where": "budget full"
+    },
+    {
+      "best extra minus chosen": -1.522281336929776e-06,
+      "condition": "shuffled",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -1.522281336929776e-06,
+      "label": "budget full",
+      "where": "budget full"
+    },
+    {
+      "best extra minus chosen": -1.7744748344039607e-06,
+      "condition": "shuffled",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -1.6710910680228785e-06,
+      "label": "budget full",
+      "where": "budget full"
+    },
+    {
+      "best extra minus chosen": -1.0688704045191955e-06,
+      "condition": "shuffled",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -1.0688704045191955e-06,
+      "label": "budget full",
+      "where": "budget full"
+    },
+    {
+      "best extra minus chosen": 7.558679393504519e-07,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 7.558679393504519e-07,
+      "label": "budget full",
+      "where": "budget full"
+    },
+    {
+      "best extra minus chosen": 1.318352089330066e-06,
+      "condition": "shuffled",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 2.1012366146488937e-06,
+      "label": "budget full",
+      "where": "budget full"
+    },
+    {
+      "best extra minus chosen": 4.4863949873241715e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1e-4 (smallest)",
+      "farthest extra minus chosen": 6.275918187753637e-05,
+      "label": "budget full",
+      "where": "budget full"
+    },
+    {
+      "best extra minus chosen": 4.180719694857338e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1e-4 (smallest)",
+      "farthest extra minus chosen": 5.595887077602946e-05,
+      "label": "budget full",
+      "where": "budget full"
+    },
+    {
+      "best extra minus chosen": 1.540694127277753e-06,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 1.6578535957934015e-06,
+      "label": "budget full",
+      "where": "budget full"
+    },
+    {
+      "best extra minus chosen": 2.159945752866488e-06,
+      "condition": "semantic",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 2.5906940607778317e-06,
+      "label": "budget full",
+      "where": "budget full"
+    },
+    {
+      "best extra minus chosen": 1.8354505206263916e-06,
+      "condition": "shuffled",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 1.8354505206263916e-06,
+      "label": "budget full",
+      "where": "budget full"
+    },
+    {
+      "best extra minus chosen": 6.558179316634716e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1e-4 (smallest)",
+      "farthest extra minus chosen": 8.52384862782829e-05,
+      "label": "budget full",
+      "where": "budget full"
+    },
+    {
+      "best extra minus chosen": -3.6500626776625467e-07,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 3.7760879911807876e-07,
+      "label": "budget full",
+      "where": "budget full"
+    },
+    {
+      "best extra minus chosen": 9.642080173732914e-07,
+      "condition": "semantic",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 9.642080173732914e-07,
+      "label": "budget full",
+      "where": "budget full"
+    },
+    {
+      "best extra minus chosen": 6.182754663242029e-07,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 3.5863516133494144e-06,
+      "label": "budget full",
+      "where": "budget full"
+    },
+    {
+      "best extra minus chosen": 6.689694443395844e-07,
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 1.000044408727696e-06,
+      "label": "budget full",
+      "where": "budget full"
+    },
+    {
+      "best extra minus chosen": 5.770968307117208e-07,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 8.269110978731398e-07,
+      "label": "budget full",
+      "where": "budget full"
+    },
+    {
+      "best extra minus chosen": -8.067830337632476e-06,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 3.6629809970212257e-06,
+      "label": "budget full",
+      "where": "budget full"
+    },
+    {
+      "best extra minus chosen": 1.145874147234771e-06,
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 1.6701429965126913e-06,
+      "label": "budget full",
+      "where": "budget full"
+    },
+    {
+      "best extra minus chosen": 2.8053185270882075e-06,
+      "condition": "shuffled",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 2.8053185270882075e-06,
+      "label": "budget full",
+      "where": "budget full"
+    },
+    {
+      "best extra minus chosen": 6.188659796846352e-06,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 6.188659796846352e-06,
+      "label": "budget full",
+      "where": "budget full"
+    },
+    {
+      "best extra minus chosen": -3.4158901635050753e-07,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -3.4158901635050753e-07,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -2.7198563906649653e-06,
+      "condition": "semantic",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 1.0619316586635286e-06,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -3.5538748825725275e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -3.5538748825725275e-05,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": 2.179626121756595e-06,
+      "condition": "shuffled",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 2.4403746952672556e-06,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": 6.918537877598219e-07,
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 7.397023124022795e-07,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -1.5196017888463587e-06,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -1.5196017888463587e-06,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -3.024488955394311e-07,
+      "condition": "semantic",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -3.024488955394311e-07,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": 2.407755801570044e-06,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 8.323966974255192e-06,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": 2.9156424707910134e-07,
+      "condition": "shuffled",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 3.072336089426919e-07,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -9.11909027956348e-07,
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -9.11909027956348e-07,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -6.178582008797839e-07,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -4.641364290125516e-07,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -8.169865238216723e-07,
+      "condition": "semantic",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -8.169865238216723e-07,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": 6.468668033998703e-07,
+      "condition": "shuffled",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 1.1710440719348014e-06,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -9.405572358178738e-07,
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -8.065599870210605e-07,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -1.3193971122316128e-06,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -1.3193971122316128e-06,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -1.2852613570479843e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.3214426510366195e-05,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": 2.0562532970780367e-07,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.5195387200739319e-05,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -9.977427526952631e-07,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -9.498278361608214e-07,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": 1.4416964393970666e-06,
+      "condition": "semantic",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 3.7511169940773748e-06,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -8.761864678796805e-07,
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -6.727949009577294e-07,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -2.9666482507795244e-06,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 2.7682835257059057e-05,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -2.0601717820367682e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -5.578785010507126e-06,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -2.7124715878457106e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -2.7124715878457106e-05,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": 1.03368327536435e-06,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 1.3145066309339093e-06,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": 4.376555272356253e-06,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.5276029750488362e-05,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -1.339650273490811e-07,
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -1.339650273490811e-07,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -5.497820894539984e-06,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.8656449778997608e-05,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -7.6001966417549305e-06,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -7.6001966417549305e-06,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": 8.19646747984848e-06,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 2.172405587214099e-05,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -2.8939610322464837e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -2.8939610322464837e-05,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -9.983416894843167e-07,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.567933670459931e-05,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -9.713865821714407e-07,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 2.1643039803953545e-05,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -1.0776757088437616e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 2.2020447040860258e-05,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -1.367140503027997e-06,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.1555932966311744e-05,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -7.330002507965894e-06,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.9317139458019383e-06,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -2.2448049835643857e-07,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 1.2413424707036214e-06,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": 4.758088556489071e-08,
+      "condition": "semantic",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 4.426539514379435e-06,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": 4.690534455342732e-06,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.3754221704187497e-05,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -2.614671467782159e-06,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -2.614671467782159e-06,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -2.6967275269518254e-06,
+      "condition": "semantic",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -2.6967275269518254e-06,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": 1.7662003343132948e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 2.3239673920982806e-05,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -4.449342710932669e-07,
+      "condition": "shuffled",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -2.06501024446748e-07,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -1.9798595242703776e-06,
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -1.9341765707947545e-06,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": 1.3983212114876409e-06,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 1.3983212114876409e-06,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -2.1735346222517826e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -2.1735346222517826e-05,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -7.199708050631415e-06,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -7.199708050631415e-06,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": 1.3940236129883488e-06,
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 1.3940236129883488e-06,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": 5.565988311362347e-07,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 9.680964488945065e-07,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": -1.1151159395483834e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -1.1151159395483834e-05,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": 1.936053229845136e-06,
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 2.4911369729263555e-06,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": 1.5775657928318587e-06,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 2.0871725131210717e-05,
+      "label": "budget 1600",
+      "where": "budget 1600"
+    },
+    {
+      "best extra minus chosen": 1.9310010506090602e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 2.6268854839472944e-05,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -5.744685674935468e-06,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -4.700044159200445e-06,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": 2.8261232272175363e-06,
+      "condition": "semantic",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 3.4381715245390687e-06,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": 3.779085779243019e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 7.463200539881143e-05,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -3.81743765842657e-06,
+      "condition": "shuffled",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -3.81743765842657e-06,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -6.423496207330626e-06,
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -6.423496207330626e-06,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -2.0473107348317754e-07,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -2.0473107348317754e-07,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -2.071460077801568e-06,
+      "condition": "semantic",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -2.071460077801568e-06,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -5.041650755210902e-07,
+      "condition": "shuffled",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -5.041650755210902e-07,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -7.379960602588165e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -7.379960602588165e-05,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -5.307993365954999e-07,
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 6.373996391251247e-07,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -4.321126938211517e-06,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 3.949198803887555e-05,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": 5.214382294782549e-06,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 5.214382294782549e-06,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -1.2963906983798346e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.0302168346021379e-05,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -3.2320610690028673e-06,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -4.3913533143147276e-08,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -4.804173378836207e-06,
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -4.804173378836207e-06,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -5.100475508723612e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -5.100475508723612e-05,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -0.0001405846430709845,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -0.0001405846430709845,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -4.761576091749653e-06,
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -4.761576091749653e-06,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -1.3924417735677874e-05,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -1.3924417735677874e-05,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -2.551243794712832e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -2.1198045330239612e-05,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": 9.77093491122405e-06,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.894916275274605e-05,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -3.130900293302208e-06,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -3.130900293302208e-06,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -1.576305658779198e-07,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -1.576305658779198e-07,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": 5.7271932374924894e-06,
+      "condition": "semantic",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 6.378869593426373e-06,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": 3.2073437146673545e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 6.86214009397168e-05,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -1.211987680493909e-06,
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -1.211987680493909e-06,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -4.797420360358462e-06,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 3.47716851474833e-05,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -3.6645330726226e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 2.3036680400490006e-06,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -3.290553850066047e-06,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 2.0583512357563727e-05,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -3.069477976580526e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -3.069477976580526e-05,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -2.4855754985897427e-06,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 5.167885223644753e-07,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": 1.755943122894177e-05,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 8.688482715007995e-05,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -7.148455648531282e-07,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 1.042815986673773e-06,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -2.905121772445174e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -2.905121772445174e-05,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": 2.9798892938748267e-06,
+      "condition": "shuffled",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 2.9798892938748267e-06,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": 8.963420402574585e-07,
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": 1.5827099686949175e-06,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -5.3273672398379546e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -5.3273672398379546e-05,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": 2.1740431225214518e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 3.911898824587867e-05,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -4.5994523515113794e-05,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -4.5994523515113794e-05,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": 1.4635764970682974e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 2.778849823142915e-05,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -1.8307463492239773e-05,
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 2.6608109537917812e-06,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -1.653585174848926e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -9.542717759380981e-06,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": 3.390688241733386e-06,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 6.973537796495233e-06,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -1.0456408865322508e-05,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.76504470574268e-05,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -3.7629632739233365e-06,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -3.7629632739233365e-06,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -2.2038200354623783e-06,
+      "condition": "semantic",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -2.2038200354623783e-06,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -5.598811215873356e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -5.598811215873356e-05,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -2.0551102103416596e-06,
+      "condition": "shuffled",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -2.0551102103416596e-06,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -1.824600107958041e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -1.824600107958041e-05,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -4.593128518914913e-06,
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -4.593128518914913e-06,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -1.1415373625922598e-05,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -2.1126032580531806e-06,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -5.773826382837743e-06,
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.817478540078188e-05,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -4.4395899067795064e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 7.139217994611702e-06,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -3.583299635151471e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 7.551545811002036e-06,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -2.4696865928319767e-05,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -1.3876908028065404e-05,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": 8.025095930452864e-06,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.8458824587674894e-05,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": 8.486953600395086e-06,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 8.486953600395086e-06,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": 4.47185347685064e-06,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.8946913614148464e-05,
+      "label": "budget 800",
+      "where": "budget 800"
+    },
+    {
+      "best extra minus chosen": -1.8867089878693566e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -1.3636050674170619e-06,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": 9.020945951232484e-06,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 3.1174554975033075e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": 6.312402155372876e-06,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 6.312402155372876e-06,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -1.6305713480824213e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -1.1942413747356717e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -4.027087765706705e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -4.027087765706705e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -2.6718331381347937e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -2.6718331381347937e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -0.0002750840143416755,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -0.0002750840143416755,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": 5.286405650728465e-06,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.4120256814020848e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -6.302399783786328e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -5.014403775738252e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": 4.472358833274015e-07,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.625846798253283e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": 5.560463998466325e-06,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 2.7139424842281823e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -4.209896974932681e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -1.924601192954123e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -2.0650502298380502e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 5.091625353115248e-06,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -4.743121749772872e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -3.190424411908532e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -3.187876367471976e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 0.00011566309501020999,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -7.447200470106496e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -6.719803298299576e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -1.6097955520766316e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.7150895437467728e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -2.239088199879058e-05,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 8.881180231568031e-06,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -1.4695219836047269e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.0441082601897467e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": 1.9727037451400253e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 2.9427662995740178e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -2.033970619408354e-05,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 5.1019097527804647e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -4.186584160797979e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -5.252071252515034e-06,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -6.575080405579747e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -5.654662541076938e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -7.875632207832162e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -7.875632207832162e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -5.766387389083416e-06,
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.6692485017177905e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -7.177505276118046e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -5.721233281463789e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -7.734541290160823e-06,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 2.12185221318828e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -4.6545410219756e-05,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -4.6545410219756e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -2.469107518665581e-06,
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -2.469107518665581e-06,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -5.6659660537694556e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -5.6659660537694556e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": 2.1843016662137504e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 2.7496236114310513e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": 2.884463415009364e-06,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 4.785867150502998e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -1.1627694970040015e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.6445336773140973e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -9.703618092382627e-08,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -9.703618092382627e-08,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -1.1859701277150414e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 6.927923405453118e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -1.6072659505872444e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -1.6072659505872444e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -2.7739584914643345e-06,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -2.7739584914643345e-06,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -7.091261136793481e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -6.354273332892513e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -5.3630772092971846e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -4.610132064147843e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -1.0362756259207906e-06,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -1.0362756259207906e-06,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -7.593173174003098e-06,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -5.6210186504257464e-06,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -2.80504761266398e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -2.2626374042655772e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -3.537762235211739e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -3.537762235211739e-05,
+      "label": "budget 400",
+      "where": "budget 400"
+    },
+    {
+      "best extra minus chosen": -0.00010450743711687416,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -6.62354454187275e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -2.5949414026449347e-06,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.6553353848758334e-06,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -0.00010962360452204667,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -0.00010962360452204667,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -8.027828752421584e-06,
+      "condition": "semantic",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -8.027828752421584e-06,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -0.0001705676978686621,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -0.0001705676978686621,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -7.513469987280308e-05,
+      "condition": "shuffled",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -7.513469987280308e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -6.60832535849254e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -6.60832535849254e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -0.00011860182955830689,
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -0.00011860182955830689,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -2.181845773774338e-06,
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 4.134714521980554e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -2.5577469296711453e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 2.5654047523027135e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -7.840460610669675e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -7.840460610669675e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -4.429996273647152e-06,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 2.3187067486385438e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -1.3258635638280225e-06,
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -1.3258635638280225e-06,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": 1.0583433794730812e-05,
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 8.419116041019636e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -0.00020573416426578062,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.3032673619628454e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -0.0002076259946193204,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.1448411357251054e-06,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -2.4349010175450658e-05,
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "farthest extra minus chosen": -2.4349010175450658e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -0.0001181414743706144,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -2.489657874854556e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": 1.5125431119256127e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 0.00012618310803386157,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": 5.196989705225086e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 7.573304490277044e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -2.092994276076121e-05,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 0.00012874669234780312,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -4.045551491749233e-06,
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -2.2536870968870026e-06,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -1.3720128482552774e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -7.58121538801948e-06,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -3.961696143667259e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -2.3535919951078732e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -4.085586097307692e-05,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -4.085586097307692e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -2.5027615821071603e-05,
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -2.5027615821071603e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -4.345981785186526e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -4.345981785186526e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": 3.7967785994186265e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 0.00010794117666079739,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -2.2622608236488873e-05,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.971902466396669e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -1.2055593582971369e-05,
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 4.120153252085146e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -0.00018168615042724046,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -0.00018168615042724046,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -1.5160399279512404e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 3.0398021772182204e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": 5.90524697577921e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 7.854771796395044e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -7.37943658428164e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -7.37943658428164e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -3.9307430412360844e-05,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -7.715668587315871e-06,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -1.7547059222799977e-05,
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -1.7547059222799977e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": 5.844301894086801e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 0.00010916486953232996,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -0.00011438992080009536,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -0.00011438992080009536,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -9.253994789459874e-06,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 4.917219701294773e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -5.612154848616546e-05,
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -5.612154848616546e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -0.00021118757937588217,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -0.00021118757937588217,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -3.740973637433864e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -1.9310945650996558e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -4.6451066964436905e-05,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 3.060587568171069e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -1.7615835394890755e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.8006322508257178e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -2.5540630786358154e-05,
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -2.5540630786358154e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -0.00017633212991707836,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -0.00017292592065376589,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -9.67339875568296e-06,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 2.1827216334924238e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -4.56150643731168e-05,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -4.56150643731168e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -1.7649490747784213e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -1.6094419518331016e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -9.45938011869818e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -9.45938011869818e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": 1.362003772736875e-05,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 3.9299878398679766e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -1.504081266934243e-05,
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 8.209718559099022e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -0.00011621858910293437,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -0.00011621858910293437,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -0.0001508958758735801,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -0.0001491370845414508,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -1.3843545845215743e-05,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -7.186717622231775e-06,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -0.00012938156684932922,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -0.00012938156684932922,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -9.387157793144807e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -9.042142985954404e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -1.6890926916701687e-05,
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -1.6890926916701687e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -0.0001549483047206257,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -0.00014599180263330513,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": 1.0525070953670834e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.0525070953670834e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -2.602271298252079e-05,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.1253898052177025e-05,
+      "label": "budget 200",
+      "where": "budget 200"
+    },
+    {
+      "best extra minus chosen": -0.00026363901591608396,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -0.00026363901591608396,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -0.00043539470903758426,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -0.00043539470903758426,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -1.4635787252026411e-05,
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 2.784837558866826e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -0.0002049450008452247,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -0.0002049450008452247,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -0.00029902196685582805,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -0.00029902196685582805,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -7.518438120901472e-05,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -5.889385224788768e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -1.8541881806721783e-05,
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -1.8541881806721783e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -0.00028564353947435617,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -6.999891883563425e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -6.453241513093566e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 0.00029584900314899576,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -0.00012186776122852239,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -7.2517438314267935e-06,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": 3.746485390471177e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 9.66729328997773e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -2.7262429924346243e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 5.5194149270687554e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -1.0984526848778486e-05,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.0131009823277637e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -3.6455654042755192e-06,
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -8.561173513998988e-07,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -0.00042751065222951246,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -0.00042751065222951246,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -8.383518117865973e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -8.383518117865973e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": 1.6945053005035238e-05,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 2.4599202010311405e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -1.0759263961046539e-05,
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.4428735693239325e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": 1.969990091221785e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 6.113701738386101e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -1.8054100839659526e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 3.9996617688387026e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -5.0823586658532705e-05,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -5.0823586658532705e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -5.387360143027653e-05,
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -5.387360143027653e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -7.222226050984659e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -7.222226050984659e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -0.00022819566755738485,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -0.00022819566755738485,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -0.0009748158554556685,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -0.0009748158554556685,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -8.731799131411755e-06,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 2.6495010453708723e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -1.452912860044897e-05,
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -6.466768710466919e-06,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -5.456950971188812e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -2.779206802233647e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -8.662587784530329e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -8.662587784530329e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -0.000114701280915952,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -0.00010935172590514908,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -4.744962041736134e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -2.774844128033971e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -4.099161769188786e-05,
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -4.099161769188786e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": 0.00011024882957150206,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 0.00016545892833869091,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -0.00016793321374891645,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -0.00016793321374891645,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -7.831352146714377e-06,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 0.00010999284688878452,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -1.1788824359593164e-05,
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -8.228257076248191e-06,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -0.00043552724685802513,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -0.00043552724685802513,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -3.036132606537567e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -2.1025395201546004e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": 6.140773042173642e-05,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 0.0001575204424010268,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -5.09907669982157e-06,
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 3.818442121000798e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -2.9799887084458465e-05,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 1.6113155443253646e-06,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -6.684132745621296e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -2.7710422530802248e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -8.481887839972835e-05,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -5.289566006383417e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -2.073800606022802e-05,
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -1.1163456639595726e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -0.00018686158722730495,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -0.00014326103324918682,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -0.0005425391891180631,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -0.0005425391891180631,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": 1.771364682739973e-05,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 4.334861518251465e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -0.0001236591926249142,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -6.867897901918774e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -0.0002762970755898486,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -0.0002714299022795186,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -1.4501602192740215e-05,
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -9.97663482582567e-06,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -0.00010059830544384418,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -8.726044259566024e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -7.876195606609793e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -6.729510206204825e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": 1.969457326961299e-05,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 0.00011217799337259748,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -2.048606219190452e-05,
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -1.8802134335249576e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -0.00041087086909175063,
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -0.00041087086909175063,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": 7.069508688772874e-05,
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": 0.00012124505201988045,
+      "label": "budget 100",
+      "where": "budget 100"
+    },
+    {
+      "best extra minus chosen": -6.185359541421853e-05,
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "farthest extra minus chosen": -2.731978445669192e-05,
+      "label": "budget 100",
+      "where": "budget 100"
+    }
+  ],
+  "summary": [
+    {
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "fits": 10,
+      "fits_where_an_extra_value_scores_better": 5,
+      "largest_possible_improvement": 3.1300341249984598e-06,
+      "where": "full size (15 fits)"
+    },
+    {
+      "condition": "semantic",
+      "edge": "alpha = 1e-5 (smallest)",
+      "fits": 7,
+      "fits_where_an_extra_value_scores_better": 5,
+      "largest_possible_improvement": 3.6686257740559114e-06,
+      "where": "full size (15 fits)"
+    },
+    {
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "fits": 9,
+      "fits_where_an_extra_value_scores_better": 4,
+      "largest_possible_improvement": 1.2666875366329489e-05,
+      "where": "full size (15 fits)"
+    },
+    {
+      "condition": "shuffled",
+      "edge": "alpha = 1e-5 (smallest)",
+      "fits": 5,
+      "fits_where_an_extra_value_scores_better": 2,
+      "largest_possible_improvement": 1.5669095974057967e-06,
+      "where": "full size (15 fits)"
+    },
+    {
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "fits": 7,
+      "fits_where_an_extra_value_scores_better": 3,
+      "largest_possible_improvement": 2.7050096630953924e-06,
+      "where": "full size (15 fits)"
+    },
+    {
+      "condition": "independent",
+      "edge": "alpha = 1e-5 (smallest)",
+      "fits": 1,
+      "fits_where_an_extra_value_scores_better": 0,
+      "largest_possible_improvement": 0.0,
+      "where": "full size (15 fits)"
+    },
+    {
+      "condition": "shuffled",
+      "edge": "lambda = 1e-4 (smallest)",
+      "fits": 3,
+      "fits_where_an_extra_value_scores_better": 0,
+      "largest_possible_improvement": 0.0,
+      "where": "full size (15 fits)"
+    },
+    {
+      "condition": "independent",
+      "edge": "alpha = 1e-5 (smallest)",
+      "fits": 1,
+      "fits_where_an_extra_value_scores_better": 0,
+      "largest_possible_improvement": 0.0,
+      "where": "budget full"
+    },
+    {
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "fits": 5,
+      "fits_where_an_extra_value_scores_better": 2,
+      "largest_possible_improvement": 3.1300341249984598e-06,
+      "where": "budget full"
+    },
+    {
+      "condition": "semantic",
+      "edge": "alpha = 1e-5 (smallest)",
+      "fits": 3,
+      "fits_where_an_extra_value_scores_better": 1,
+      "largest_possible_improvement": 3.6686257740559114e-06,
+      "where": "budget full"
+    },
+    {
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "fits": 3,
+      "fits_where_an_extra_value_scores_better": 1,
+      "largest_possible_improvement": 8.067830337632476e-06,
+      "where": "budget full"
+    },
+    {
+      "condition": "shuffled",
+      "edge": "alpha = 1e-5 (smallest)",
+      "fits": 7,
+      "fits_where_an_extra_value_scores_better": 4,
+      "largest_possible_improvement": 1.7744748344039607e-06,
+      "where": "budget full"
+    },
+    {
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "fits": 3,
+      "fits_where_an_extra_value_scores_better": 1,
+      "largest_possible_improvement": 2.7050096630953924e-06,
+      "where": "budget full"
+    },
+    {
+      "condition": "shuffled",
+      "edge": "lambda = 1e-4 (smallest)",
+      "fits": 3,
+      "fits_where_an_extra_value_scores_better": 0,
+      "largest_possible_improvement": 0.0,
+      "where": "budget full"
+    },
+    {
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "fits": 1,
+      "fits_where_an_extra_value_scores_better": 0,
+      "largest_possible_improvement": 0.0,
+      "where": "budget full"
+    },
+    {
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "fits": 9,
+      "fits_where_an_extra_value_scores_better": 6,
+      "largest_possible_improvement": 2.614671467782159e-06,
+      "where": "budget 1600"
+    },
+    {
+      "condition": "semantic",
+      "edge": "alpha = 1e-5 (smallest)",
+      "fits": 6,
+      "fits_where_an_extra_value_scores_better": 4,
+      "largest_possible_improvement": 2.7198563906649653e-06,
+      "where": "budget 1600"
+    },
+    {
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "fits": 14,
+      "fits_where_an_extra_value_scores_better": 9,
+      "largest_possible_improvement": 3.5538748825725275e-05,
+      "where": "budget 1600"
+    },
+    {
+      "condition": "shuffled",
+      "edge": "alpha = 1e-5 (smallest)",
+      "fits": 4,
+      "fits_where_an_extra_value_scores_better": 1,
+      "largest_possible_improvement": 4.449342710932669e-07,
+      "where": "budget 1600"
+    },
+    {
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "fits": 8,
+      "fits_where_an_extra_value_scores_better": 5,
+      "largest_possible_improvement": 1.9798595242703776e-06,
+      "where": "budget 1600"
+    },
+    {
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "fits": 6,
+      "fits_where_an_extra_value_scores_better": 5,
+      "largest_possible_improvement": 2.7124715878457106e-05,
+      "where": "budget 1600"
+    },
+    {
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "fits": 4,
+      "fits_where_an_extra_value_scores_better": 3,
+      "largest_possible_improvement": 7.330002507965894e-06,
+      "where": "budget 1600"
+    },
+    {
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "fits": 17,
+      "fits_where_an_extra_value_scores_better": 11,
+      "largest_possible_improvement": 5.598811215873356e-05,
+      "where": "budget 800"
+    },
+    {
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "fits": 6,
+      "fits_where_an_extra_value_scores_better": 6,
+      "largest_possible_improvement": 5.744685674935468e-06,
+      "where": "budget 800"
+    },
+    {
+      "condition": "semantic",
+      "edge": "alpha = 1e-5 (smallest)",
+      "fits": 4,
+      "fits_where_an_extra_value_scores_better": 2,
+      "largest_possible_improvement": 2.2038200354623783e-06,
+      "where": "budget 800"
+    },
+    {
+      "condition": "shuffled",
+      "edge": "alpha = 1e-5 (smallest)",
+      "fits": 4,
+      "fits_where_an_extra_value_scores_better": 3,
+      "largest_possible_improvement": 3.81743765842657e-06,
+      "where": "budget 800"
+    },
+    {
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "fits": 6,
+      "fits_where_an_extra_value_scores_better": 5,
+      "largest_possible_improvement": 6.423496207330626e-06,
+      "where": "budget 800"
+    },
+    {
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "fits": 10,
+      "fits_where_an_extra_value_scores_better": 5,
+      "largest_possible_improvement": 0.0001405846430709845,
+      "where": "budget 800"
+    },
+    {
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "fits": 3,
+      "fits_where_an_extra_value_scores_better": 3,
+      "largest_possible_improvement": 1.8307463492239773e-05,
+      "where": "budget 800"
+    },
+    {
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "fits": 9,
+      "fits_where_an_extra_value_scores_better": 8,
+      "largest_possible_improvement": 4.5994523515113794e-05,
+      "where": "budget 800"
+    },
+    {
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "fits": 17,
+      "fits_where_an_extra_value_scores_better": 14,
+      "largest_possible_improvement": 7.447200470106496e-05,
+      "where": "budget 400"
+    },
+    {
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "fits": 9,
+      "fits_where_an_extra_value_scores_better": 6,
+      "largest_possible_improvement": 0.0002750840143416755,
+      "where": "budget 400"
+    },
+    {
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "fits": 15,
+      "fits_where_an_extra_value_scores_better": 13,
+      "largest_possible_improvement": 7.875632207832162e-05,
+      "where": "budget 400"
+    },
+    {
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "fits": 2,
+      "fits_where_an_extra_value_scores_better": 2,
+      "largest_possible_improvement": 5.766387389083416e-06,
+      "where": "budget 400"
+    },
+    {
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "fits": 17,
+      "fits_where_an_extra_value_scores_better": 14,
+      "largest_possible_improvement": 0.00021118757937588217,
+      "where": "budget 200"
+    },
+    {
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "fits": 14,
+      "fits_where_an_extra_value_scores_better": 13,
+      "largest_possible_improvement": 0.0001181414743706144,
+      "where": "budget 200"
+    },
+    {
+      "condition": "equal",
+      "edge": "alpha = 1e-5 (smallest)",
+      "fits": 2,
+      "fits_where_an_extra_value_scores_better": 2,
+      "largest_possible_improvement": 0.00010962360452204667,
+      "where": "budget 200"
+    },
+    {
+      "condition": "semantic",
+      "edge": "alpha = 1e-5 (smallest)",
+      "fits": 1,
+      "fits_where_an_extra_value_scores_better": 1,
+      "largest_possible_improvement": 8.027828752421584e-06,
+      "where": "budget 200"
+    },
+    {
+      "condition": "shuffled",
+      "edge": "alpha = 1e-5 (smallest)",
+      "fits": 1,
+      "fits_where_an_extra_value_scores_better": 1,
+      "largest_possible_improvement": 7.513469987280308e-05,
+      "where": "budget 200"
+    },
+    {
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "fits": 14,
+      "fits_where_an_extra_value_scores_better": 11,
+      "largest_possible_improvement": 0.0002076259946193204,
+      "where": "budget 200"
+    },
+    {
+      "condition": "data-driven",
+      "edge": "alpha = 1e-5 (smallest)",
+      "fits": 2,
+      "fits_where_an_extra_value_scores_better": 2,
+      "largest_possible_improvement": 0.00011860182955830689,
+      "where": "budget 200"
+    },
+    {
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "fits": 10,
+      "fits_where_an_extra_value_scores_better": 9,
+      "largest_possible_improvement": 5.612154848616546e-05,
+      "where": "budget 200"
+    },
+    {
+      "condition": "semantic",
+      "edge": "lambda = 1 (largest)",
+      "fits": 17,
+      "fits_where_an_extra_value_scores_better": 14,
+      "largest_possible_improvement": 0.00043552724685802513,
+      "where": "budget 100"
+    },
+    {
+      "condition": "equal",
+      "edge": "lambda = 1 (largest)",
+      "fits": 12,
+      "fits_where_an_extra_value_scores_better": 12,
+      "largest_possible_improvement": 5.387360143027653e-05,
+      "where": "budget 100"
+    },
+    {
+      "condition": "shuffled",
+      "edge": "lambda = 1 (largest)",
+      "fits": 14,
+      "fits_where_an_extra_value_scores_better": 13,
+      "largest_possible_improvement": 0.0005425391891180631,
+      "where": "budget 100"
+    },
+    {
+      "condition": "data-driven",
+      "edge": "lambda = 1 (largest)",
+      "fits": 14,
+      "fits_where_an_extra_value_scores_better": 10,
+      "largest_possible_improvement": 0.0009748158554556685,
+      "where": "budget 100"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "fitted values": {
+    "between 1e-8 and 1e-4 of a whole number": 0,
+    "fitted values (calibration and held-out records, 5 folds x 3 quantiles)": 20487,
+    "largest distance among the snapped values": 6.362697035910969e-10,
+    "largest final duality gap (per record)": 9.976801504252962e-13,
+    "most iterations in a final fit": 900500,
+    "smallest distance among the values left alone": 0.05755431162677738,
+    "within 1e-8 of a whole number (snapped)": 11913
+  },
+  "fold 1": [
+    {
+      "CQR coverage": 0.8279411764705882,
+      "CQR cut E": 0.0,
+      "calibration scores tied with E": 75.0,
+      "index": "the runs (gap 1e-12, snapped)",
+      "largest change in a fitted value vs the runs": 0.0,
+      "plain conformal coverage": 0.836764705882353
+    },
+    {
+      "CQR coverage": 0.8279411764705882,
+      "CQR cut E": 0.0,
+      "calibration scores tied with E": 75.0,
+      "index": "gap 1e-11, snapped",
+      "largest change in a fitted value vs the runs": 1.4561827299530705e-09,
+      "plain conformal coverage": 0.836764705882353
+    },
+    {
+      "CQR coverage": 0.7735294117647059,
+      "CQR cut E": 2.1051079190925748e-06,
+      "calibration scores tied with E": 1.0,
+      "index": "default gap 1e-6, not snapped (as in the first run)",
+      "largest change in a fitted value vs the runs": 0.0006767344772038442,
+      "plain conformal coverage": 0.8117647058823529
+    }
+  ]
+}

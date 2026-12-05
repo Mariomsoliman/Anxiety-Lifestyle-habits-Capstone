@@ -1,0 +1,110 @@
+[
+  {
+    "comparison": "SBERT, template A  vs  one-hot",
+    "estimate": -0.007555457180584394,
+    "high": 0.0016465115691817686,
+    "low": -0.017180109425878814,
+    "question": "P5: SBERT vs one-hot",
+    "split": "usual folds",
+    "verdict": "no detectable difference"
+  },
+  {
+    "comparison": "SBERT, template A  vs  random vectors",
+    "estimate": 0.31022843406992223,
+    "high": 0.3634596062303331,
+    "low": 0.2567239618100455,
+    "question": "P5: SBERT vs random vectors",
+    "split": "usual folds",
+    "verdict": "SBERT, template A better"
+  },
+  {
+    "comparison": "SBERT, template A  vs  permuted SBERT",
+    "estimate": 0.41985201212738155,
+    "high": 0.4839052939100211,
+    "low": 0.3572884295480676,
+    "question": "meaning of the words: SBERT vs permuted SBERT",
+    "split": "usual folds",
+    "verdict": "SBERT, template A better"
+  },
+  {
+    "comparison": "SBERT, template A  vs  SBERT, per field",
+    "estimate": -0.003802124327778453,
+    "high": 0.005173009772316505,
+    "low": -0.012847308525430675,
+    "question": "reading the answers together: full sentence vs per field",
+    "split": "usual folds",
+    "verdict": "no detectable difference"
+  },
+  {
+    "comparison": "SBERT, template A  vs  SBERT, template B",
+    "estimate": 0.001877966884248927,
+    "high": 0.011293263434644034,
+    "low": -0.007232209643499529,
+    "question": "wording: template A vs template B",
+    "split": "usual folds",
+    "verdict": "no detectable difference"
+  },
+  {
+    "comparison": "SBERT, template A  vs  BERT, mean-pooled",
+    "estimate": 0.005642282070887635,
+    "high": 0.014353186824748057,
+    "low": -0.002948935229788771,
+    "question": "weak arm: SBERT vs mean-pooled BERT",
+    "split": "usual folds",
+    "verdict": "no detectable difference"
+  },
+  {
+    "comparison": "SBERT, template A  vs  one-hot",
+    "estimate": -0.008315038869186489,
+    "high": 0.002469862937492331,
+    "low": -0.019617176296151145,
+    "question": "P5: SBERT vs one-hot",
+    "split": "unseen-profile folds",
+    "verdict": "no detectable difference"
+  },
+  {
+    "comparison": "SBERT, template A  vs  random vectors",
+    "estimate": 0.8349273228960128,
+    "high": 0.9795512631243406,
+    "low": 0.6876405373018691,
+    "question": "P5: SBERT vs random vectors",
+    "split": "unseen-profile folds",
+    "verdict": "SBERT, template A better"
+  },
+  {
+    "comparison": "SBERT, template A  vs  permuted SBERT",
+    "estimate": 0.8288857243925203,
+    "high": 0.9722977089105688,
+    "low": 0.6806581597931551,
+    "question": "meaning of the words: SBERT vs permuted SBERT",
+    "split": "unseen-profile folds",
+    "verdict": "SBERT, template A better"
+  },
+  {
+    "comparison": "SBERT, template A  vs  SBERT, per field",
+    "estimate": -0.004547672986160488,
+    "high": 0.00560413813491614,
+    "low": -0.014996519377762283,
+    "question": "reading the answers together: full sentence vs per field",
+    "split": "unseen-profile folds",
+    "verdict": "no detectable difference"
+  },
+  {
+    "comparison": "SBERT, template A  vs  SBERT, template B",
+    "estimate": 0.0014509807538839491,
+    "high": 0.012000910816603452,
+    "low": -0.00851928984236536,
+    "question": "wording: template A vs template B",
+    "split": "unseen-profile folds",
+    "verdict": "no detectable difference"
+  },
+  {
+    "comparison": "SBERT, template A  vs  BERT, mean-pooled",
+    "estimate": 0.0019362868901086907,
+    "high": 0.011544852803428915,
+    "low": -0.007641177738837669,
+    "question": "weak arm: SBERT vs mean-pooled BERT",
+    "split": "unseen-profile folds",
+    "verdict": "no detectable difference"
+  }
+]

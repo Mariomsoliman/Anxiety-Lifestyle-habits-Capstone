@@ -1,0 +1,18 @@
+{
+  "one-hot (full)": {
+    "max abs difference from scikit-learn rbf_kernel": 0.0,
+    "max abs difference from scikit-learn squared distances": 0.0,
+    "ones on the diagonal": true,
+    "profiles": 544,
+    "smallest eigenvalue": 0.5589731543071901,
+    "symmetric": true
+  },
+  "ordinal": {
+    "max abs difference from scikit-learn rbf_kernel": 8.881784197001252e-16,
+    "max abs difference from scikit-learn squared distances": 8.881784197001252e-16,
+    "ones on the diagonal": true,
+    "profiles": 544,
+    "smallest eigenvalue": -8.651731831976323e-16,
+    "symmetric": true
+  }
+}

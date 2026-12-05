@@ -1,0 +1,11 @@
+# Generated Python and Jupyter files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+venv/
+# Local tooling
+AGENTS.md
+# Exported archives
+*.zip
